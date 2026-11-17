@@ -82,7 +82,7 @@ special prizes are bought by a broker (特殊景品交換所, the booth that buy
 them) that is not the parlor; what a prize comes to there is the broker's
 affair, and nothing of it is kept in this repository. What players saw
 special prizes come to is set apart in a repository of its own,
-[p-lens-brokers](https://github.com/p-lens/p-lens-brokers).
+[p-lens-brokers](https://github.com/p-lens-dev/p-lens-brokers).
 
 The file is kept apart from the list **on purpose**. It includes a number
 parlors do not state in public, so the file can be removed alone should
@@ -195,7 +195,7 @@ to review and the record as GeoJSON.
    each prize's name and the count it takes into that corner's `prizes`. What
    was received for a prize at the broker is not in the issue: survey.p-lens.jp
    takes that part out and sets it down in
-   [p-lens-brokers](https://github.com/p-lens/p-lens-brokers) as an
+   [p-lens-brokers](https://github.com/p-lens-dev/p-lens-brokers) as an
    observation.
 3. `bun run check`
 4. Commit with `Closes #number` in the message, and get it onto `main`.

@@ -67,7 +67,7 @@ parlors.p-lens.jp で静的ファイルとして公開します。app.p-lens.jp 
 店舗は玉・メダルを貸し、再プレイで戻し、特殊景品と交換するだけで、お金とは交換しません。
 このファイルでも、店舗のコーナーには `prizes`（景品と、それに要る玉数・枚数）だけを書き、円は書きません。特殊景品を買い取るのは店舗とは別の特殊景品交換所（以下、交換所）で、景品がいくらで買い取られるかは交換所の側の話です。
 
-交換所でいくらになったかはこのリポジトリには置かず、打ち手が実際に見た事実の記録として、別のリポジトリ [p-lens-brokers](https://github.com/p-lens/p-lens-brokers) に分けています。
+交換所でいくらになったかはこのリポジトリには置かず、打ち手が実際に見た事実の記録として、別のリポジトリ [p-lens-brokers](https://github.com/p-lens-dev/p-lens-brokers) に分けています。
 
 このファイルは、店舗一覧と**わざと分けてあります**。店舗が公には掲げない数字を含むので、
 公開を続けられなくなったときにはこのファイルだけを消せるようにしてあります。消しても店舗一覧には何も起きません。
@@ -116,7 +116,7 @@ Cloudflare の設定（Workers ＞ このリポジトリを接続）
 survey.p-lens.jp で送られた報告は、このリポジトリの issue になります（ラベルは `survey`、`parlor` と、`add`・`locate`・`gone`・`amend` のいずれか）。issue には確認のための表と、GeoJSON としての記録が入っています。
 
 1. issue を読み、出どころと内容を確かめる
-2. `data/parlors.jsonl` または `data/unplaced.jsonl` を直す。座標の分かった店舗は `unplaced.jsonl` から `parlors.jsonl` へ移す。「コーナーとレート」は `data/tiers.jsonl` に、報告の「確認した日」を `checked` とした新しい行として足す（前の行は書き換えない。コーナーの「4円パチンコ」は `pachinko` の `4円`、「20円スロット」は `pachislot` の `20円`、貸玉数・貸メダル数は `rental`、再プレイ払出・減数は `replay` の `paidOut`・`deducted`、再プレイ上限は `replayCap`、「上限なし」は `"unlimited"`、持玉共有（分割）は `share` で「できる」は `true`、「できない」は `false`）、「特殊景品」の景品の名前と必要な数は、そのコーナーの `prizes` に書く。交換所で受け取った額は issue には載りません。survey.p-lens.jp がそこだけ取り分けて、[p-lens-brokers](https://github.com/p-lens/p-lens-brokers) に観測として載せます
+2. `data/parlors.jsonl` または `data/unplaced.jsonl` を直す。座標の分かった店舗は `unplaced.jsonl` から `parlors.jsonl` へ移す。「コーナーとレート」は `data/tiers.jsonl` に、報告の「確認した日」を `checked` とした新しい行として足す（前の行は書き換えない。コーナーの「4円パチンコ」は `pachinko` の `4円`、「20円スロット」は `pachislot` の `20円`、貸玉数・貸メダル数は `rental`、再プレイ払出・減数は `replay` の `paidOut`・`deducted`、再プレイ上限は `replayCap`、「上限なし」は `"unlimited"`、持玉共有（分割）は `share` で「できる」は `true`、「できない」は `false`）、「特殊景品」の景品の名前と必要な数は、そのコーナーの `prizes` に書く。交換所で受け取った額は issue には載りません。survey.p-lens.jp がそこだけ取り分けて、[p-lens-brokers](https://github.com/p-lens-dev/p-lens-brokers) に観測として載せます
 3. `bun run check`
 4. コミットのメッセージに `Closes #番号` と書いて `main` に入れる
 
