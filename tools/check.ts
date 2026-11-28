@@ -4,6 +4,12 @@
  * touches data/.
  *
  *   bun tools/check.ts
+ *
+ * A placed parlor whose written name differs from the one on main is an
+ * error too, since app.p-lens.jp keeps its savings under that name. A rename
+ * meant on purpose names the parlor's id in ALLOW_RENAME (comma-separated):
+ *
+ *   ALLOW_RENAME=cf:0123456789 bun tools/check.ts
  */
 import { join } from "node:path"
 
@@ -189,9 +195,45 @@ const tiersFindingsOf = async (file: string, parlors: ReadonlyMap<string, string
   })
 }
 
+/**
+ * The names placed parlors are written under, by id, in a file's text.
+ */
+const writtenNamesOf = (text: string): ReadonlyMap<string, { readonly name: string; readonly line: number }> =>
+  new Map(
+    text.split("\n").flatMap((line, index) => {
+      const value = jsonOf(line)
+      const name = isJson(value) ? writtenName(value) : undefined
+      return isJson(value) && typeof value["id"] === "string" && name !== undefined ? [[value["id"], { name, line: index + 1 }] as const] : []
+    }),
+  )
+
+/**
+ * The placed parlors written under another name than on main, the last
+ * published list (origin/main, else HEAD). A P-Lens book keeps a parlor's
+ * savings under the name it writes, so renaming a placed parlor leaves the
+ * savings already written under the old name behind. Only a rename named in
+ * ALLOW_RENAME passes. Without git, or without a main to compare with, there
+ * is nothing to hold the file against.
+ */
+const renameFindingsOf = async (file: string): Promise<readonly Finding[]> => {
+  const shown = ["origin/main", "HEAD"]
+    .map((ref) => Bun.spawnSync(["git", "show", `${ref}:data/${file}`], { cwd: join(import.meta.dir, ".."), stderr: "ignore" }))
+    .find((result) => result.exitCode === 0)
+  if (shown === undefined) return []
+  const allowed = new Set((process.env["ALLOW_RENAME"] ?? "").split(",").map((id) => id.trim()).filter((id) => id !== ""))
+  const before = writtenNamesOf(shown.stdout.toString())
+  const now = writtenNamesOf(await Bun.file(join(import.meta.dir, "..", "data", file)).text())
+  return [...now].flatMap(([id, { name, line }]) => {
+    const was = before.get(id)?.name
+    return was === undefined || was === name || allowed.has(id)
+      ? []
+      : [{ level: "error" as const, file, line, message: `${id} renamed from ${was} to ${name}: its savings are kept under the old name (ALLOW_RENAME=${id} if meant)` }]
+  })
+}
+
 const seen = new Map<string, string>()
 const named = new Map<string, string>()
-const findings = [...(await findingsOf("parlors.jsonl", true, seen, named)), ...(await findingsOf("unplaced.jsonl", false, seen, named)), ...(await tiersFindingsOf("tiers.jsonl", seen))]
+const findings = [...(await findingsOf("parlors.jsonl", true, seen, named)), ...(await findingsOf("unplaced.jsonl", false, seen, named)), ...(await tiersFindingsOf("tiers.jsonl", seen)), ...(await renameFindingsOf("parlors.jsonl"))]
 const errors = findings.filter((finding) => finding.level === "error")
 const warnings = findings.filter((finding) => finding.level === "warning")
 for (const finding of errors.slice(0, 50)) console.error(`${finding.file}:${finding.line} ${finding.message}`)
