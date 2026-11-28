@@ -24,7 +24,7 @@ One parlor a line:
 | field | | |
 |---|---|---|
 | `id` | always | given when a parlor is first listed and never changed: `osm:<type>/<id>` for one listed placed on an OpenStreetMap element, `cf:<hash>` for a member of the 貯玉補償基金 listed unplaced, `op:<chain>:<hash>` for one listed from its operator alone. A parlor placed later keeps its `cf:` or `op:` id |
-| `name` | always | the operator's own name when known, else the name it is a member of the 貯玉補償基金 under, else OpenStreetMap's — but where the fund lists separate members at one address and their operator names them as one, each goes by the name it is a member under; no two parlors share one, widths, case, spaces and marks aside, so where two go by one name each is written with its place after it, as the fund writes some: `ネバーランド(八戸)` |
+| `name` | always | the operator's own name when known, else the name a first-hand report saw on site, else the name it is a member of the 貯玉補償基金 under, else OpenStreetMap's — but where the fund lists separate members at one address and their operator names them as one, each goes by the name it is a member under; no two parlors share one, widths, case, spaces and marks aside, so where two go by one name each is written with its place after it, as the fund writes some: `ネバーランド(八戸)` |
 | `reading` | always | hiragana |
 | `branchReading` | sometimes | the branch's reading as the operator writes it |
 | `keywords` | sometimes | other names it is found by: OpenStreetMap's, or the one it is a member of the 貯玉補償基金 under, where `name` is not it, or the one its operator gives several members together |
@@ -35,7 +35,7 @@ One parlor a line:
 | `lat`, `lon` | placed only | WGS84 |
 | `osm` | when placed | the OpenStreetMap element |
 | `officialName`, `officialUrl` | when known | as the operator publishes them |
-| `readingSource` | always | `official-branch` or `generated` |
+| `readingSource` | always | `official-branch`, `reported` (as a first-hand report gave it) or `generated` |
 | `checked` | always | the day the facts were last checked, YYYY-MM-DD |
 | `submissions` | later | survey.p-lens.jp submissions this parlor answers |
 
