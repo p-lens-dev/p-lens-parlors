@@ -11,6 +11,7 @@ data/parlors.jsonl     parlors with a position
 data/unplaced.jsonl    parlors known from the 貯玉補償基金 or their operator, not yet placed on the map
 data/rejections.jsonl  submissions turned down, for app.p-lens.jp to show
 data/tiers.jsonl       each parlor's corners and their rates, for the parlors someone reported
+data/closed.jsonl      parlors that have closed
 ```
 
 Published as static files at parlors.p-lens.jp. app.p-lens.jp reads
@@ -40,6 +41,21 @@ One parlor a line:
 | `submissions` | later | survey.p-lens.jp submissions this parlor answers |
 
 `rejections.jsonl`: `{"submission", "reason"?}`.
+
+`closed.jsonl`: parlors that have closed. A parlor's line is moved here as the
+list had it, with the fields below. It is in the list no longer, and neither
+app.p-lens.jp nor survey.p-lens.jp reads it.
+
+| Field | | |
+|---|---|---|
+| `closed` | where known | the day it closed (YYYY-MM-DD), written only by what says the day, such as its operator's notice |
+| `checked` | always | the day its closing was checked |
+| `submissions` | sometimes | the survey.p-lens.jp reports behind it |
+
+A parlor listed twice, or a map's old element, is no closing: its line is
+removed and does not go here. A closed parlor's `id` is never given to another.
+A new parlor may open under its name, so names are not held against each other.
+Its lines in `tiers.jsonl` stay, as what held on their days.
 
 ### Corners and their rates (`tiers.jsonl`)
 
@@ -197,8 +213,12 @@ to review and the record as GeoJSON.
    takes that part out and sets it down in
    [p-lens-brokers](https://github.com/p-lens-dev/p-lens-brokers) as an
    observation.
-3. `bun run check`
-4. Commit with `Closes #number` in the message, and get it onto `main`.
+3. A report that a parlor is gone (`gone`): once it is known to have closed, move
+   it with `bun tools/close.ts --issue <number>` (`--closed YYYY-MM-DD` where the
+   day is known), or `--id` where no report said so; one that was never there has
+   its line removed
+4. `bun run check`
+5. Commit with `Closes #number` in the message, and get it onto `main`.
 
 Once on `main`, publishing and closing the issue are automatic.
 survey.p-lens.jp and app.p-lens.jp read the list each time they are opened, so

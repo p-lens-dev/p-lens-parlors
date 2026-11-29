@@ -9,6 +9,7 @@ data/parlors.jsonl     位置のある店舗
 data/unplaced.jsonl    貯玉補償基金または運営会社から知られていて、まだ地図に置かれていない店舗
 data/rejections.jsonl  却下した申請（app.p-lens.jp が表示するため）
 data/tiers.jsonl       店舗ごとのコーナーとレート（報告のあった店舗のみ）
+data/closed.jsonl      閉店した店舗
 ```
 
 parlors.p-lens.jp で静的ファイルとして公開します。app.p-lens.jp は `parlors.jsonl`・`unplaced.jsonl`・`rejections.jsonl` と `tiers.jsonl` を読み、survey.p-lens.jp は `parlors.jsonl` と `unplaced.jsonl` を読んで、ここに反映される報告を受け付けます。
@@ -36,6 +37,16 @@ parlors.p-lens.jp で静的ファイルとして公開します。app.p-lens.jp 
 | `submissions` | 後から | この店舗が応えた survey.p-lens.jp の申請 |
 
 `rejections.jsonl`：`{"submission", "reason"?}`
+
+`closed.jsonl`：閉店した店舗。一覧にあったときの行をそのまま移し、次の項目を足します。店の一覧には載らず、app.p-lens.jp も survey.p-lens.jp も読みません。
+
+| 項目 | | |
+|---|---|---|
+| `closed` | 分かる場合 | 閉店した日（YYYY-MM-DD）。運営会社の告知など、日の分かるものに拠るときだけ書きます |
+| `checked` | 必ず | 閉店を確かめた日 |
+| `submissions` | ある場合 | もとになった survey.p-lens.jp の報告 |
+
+二重に載っていた店舗や、地図に古い要素が残っていただけの店舗は閉店ではないので、行を消すだけで `closed.jsonl` には入れません。閉店した店舗の `id` はほかの店舗に使いません。同じ名前で新しい店舗が開くことはあるので、名前の重なりは調べません。`tiers.jsonl` の行は、その日にそうだったこととして残します。
 
 ### コーナーとレート（`tiers.jsonl`）
 
@@ -117,8 +128,9 @@ survey.p-lens.jp で送られた報告は、このリポジトリの issue に�
 
 1. issue を読み、出どころと内容を確かめる
 2. `data/parlors.jsonl` または `data/unplaced.jsonl` を直す。座標の分かった店舗は `unplaced.jsonl` から `parlors.jsonl` へ移す。「コーナーとレート」は `data/tiers.jsonl` に、報告の「確認した日」を `checked` とした新しい行として足す（前の行は書き換えない。コーナーの「4円パチンコ」は `pachinko` の `4円`、「20円スロット」は `pachislot` の `20円`、貸玉数・貸メダル数は `rental`、再プレイ払出・減数は `replay` の `paidOut`・`deducted`、再プレイ上限は `replayCap`、「上限なし」は `"unlimited"`、持玉共有（分割）は `share` で「できる」は `true`、「できない」は `false`）、「特殊景品」の景品の名前と必要な数は、そのコーナーの `prizes` に書く。交換所で受け取った額は issue には載りません。survey.p-lens.jp がそこだけ取り分けて、[p-lens-brokers](https://github.com/p-lens-dev/p-lens-brokers) に観測として載せます
-3. `bun run check`
-4. コミットのメッセージに `Closes #番号` と書いて `main` に入れる
+3. 閉店の報告（`gone`）は、閉店と確かめたら `bun tools/close.ts --issue 番号` で `closed.jsonl` へ移す（閉店した日が分かれば `--closed YYYY-MM-DD`）。報告によらないときは `--id` で指す。もともと無かった店舗なら行を消す
+4. `bun run check`
+5. コミットのメッセージに `Closes #番号` と書いて `main` に入れる
 
 `main` に入れば、公開も issue を閉じるのも自動です。survey.p-lens.jp と app.p-lens.jp は開くたびにここを読むので、どちらも入れ直す必要はありません。
 

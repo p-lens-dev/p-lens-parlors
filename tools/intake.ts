@@ -18,13 +18,12 @@
  */
 import { join } from "node:path"
 
+import { featureOf, isJson, SOURCES, type Issue, type Json } from "./report"
+
 const REPOSITORY = process.env["GITHUB_REPOSITORY"] ?? "p-lens/p-lens-parlors"
 const TOKEN = process.env["GITHUB_TOKEN"]
 const DATA = join(import.meta.dir, "..", "data")
 const ROOT = join(import.meta.dir, "..")
-
-/** The account survey.p-lens.jp opens its issues as; an issue anyone else opened is never taken in unattended. */
-const SURVEY_BOT = "p-lens-survey[bot]"
 
 /** The label an issue gets when it is left to a person; an issue that has it is passed over until it is taken off. */
 const HOLD = "needs-review"
@@ -35,12 +34,6 @@ const NEAR = 30
 const AUTHOR = { name: "P-Lens contributors", email: "338057823+p-lens@users.noreply.github.com" }
 
 const BASEMAPS: Readonly<Record<string, string>> = { "gsi-pale": "地理院タイル", "gsi-std": "地理院タイル" }
-
-const SOURCES: Readonly<Record<string, string>> = { "on-site": "seen on site", publication: "read from the operator's own site" }
-
-type Json = Readonly<Record<string, unknown>>
-
-type Issue = { readonly number: number; readonly body: string | null; readonly user: { readonly login: string }; readonly labels: readonly { readonly name: string }[]; readonly pull_request?: unknown }
 
 type Report = {
   readonly issue: number
@@ -62,8 +55,6 @@ const args = process.argv.slice(2)
 const dryRun = args.includes("--dry-run")
 const named = args.flatMap((arg, index) => (args[index - 1] === "--issue" ? [Number(arg)] : []))
 
-const isJson = (value: unknown): value is Json => typeof value === "object" && value !== null && !Array.isArray(value)
-
 const api = async (path: string, init: RequestInit = {}): Promise<unknown> => {
   const response = await fetch(`https://api.github.com/repos/${REPOSITORY}${path}`, {
     ...init,
@@ -80,35 +71,6 @@ const openIssues = async (): Promise<readonly Issue[]> => {
     pages.push(...found)
     if (found.length < 100) return pages.filter((issue) => issue.pull_request === undefined)
   }
-}
-
-/** What every survey report an issue holds is made of, read from its last JSON block, or why it cannot be read as one to take in. */
-type Feature = { readonly properties: Json; readonly observation: Json; readonly subject: Json; readonly provenance: Json; readonly source: string }
-
-const featureOf = (issue: Issue, kind: string): Feature | string => {
-  if (issue.user.login !== SURVEY_BOT) return `${SURVEY_BOT} 以外が開いた Issue`
-  const blocks = [...(issue.body ?? "").matchAll(/```json\n([\s\S]*?)\n```/g)]
-  const last = blocks.at(-1)?.[1]
-  if (last === undefined) return "報告の JSON がない"
-  let feature: unknown
-  try {
-    feature = JSON.parse(last)
-  } catch {
-    return "報告の JSON が読めない"
-  }
-  const properties = isJson(feature) ? feature["properties"] : undefined
-  const observation = isJson(properties) ? properties["observation"] : undefined
-  const subject = isJson(observation) ? observation["subject"] : undefined
-  const provenance = isJson(properties) ? properties["provenance"] : undefined
-  const source = isJson(provenance) ? provenance["source"] : undefined
-  if (!isJson(properties) || !isJson(observation) || !isJson(subject) || !isJson(provenance) || !isJson(source)) return "報告の形が想定と違う"
-  if (properties["survey"] !== "parlor" || observation["kind"] !== kind) return `${kind} の報告ではない`
-  if (properties["license"] !== "CC0-1.0") return `ライセンスが CC0-1.0 でない: ${String(properties["license"])}`
-  if (typeof source["kind"] !== "string" || SOURCES[source["kind"]] === undefined) return `出典の種類が想定外: ${String(source["kind"])}`
-  const fields = [properties["id"], subject["id"], provenance["observedOn"], properties["takenAt"], provenance["contributor"]]
-  if (!fields.every((field) => typeof field === "string" && field !== "")) return "報告に欠けている項目がある"
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(provenance["observedOn"]))) return "確認した日が日付でない"
-  return { properties, observation, subject, provenance, source: source["kind"] }
 }
 
 /** The kind of survey report an issue holds, by its labels; undefined when it is no survey report. */
@@ -326,7 +288,7 @@ const planFor = (reports: readonly Report[], unplaced: ReadonlyMap<string, Parlo
     return { kind: "place", parlor: waiting, chosen, kept: [chosen, ...kept.filter((report) => report !== chosen)], superseded }
   }
   const standing = placed.get(reports[0]?.subject ?? "")
-  if (standing === undefined) return { kind: "hold", reports, reason: `対象 ${reports[0]?.subject ?? ""} が一覧にない` }
+  if (standing === undefined) return { kind: "hold", reports, reason: `対象 ${reports[0]?.subject ?? ""} が一覧にない（閉店していれば closed.jsonl にある）` }
   const position = { lat: Number(standing["lat"]), lon: Number(standing["lon"]) }
   const distance = Math.max(...kept.map((report) => metres(report, position)))
   if (distance > NEAR || superseded.length > 0) return { kind: "hold", reports, reason: `配置済みの店の位置を ${Math.round(distance)} m 動かす報告` }
@@ -351,7 +313,7 @@ const messageOf = (plan: Exclude<Plan, { kind: "hold" }>): string => {
 const issues = named.length > 0 ? await Promise.all(named.map(async (number) => (await api(`/issues/${number}`)) as Issue)) : await openIssues()
 const waitingIssues = issues.filter((issue) => !issue.labels.some((label) => label.name === HOLD))
 const kinds = waitingIssues.flatMap((issue) => ((kind) => (kind === undefined ? [] : [{ issue, kind }]))(kindOf(issue)))
-for (const { issue, kind } of kinds) if (kind !== "locate" && kind !== "amend") await hold([issue.number], `${kind} の報告は手で取り込む`)
+for (const { issue, kind } of kinds) if (kind !== "locate" && kind !== "amend") await hold([issue.number], kind.includes("gone") ? `消滅の報告は人が確かめて取り込む（閉店なら bun tools/close.ts --issue ${issue.number}、もともと無い店なら行を消す）` : `${kind} の報告は手で取り込む`)
 const read = kinds.filter(({ kind }) => kind === "locate").map(({ issue }) => ({ issue, report: reportOf(issue) }))
 for (const { issue, report } of read) if (typeof report === "string") await hold([issue.number], report)
 const corrections = kinds.filter(({ kind }) => kind === "amend").map(({ issue }) => ({ issue, report: cornerReportOf(issue) }))
@@ -359,7 +321,7 @@ for (const { issue, report } of corrections) if (typeof report === "string") awa
 
 const reports = read.flatMap(({ report }) => (typeof report === "object" ? [report] : []))
 const taken = new Set([
-  ...[...(await readLines("parlors.jsonl")), ...(await readLines("unplaced.jsonl")), ...(await readLines("tiers.jsonl"))].flatMap((line) => {
+  ...[...(await readLines("parlors.jsonl")), ...(await readLines("unplaced.jsonl")), ...(await readLines("closed.jsonl")), ...(await readLines("tiers.jsonl"))].flatMap((line) => {
     const submissions = (JSON.parse(line) as Json)["submissions"]
     return Array.isArray(submissions) ? (submissions as string[]) : []
   }),
@@ -409,7 +371,7 @@ const cornerReports = corrections
 for (const report of cornerReports) {
   const parlor = [...(await readLines("parlors.jsonl")), ...(await readLines("unplaced.jsonl"))].map((line) => JSON.parse(line) as Parlor).find((each) => each.id === report.subject)
   if (parlor === undefined) {
-    await hold([report.issue], `対象 ${report.subject} が一覧にない`)
+    await hold([report.issue], `対象 ${report.subject} が一覧にない（閉店していれば closed.jsonl にある）`)
     continue
   }
   const lines = await readLines("tiers.jsonl")

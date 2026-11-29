@@ -111,7 +111,7 @@ const checkedKey = (id: unknown, checked: unknown): string => `${String(id)} on 
 
 /**
  * Every problem of one line of a parlor's corners: it is about a parlor
- * the list has, by its id, as checked on one day. Rates change, so a
+ * the list has, or had before it closed, by its id, as checked on one day. Rates change, so a
  * parlor has a line for each day it was checked, the earlier ones kept as
  * what held then — but one line a day.
  */
@@ -175,13 +175,14 @@ const findingsOf = async (file: string, placed: boolean, seen: Map<string, strin
     const shared = key !== undefined && named.has(key) ? [{ level: "error" as const, message: `written as ${name ?? ""}, as is ${named.get(key) ?? ""}` }] : []
     if (id !== undefined && !seen.has(id)) seen.set(id, `${file}:${index + 1}`)
     if (key !== undefined && !named.has(key)) named.set(key, `${file}:${index + 1}`)
-    return [...parlorFindings(value, placed), ...duplicate, ...shared].map((finding) => ({ ...finding, file, line: index + 1 }))
+    const shut = isJson(value) && value["closed"] !== undefined ? [{ level: "error" as const, message: "closed, and listed: it goes in closed.jsonl (bun tools/close.ts)" }] : []
+    return [...parlorFindings(value, placed), ...duplicate, ...shared, ...shut].map((finding) => ({ ...finding, file, line: index + 1 }))
   })
 }
 
 /**
- * The findings of the corners' file, held against the parlors of the two
- * files before it. It is a file of its own on purpose, tied to the list by
+ * The findings of the corners' file, held against the parlors listed
+ * and those closed. It is a file of its own on purpose, tied to the list by
  * a parlor's id and nothing else, so it can be taken away whole.
  */
 const tiersFindingsOf = async (file: string, parlors: ReadonlyMap<string, string>): Promise<readonly Finding[]> => {
@@ -231,11 +232,46 @@ const renameFindingsOf = async (file: string): Promise<readonly Finding[]> => {
   })
 }
 
+const isDay = (value: unknown): value is string => typeof value === "string" && DAY.test(value) && !Number.isNaN(Date.parse(value))
+
+/**
+ * Every problem of one closed parlor's line: a parlor's line as the list had
+ * it, placed or not, with the day it closed where that is known — never
+ * after the day it was checked — and in the list no longer.
+ */
+const closedFindings = (value: unknown, listed: ReadonlyMap<string, string>, told: ReadonlyMap<string, string>): readonly { readonly level: Finding["level"]; readonly message: string }[] => {
+  if (!isJson(value)) return [{ level: "error", message: "not a JSON object" }]
+  const { id, closed, checked, lat, lon, submissions } = value
+  return [
+    ...parlorFindings(value, lat !== undefined || lon !== undefined).filter((finding) => finding.level === "error"),
+    ...(filled(id) && listed.has(id) ? [{ level: "error" as const, message: `id ${id} closed, and listed in ${listed.get(id) ?? ""}` }] : []),
+    ...(filled(id) && told.has(id) ? [{ level: "error" as const, message: `id ${id} also in ${told.get(id) ?? ""}` }] : []),
+    ...(isDay(checked) ? [] : [{ level: "error" as const, message: "checked missing or not a day" }]),
+    ...(closed === undefined || (isDay(closed) && isDay(checked) && closed <= checked) ? [] : [{ level: "error" as const, message: "closed not a day, or after checked" }]),
+    ...(submissions === undefined || (Array.isArray(submissions) && submissions.length > 0 && submissions.every(filled)) ? [] : [{ level: "error" as const, message: "submissions empty" }]),
+  ]
+}
+
+/** The findings of the closed parlors' file, held against the parlors listed, and every id it has. A name may come back, a new parlor opening under it, so names are not held against each other here. */
+const closedFindingsOf = async (file: string, listed: ReadonlyMap<string, string>): Promise<{ readonly findings: readonly Finding[]; readonly ids: ReadonlyMap<string, string> }> => {
+  const lines = (await Bun.file(join(import.meta.dir, "..", "data", file)).text()).split("\n").filter((line) => line !== "")
+  const told = new Map<string, string>()
+  const findings = lines.flatMap((line, index) => {
+    const value = jsonOf(line)
+    const found = closedFindings(value, listed, told).map((finding) => ({ ...finding, file, line: index + 1 }))
+    if (isJson(value) && typeof value["id"] === "string" && !told.has(value["id"])) told.set(value["id"], `${file}:${index + 1}`)
+    return found
+  })
+  return { findings, ids: told }
+}
+
 const seen = new Map<string, string>()
 const named = new Map<string, string>()
-const findings = [...(await findingsOf("parlors.jsonl", true, seen, named)), ...(await findingsOf("unplaced.jsonl", false, seen, named)), ...(await tiersFindingsOf("tiers.jsonl", seen)), ...(await renameFindingsOf("parlors.jsonl"))]
+const listed = [...(await findingsOf("parlors.jsonl", true, seen, named)), ...(await findingsOf("unplaced.jsonl", false, seen, named))]
+const closed = await closedFindingsOf("closed.jsonl", seen)
+const findings = [...listed, ...closed.findings, ...(await tiersFindingsOf("tiers.jsonl", new Map([...seen, ...closed.ids]))), ...(await renameFindingsOf("parlors.jsonl"))]
 const errors = findings.filter((finding) => finding.level === "error")
 const warnings = findings.filter((finding) => finding.level === "warning")
 for (const finding of errors.slice(0, 50)) console.error(`${finding.file}:${finding.line} ${finding.message}`)
-console.log(`${seen.size} parlors, ${errors.length} errors, ${warnings.length} placed without an address`)
+console.log(`${seen.size} parlors, ${closed.ids.size} closed, ${errors.length} errors, ${warnings.length} placed without an address`)
 process.exit(errors.length === 0 ? 0 : 1)
