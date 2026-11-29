@@ -111,7 +111,7 @@ chosen. Removing the file only stops the app filling them in.
 
 - **The parlors, their names and their addresses** come first from the member
   list the 一般社団法人貯玉補償基金 publishes at
-  [chodama.or.jp](https://www.chodama.or.jp/hall/), read on 2026-10-06 and again on 2026-11-29: the
+  [chodama.or.jp](https://www.chodama.or.jp/hall/), read on 2026-10-06 and again on 2026-11-29 and 2026-11-30: the
   name a parlor is a member under and its address, both facts, and nothing
   else. The fund is where a parlor's savings are registered, so its list is
   the official word on which parlors keep them and under what name. Its wide
