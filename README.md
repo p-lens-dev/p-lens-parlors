@@ -29,6 +29,7 @@ One parlor a line:
 | `reading` | always | hiragana |
 | `branchReading` | sometimes | the branch's reading as the operator writes it |
 | `keywords` | sometimes | other names it is found by: OpenStreetMap's, or the one it is a member of the 貯玉補償基金 under, where `name` is not it, or the one its operator gives several members together; for a parlor whose `readingSource` is `generated`, it may also hold a reading it had before, or how its Latin name is likely said (neither is a name of its own) |
+| `fundName` | when it differs | the name it is a member of the 貯玉補償基金 under, where that is not `name`, widths, case, spaces and marks aside; for holding the list against the fund's. Several parlors may have one. Left out where it could not be told which member a parlor is |
 | `prefecture` | always | one of the 47 |
 | `address` | when known | after the prefecture |
 | `addressSource` | with `address` | `operator` (its own site), `chodama` (the 貯玉補償基金's member list), `osm-tags` (the element's `addr:*`), or `osm-areas` (the OpenStreetMap administrative areas its position falls in) |

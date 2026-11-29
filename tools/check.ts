@@ -42,7 +42,7 @@ const filled = (value: unknown): value is string => typeof value === "string" &&
 /** Every problem of one parlor line; a placed parlor needs a position, an unplaced one must not have one. */
 const parlorFindings = (value: unknown, placed: boolean): readonly { readonly level: Finding["level"]; readonly message: string }[] => {
   if (!isJson(value)) return [{ level: "error", message: "not a JSON object" }]
-  const { id, name, reading, keywords, prefecture, address, addressSource, addressPrecision, lat, lon, officialName, officialUrl } = value
+  const { id, name, reading, keywords, fundName, prefecture, address, addressSource, addressPrecision, lat, lon, officialName, officialUrl } = value
   const addressDescribed = address === undefined ? addressSource === undefined && addressPrecision === undefined : ADDRESS_SOURCES.has(String(addressSource)) && ADDRESS_PRECISIONS.has(String(addressPrecision))
   return [
     ...(filled(id) ? [] : [{ level: "error" as const, message: "id missing" }]),
@@ -50,6 +50,7 @@ const parlorFindings = (value: unknown, placed: boolean): readonly { readonly le
     ...([name, officialName].every((written) => typeof written !== "string" || written === written.normalize("NFC")) ? [] : [{ level: "error" as const, message: "name written with a letter and its mark apart (not NFC)" }]),
     ...(filled(reading) && READING.test(reading) ? [] : [{ level: "error" as const, message: "reading missing or not hiragana" }]),
     ...(keywords === undefined || (Array.isArray(keywords) && keywords.length > 0 && keywords.every((word) => filled(word) && !UNWRITABLE.test(word))) ? [] : [{ level: "error" as const, message: "keywords empty or unwritable" }]),
+    ...(fundName === undefined || (filled(fundName) && fundName === fundName.normalize("NFC") && typeof name === "string" && nameKey(fundName) !== nameKey(name)) ? [] : [{ level: "error" as const, message: "fundName empty, not NFC, or the same as name" }]),
     ...(typeof prefecture === "string" && PREFECTURES.has(prefecture) ? [] : [{ level: "error" as const, message: `prefecture not one of the 47: ${String(prefecture)}` }]),
     ...(address === undefined || filled(address) ? [] : [{ level: "error" as const, message: "address empty or untrimmed" }]),
     ...(addressDescribed ? [] : [{ level: "error" as const, message: "address without a known addressSource and addressPrecision, or those without an address" }]),

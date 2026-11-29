@@ -25,6 +25,7 @@ parlors.p-lens.jp で静的ファイルとして公開します。app.p-lens.jp 
 | `reading` | 必ず | ひらがな |
 | `branchReading` | ある場合 | 運営会社が書いている支店名の読み |
 | `keywords` | ある場合 | 検索に使うほかの名前。`name` と違うときの OpenStreetMap の名前や、貯玉補償基金に加盟している名前、運営会社が複数の加盟店をまとめて示している名前。`readingSource` が `generated` の店舗では、以前に付けていた読みや、英字の店名をこう読むだろうという書き方も入ることがあります（正式な名前ではありません） |
+| `fundName` | 違う場合 | 貯玉補償基金に加盟している名前。全角半角・大文字小文字・空白・記号の違いを除いて `name` と違うときだけ。基金の一覧と突き合わせるためのもので、同じ `fundName` の店舗が複数あることもあります。どの加盟店か決められない店舗には書きません |
 | `prefecture` | 必ず | 47 都道府県のいずれか |
 | `address` | 分かる場合 | 都道府県より後ろ |
 | `addressSource` | `address` とともに | `operator`（運営会社のサイト）、`chodama`（貯玉補償基金の加盟店一覧）、`osm-tags`（要素の `addr:*`）、`osm-areas`（位置が含まれる OpenStreetMap の行政区域）のいずれか |
