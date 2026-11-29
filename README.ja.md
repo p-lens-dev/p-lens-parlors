@@ -10,6 +10,7 @@ data/unplaced.jsonl    貯玉補償基金または運営会社から知られて
 data/rejections.jsonl  却下した申請（app.p-lens.jp が表示するため）
 data/tiers.jsonl       店舗ごとのコーナーとレート（報告のあった店舗のみ）
 data/closed.jsonl      閉店した店舗
+data/merged.jsonl      もう載せていない id と、いま載せている店舗の id
 ```
 
 parlors.p-lens.jp で静的ファイルとして公開します。app.p-lens.jp は `parlors.jsonl`・`unplaced.jsonl`・`rejections.jsonl` と `tiers.jsonl` を読み、survey.p-lens.jp は `parlors.jsonl` と `unplaced.jsonl` を読んで、ここに反映される報告を受け付けます。
@@ -48,6 +49,8 @@ parlors.p-lens.jp で静的ファイルとして公開します。app.p-lens.jp 
 | `submissions` | ある場合 | もとになった survey.p-lens.jp の報告 |
 
 二重に載っていた店舗や、地図に古い要素が残っていただけの店舗は閉店ではないので、行を消すだけで `closed.jsonl` には入れません。閉店した店舗の `id` はほかの店舗に使いません。同じ名前で新しい店舗が開くことはあるので、名前の重なりは調べません。`tiers.jsonl` の行は、その日にそうだったこととして残します。
+
+`merged.jsonl`：`{"id", "into"}`。二重に載っていた店舗は 1 行だけを残します。消した行の `id` と、いま載せている `id` の組で、前の `id` で持たれていたものがどの店舗のものかを示します。同じ店舗だと疑いなく言える組だけを載せ、おそらく同じとしてまとめた組は載せません。app.p-lens.jp も survey.p-lens.jp もまだ読みません。
 
 ### コーナーとレート（`tiers.jsonl`）
 

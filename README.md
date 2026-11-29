@@ -12,6 +12,7 @@ data/unplaced.jsonl    parlors known from the 貯玉補償基金 or their operat
 data/rejections.jsonl  submissions turned down, for app.p-lens.jp to show
 data/tiers.jsonl       each parlor's corners and their rates, for the parlors someone reported
 data/closed.jsonl      parlors that have closed
+data/merged.jsonl      ids no longer listed, and the parlor each is now listed as
 ```
 
 Published as static files at parlors.p-lens.jp. app.p-lens.jp reads
@@ -57,6 +58,12 @@ A parlor listed twice, or a map's old element, is no closing: its line is
 removed and does not go here. A closed parlor's `id` is never given to another.
 A new parlor may open under its name, so names are not held against each other.
 Its lines in `tiers.jsonl` stay, as what held on their days.
+
+`merged.jsonl`: `{"id", "into"}`. A parlor listed twice keeps one row; the `id`
+of the other is here, with the `id` it is now listed under, so that what was
+kept under the one can be told to be the other's. Only where the two are the
+same parlor beyond doubt: a pair merged as likely the same is not here.
+Neither app.p-lens.jp nor survey.p-lens.jp reads it.
 
 ### Corners and their rates (`tiers.jsonl`)
 

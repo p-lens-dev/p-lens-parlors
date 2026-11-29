@@ -267,11 +267,26 @@ const closedFindingsOf = async (file: string, listed: ReadonlyMap<string, string
   return { findings, ids: told }
 }
 
+/** The findings of the merged ids' file: an id listed or closed no longer, once, and the listed parlor it is now. */
+const mergedFindingsOf = async (file: string, listed: ReadonlyMap<string, string>, closedIds: ReadonlyMap<string, string>): Promise<readonly Finding[]> => {
+  const lines = (await Bun.file(join(import.meta.dir, "..", "data", file)).text()).split("\n").filter((line) => line !== "")
+  const told = new Set<string>()
+  return lines.flatMap((line, index) => {
+    const value = jsonOf(line)
+    const at = (message: string): Finding => ({ level: "error", file, line: index + 1, message })
+    if (!isJson(value) || !onlyKeys(value, ["id", "into"]) || !filled(value["id"]) || !filled(value["into"])) return [at("not an id and the id it is merged into")]
+    const { id, into } = value as { readonly id: string; readonly into: string }
+    const repeated = told.has(id)
+    told.add(id)
+    return [...(repeated ? [at(`id ${id} merged twice`)] : []), ...(listed.has(id) || closedIds.has(id) ? [at(`id ${id} merged, and listed or closed`)] : []), ...(listed.has(into) ? [] : [at(`merged into no listed parlor: ${into}`)])]
+  })
+}
+
 const seen = new Map<string, string>()
 const named = new Map<string, string>()
 const listed = [...(await findingsOf("parlors.jsonl", true, seen, named)), ...(await findingsOf("unplaced.jsonl", false, seen, named))]
 const closed = await closedFindingsOf("closed.jsonl", seen)
-const findings = [...listed, ...closed.findings, ...(await tiersFindingsOf("tiers.jsonl", new Map([...seen, ...closed.ids]))), ...(await renameFindingsOf("parlors.jsonl"))]
+const findings = [...listed, ...closed.findings, ...(await mergedFindingsOf("merged.jsonl", seen, closed.ids)), ...(await tiersFindingsOf("tiers.jsonl", new Map([...seen, ...closed.ids]))), ...(await renameFindingsOf("parlors.jsonl"))]
 const errors = findings.filter((finding) => finding.level === "error")
 const warnings = findings.filter((finding) => finding.level === "warning")
 for (const finding of errors.slice(0, 50)) console.error(`${finding.file}:${finding.line} ${finding.message}`)
