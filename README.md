@@ -135,13 +135,15 @@ chosen. Removing the file only stops the app filling them in.
   the operator's parlor was placed on an OpenStreetMap element, each member
   is placed on that same element. Names and addresses are facts; nothing
   else is taken from those sites.
-- **Parlors only OpenStreetMap knows** keep its name, and are listed only
-  where the element's own `addr:*` tags give an address down to the street
-  number: an element that says no more than where it stands is more often
-  a member of the fund or an operator's parlor drawn again, under a name
-  without its branch, than a parlor of its own. One whose name another placed parlor shares, widths, case, spaces and
-  marks aside, is left out: a P-Lens book keeps a parlor's savings under its
-  name, and two parlors under one name would be one account.
+- **Only the fund's members are taken from these sources.** A parlor that an
+  operator or OpenStreetMap names and the fund does not is not listed from
+  them, since they do not say whether it keeps savings; those once listed
+  that way, and members no longer on the fund's list, were removed on
+  2026-11-30, which says nothing of whether they are open. Many parlors keep
+  savings without the fund's guarantee, so one reported through
+  survey.p-lens.jp is listed, a member or not. No two parlors share a name: a P-Lens book
+  keeps a parlor's savings under its name, and two parlors under one name would
+  be one account.
 - **Prefectures** of parlors placed from OpenStreetMap were inferred from
   their position, and **readings** were generated with the place-name
   readings of [Geolonia 住所データ](https://github.com/geolonia/japanese-addresses)
