@@ -1525,7 +1525,7 @@
 {"id":"cf:aa98d1c643","name":"満月協和店","reading":"まんげつきょうわてん","prefecture":"茨城県","address":"筑西市門井1472-1","addressSource":"chodama","addressPrecision":"street","readingSource":"generated","checked":"2026-10-06"}
 {"id":"cf:e37378bfca","name":"マックス坂東","reading":"まっくすばんどう","prefecture":"茨城県","address":"坂東市辺田1142-2","addressSource":"chodama","addressPrecision":"street","readingSource":"generated","checked":"2026-10-06"}
 {"id":"cf:19bc052e07","name":"マルギン坂東店","reading":"まるぎんばんどうてん","prefecture":"茨城県","address":"坂東市長谷字島原口991-1","addressSource":"chodama","addressPrecision":"street","readingSource":"generated","checked":"2026-10-06"}
-{"id":"cf:8ed129f90f","name":"百万弗(江戸崎)","reading":"ひゃくまんえどさきおつ","prefecture":"茨城県","address":"稲敷市佐倉3230-7","addressSource":"chodama","addressPrecision":"street","readingSource":"generated","checked":"2026-10-06"}
+{"id":"cf:8ed129f90f","name":"百万弗(江戸崎)","reading":"ひゃくまんえどさきおつ","keywords":["ひゃくまんどる"],"prefecture":"茨城県","address":"稲敷市佐倉3230-7","addressSource":"chodama","addressPrecision":"street","readingSource":"generated","checked":"2026-10-06"}
 {"id":"cf:3fcd46ff6a","name":"ジュピター千代田店","reading":"じゅぴたーちよだてん","prefecture":"茨城県","address":"かすみがうら市下稲吉字逆西2633-176","addressSource":"chodama","addressPrecision":"street","readingSource":"generated","checked":"2026-10-06"}
 {"id":"cf:8344f60952","name":"満月岩瀬店","reading":"まんげついわせてん","prefecture":"茨城県","address":"桜川市御領1-55","addressSource":"chodama","addressPrecision":"street","readingSource":"generated","checked":"2026-10-06"}
 {"id":"cf:36455c4b0b","name":"フェニックス神栖","reading":"ふぇにっくすかみす","prefecture":"茨城県","address":"神栖市知手3420-19","addressSource":"chodama","addressPrecision":"street","readingSource":"generated","checked":"2026-10-06"}
