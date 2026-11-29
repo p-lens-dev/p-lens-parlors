@@ -214,8 +214,8 @@ to review and the record as GeoJSON.
    [p-lens-brokers](https://github.com/p-lens-dev/p-lens-brokers) as an
    observation.
 3. A report that a parlor is gone (`gone`): once it is known to have closed, move
-   it with `bun tools/close.ts --issue <number>` (`--closed YYYY-MM-DD` where the
-   day is known), or `--id` where no report said so; one that was never there has
+   it with `bun tools/close.ts --issue <number>` (the day
+   it closed is the report's where it says one; `--closed YYYY-MM-DD` says another), or `--id` where no report said so; one that was never there has
    its line removed
 4. `bun run check`
 5. Commit with `Closes #number` in the message, and get it onto `main`.

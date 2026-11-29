@@ -6,8 +6,8 @@
  *   bun tools/close.ts --id <id> [--closed YYYY-MM-DD] [--checked YYYY-MM-DD]
  *   bun tools/close.ts --issue <number> [--closed YYYY-MM-DD]
  *
- * By an issue, the parlor, the day it was seen gone and the report are the
- * issue's. A parlor that was never there — listed twice, or a map's old
+ * By an issue, the parlor, the day it was seen gone, the day it closed where
+ * the report says one and the report are the issue's; `--closed` says another. A parlor that was never there — listed twice, or a map's old
  * element — is no closing: its line is removed instead. It writes `data/`
  * and runs the check, puts everything back where that fails, and commits
  * nothing.
@@ -37,13 +37,15 @@ const dayGiven = (name: string): string | undefined => {
 }
 
 /** What is said of a closing: whose, the day it was seen, and the report that said so, where one did. */
-type Said = { readonly id: string; readonly checked: string; readonly submission: string | undefined }
+type Said = { readonly id: string; readonly checked: string; readonly closed: string | undefined; readonly submission: string | undefined }
 
 const saidByIssue = async (number: string): Promise<Said> => {
   const response = await fetch(`https://api.github.com/repos/${REPOSITORY}/issues/${number}`, { headers: { accept: "application/vnd.github+json", "user-agent": "p-lens-parlors-close" } })
   if (!response.ok) return fail(`#${number} が読めない: ${response.status}`)
   const read = featureOf((await response.json()) as Issue, "gone")
-  return typeof read === "string" ? fail(`#${number}: ${read}`) : { id: String(read.subject["id"]), checked: String(read.provenance["observedOn"]), submission: String(read.properties["id"]) }
+  if (typeof read === "string") return fail(`#${number}: ${read}`)
+  const goneOn = read.observation["goneOn"]
+  return { id: String(read.subject["id"]), checked: String(read.provenance["observedOn"]), closed: typeof goneOn === "string" ? goneOn : undefined, submission: String(read.properties["id"]) }
 }
 
 const textOf = async (file: string): Promise<string> => ((source) => source.exists().then((there) => (there ? source.text() : "")))(Bun.file(join(ROOT, "data", file)))
@@ -54,8 +56,8 @@ const linesOf = (text: string): readonly string[] => text.split("\n").filter((li
 
 const issue = given("issue")
 const id = given("id")
-const closed = dayGiven("closed")
-const said = issue !== undefined ? await saidByIssue(issue) : id !== undefined ? { id, checked: dayGiven("checked") ?? new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" }), submission: undefined } : fail("--issue か --id が要る")
+const said = issue !== undefined ? await saidByIssue(issue) : id !== undefined ? { id, checked: dayGiven("checked") ?? new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" }), closed: undefined, submission: undefined } : fail("--issue か --id が要る")
+const closed = dayGiven("closed") ?? said.closed
 
 const before = new Map(await Promise.all([...LISTED, CLOSED].map(async (file) => [file, await textOf(file)] as const)))
 const idOf = (line: string): unknown => (JSON.parse(line) as Json)["id"]
