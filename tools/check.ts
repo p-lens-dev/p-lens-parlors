@@ -204,6 +204,32 @@ const tiersFindingsOf = async (file: string, parlors: ReadonlyMap<string, string
   })
 }
 
+/** Every problem of one line of where parlors are about: of one parlor, worked out from an address, to a block or a town. */
+const approximateFindings = (value: unknown, parlors: ReadonlyMap<string, string>, told: ReadonlySet<string>): readonly string[] => {
+  if (!isJson(value)) return ["not a JSON object"]
+  const { id, address, lat, lon, precision } = value
+  return [
+    ...(onlyKeys(value, ["id", "address", "lat", "lon", "precision"]) ? [] : ["a field the format does not have"]),
+    ...(filled(id) && parlors.has(id) ? [] : [`id of no listed parlor: ${String(id)}`]),
+    ...(filled(id) && told.has(id) ? [`id ${id} twice`] : []),
+    ...(filled(address) ? [] : ["address missing"]),
+    ...(inJapan(lat, lon) ? [] : ["not a position in Japan"]),
+    ...(precision === "block" || precision === "town" ? [] : ["precision neither block nor town"]),
+  ]
+}
+
+/** The findings of the file of where parlors are about. Like the corners', it is tied to the list by a parlor's id and can be taken away whole; a parlor it has no line of is none of its findings. */
+const approximateFindingsOf = async (file: string, parlors: ReadonlyMap<string, string>): Promise<readonly Finding[]> => {
+  const lines = (await Bun.file(join(import.meta.dir, "..", "data", file)).text()).split("\n").filter((line) => line !== "")
+  const told = new Set<string>()
+  return lines.flatMap((line, index) => {
+    const value = jsonOf(line)
+    const found = approximateFindings(value, parlors, told).map((message): Finding => ({ level: "error", file, line: index + 1, message }))
+    if (isJson(value) && typeof value["id"] === "string") told.add(value["id"])
+    return found
+  })
+}
+
 const FILES = ["parlors.jsonl", "unplaced.jsonl", "closed.jsonl", "merged.jsonl"] as const
 
 /** A line of one of the files, by the id it is of. */
@@ -305,7 +331,7 @@ const seen = new Map<string, string>()
 const named = new Map<string, string>()
 const listed = [...(await findingsOf("parlors.jsonl", true, seen, named)), ...(await findingsOf("unplaced.jsonl", false, seen, named))]
 const closed = await closedFindingsOf("closed.jsonl", seen, named)
-const findings = [...listed, ...closed.findings, ...(await mergedFindingsOf("merged.jsonl", seen, closed.ids)), ...(await tiersFindingsOf("tiers.jsonl", new Map([...seen, ...closed.ids]))), ...(await changesFindingsOf())]
+const findings = [...listed, ...closed.findings, ...(await mergedFindingsOf("merged.jsonl", seen, closed.ids)), ...(await tiersFindingsOf("tiers.jsonl", new Map([...seen, ...closed.ids]))), ...(await approximateFindingsOf("approximate.jsonl", new Map([...seen, ...closed.ids]))), ...(await changesFindingsOf())]
 const errors = findings.filter((finding) => finding.level === "error")
 const warnings = findings.filter((finding) => finding.level === "warning")
 for (const finding of errors.slice(0, 50)) console.error(`${finding.file}:${finding.line} ${finding.message}`)

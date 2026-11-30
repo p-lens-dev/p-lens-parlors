@@ -11,6 +11,7 @@ data/parlors.jsonl     parlors with a position
 data/unplaced.jsonl    parlors known from the 貯玉補償基金 or their operator, not yet placed on the map
 data/rejections.jsonl  submissions turned down, for app.p-lens.jp to show
 data/tiers.jsonl       each parlor's corners and their rates, for the parlors someone reported
+data/approximate.jsonl about where each parlor is, worked out by machine from its address and not seen
 data/closed.jsonl      parlors that have closed
 data/merged.jsonl      ids no longer listed, and the parlor each is now listed as
 ```
@@ -117,6 +118,72 @@ app.p-lens.jp reads the rental and the special prizes of its 4-yen pachinko and
 20-yen pachislot corners, and fills them into a play's terms as a parlor is
 chosen. Removing the file only stops the app filling them in.
 
+## About where a parlor is
+
+`approximate.jsonl`: `{"id", "address", "lat", "lon", "precision"}`. About
+where a parlor is, worked out by machine from its address. **Nobody has seen
+it to be there, and it is not to be used as the parlor's position.** It is
+never a parlor's `lat` and `lon` in the list, and is not to be put into
+OpenStreetMap.
+
+| field | | |
+|---|---|---|
+| `id` | always | the parlor's `id` |
+| `address` | always | the address it was worked out from, prefecture and all; where the parlor's is another now, the line is out of date |
+| `lat`, `lon` | always | the point given for the block or the town (WGS84) |
+| `precision` | always | `block` (街区) or `town` (町丁目) |
+
+A parlor it could not be worked out for has no line. The file is tied to the
+list by `id` and nothing else, and can be removed alone.
+
+It is what a reported position is held against, so that one far from the
+address waits for a person ("Taking a report in"). `bun tools/approximate.ts`
+makes it anew.
+
+### Why 位置参照情報 may be used
+
+Judged on 2026-12-01 from what follows. It is not legal advice.
+
+- **Above all, MLIT itself has allowed its use in OpenStreetMap.** In July 2012
+  OpenStreetMap Foundation Japan (OSMFJ) asked MLIT's National and Regional
+  Policy Bureau, and was answered that importing 位置参照情報 into
+  OpenStreetMap is no problem
+  ([OpenStreetMap Wiki: 位置参照情報](https://wiki.openstreetmap.org/wiki/JA:MLIT_ISJ)).
+  OpenStreetMap is a database under the ODbL, as this list is. The condition is
+  that the source be stated, which in OpenStreetMap the source tag and a page
+  of the wiki are taken to do.
+- **OpenStreetMap treats it as compatible with the ODbL.** The
+  [plan of its import (2019)](https://wiki.openstreetmap.org/wiki/JA:MLIT_ISJ/import2019_outline)
+  names the permission of 2012 and gives its compatibility with the ODbL as
+  checked, with no problem.
+- **Its terms apply PDL1.0 to it.** The [terms of 国土数値情報ダウンロードサイト](https://nlftp.mlit.go.jp/ksj/other/agreement.html)
+  (in force from 2026-03-23) apply the Public Data License 1.0 to the site's
+  content, the download service of 位置参照情報 included, where no other notice
+  is given.
+- **PDL1.0 allows copying, adapting and publishing, commercially too.**
+  [PDL1.0](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0)
+  says it is compatible with CC BY 4.0 and lets its content be used under
+  CC BY. It also says numerical data is not protected by copyright and may be
+  used freely. It asks that the source be stated, that editing and who edited
+  be stated, and that the result not be passed off as the government's.
+- **The terms of 位置参照情報 foresee results being published.** They
+  [ask](https://nlftp.mlit.go.jp/isj/agreement.html) for the source, and as far as possible
+  the year, the files' names and who edited them, as given below.
+- **PDL1.0 is judged compatible with the ODbL.** The OpenStreetMap Foundation's
+  Licensing Working Group found it so where unvaried
+  ([PDL Japan and variants](https://osmfoundation.org/wiki/PDL_Japan_and_variants),
+  minutes of 2025-10-06). Further conditions it reviews one by one, and names
+  citation formats and noting modifications as compatible ones.
+
+What is not settled: the answer of 2012 was given of OpenStreetMap, under the
+terms before PDL1.0, and MLIT has not been asked of this list. 位置参照情報
+itself is not among those the working group has approved one by one. PDL1.0
+leaves third parties' rights to the user to check, and the terms say place
+names draw on private maps too. So place names are used only to match
+addresses, and only the points and the addresses the list already had are
+published. That the positions are not seen to be the parlors' is why this
+file is not to go into OpenStreetMap.
+
 ## Where the data comes from
 
 - **The parlors, their names and their addresses** come first from the member
@@ -161,6 +228,13 @@ chosen. Removing the file only stops the app filling them in.
   [Sudachi](https://github.com/WorksApplications/Sudachi) (SudachiDict,
   Apache-2.0). A generated reading may be wrong; corrections are welcome
   through survey.p-lens.jp.
+- **About where a parlor is** (`approximate.jsonl`) was worked out with
+  位置参照情報 of 国土交通省 (MLIT): the point it gives for the block or the
+  town of the parlor's address. It is not a position MLIT gives for a parlor.
+  出典：[位置参照情報ダウンロードサービス](https://nlftp.mlit.go.jp/isj/)（国土交通省）、[公共データ利用規約（第1.0版）](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0)（PDL1.0）.
+  Made by P-Lens contributors from 街区レベル位置参照情報 (2025, 24.0a,
+  `01_2025.csv` to `47_2025.csv`) and 大字・町丁目レベル位置参照情報 (2025,
+  19.0b, `01_2025.csv` to `47_2025.csv`), 国土交通省.
 - **Corners and their rates** come from reports taken at survey.p-lens.jp and
   nowhere else: what the reporter saw on the parlor's boards, or found in
   taking prizes there and to the broker. Nothing is taken from another site.
@@ -174,7 +248,9 @@ or any other database whose terms forbid it.
 ## Using it
 
 Attribute as **"© P-Lens contributors, © OpenStreetMap contributors"** and
-keep a database derived from this one under the ODbL.
+keep a database derived from this one under the ODbL. Where `approximate.jsonl`
+is used, attribute **"位置参照情報（国土交通省）をもとに P-Lens contributors 作成"**
+too, and say that the position is approximate.
 
 ## Checking it
 
@@ -249,7 +325,8 @@ corner by corner and field by field, the report added to its `submissions`
 (one line a parlor a day, as ever). A wrong or made-up report goes in as it
 is, and the next right one puts it right.
 
-A report that would move a placed parlor, reports more than 30 m apart, a
+A report further from where its parlor's address is about
+(`approximate.jsonl`) than 1 km for a block or 3 km for a town, one that would move a placed parlor, reports more than 30 m apart, a
 correction of anything besides the corners, and every other report are
 labelled `needs-review` with the reason in a comment, and taken in by hand as
 above. Taking the label off and running the workflow by hand

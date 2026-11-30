@@ -3,8 +3,8 @@
  * position for a parlor that has none, or one that agrees with where a
  * parlor is already placed; and a correction that says nothing but a
  * parlor's corners and their special prizes, added to `tiers.jsonl` as
- * what was checked that day. Everything else — a position that would move
- * a placed parlor, reports that disagree, a correction of anything else,
+ * what was checked that day. Everything else — a position far from where the
+ * parlor's address is about, one that would move a placed parlor, reports that disagree, a correction of anything else,
  * any other kind of report — is left to a person, labelled `needs-review`
  * with the reason.
  *
@@ -18,6 +18,7 @@
  */
 import { join } from "node:path"
 
+import { metres, type Place } from "./place"
 import { featureOf, isJson, isNickname, SOURCES, type Issue, type Json } from "./report"
 
 const REPOSITORY = process.env["GITHUB_REPOSITORY"] ?? "p-lens/p-lens-parlors"
@@ -30,6 +31,9 @@ const HOLD = "needs-review"
 
 /** How far apart, in metres, two pins of one parlor may lie and still be taken as agreeing. */
 const NEAR = 30
+
+/** How far, in metres, a position may lie from where its parlor is about, as its address was worked out to (`approximate.jsonl`): a town's point stands for far more ground than a block's. */
+const FAR = { block: 1_000, town: 3_000 } as const
 
 const AUTHOR = { name: "P-Lens contributors", email: "338057823+p-lens@users.noreply.github.com" }
 
@@ -212,15 +216,6 @@ const cornerReportOf = (issue: Issue): CornerReport | string => {
   return { issue: issue.number, submission: String(properties["id"]), subject: String(subject["id"]), source, observedOn: String(provenance["observedOn"]), corners }
 }
 
-/** Metres between two positions, on a sphere: close enough for pins a few dozen metres apart. */
-const metres = (a: { readonly lat: number; readonly lon: number }, b: { readonly lat: number; readonly lon: number }): number => {
-  const radians = Math.PI / 180
-  const dLat = (b.lat - a.lat) * radians
-  const dLon = (b.lon - a.lon) * radians
-  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * radians) * Math.cos(b.lat * radians) * Math.sin(dLon / 2) ** 2
-  return 2 * 6_371_000 * Math.asin(Math.sqrt(h))
-}
-
 const widest = (reports: readonly Report[]): number => Math.max(0, ...reports.flatMap((a) => reports.map((b) => metres(a, b))))
 
 const readLines = async (file: string): Promise<string[]> => (await Bun.file(join(DATA, file)).text()).split("\n").filter((line) => line !== "")
@@ -298,6 +293,21 @@ const planFor = (reports: readonly Report[], unplaced: ReadonlyMap<string, Parlo
   return { kind: "confirm", parlor: standing, kept, superseded, distance }
 }
 
+/** Where a parlor is about, worked out from the address it has now; none where it could not be, or was from another address. */
+const aboutOf = (parlor: Parlor, approximate: readonly string[]): { readonly place: Place; readonly precision: keyof typeof FAR } | undefined => {
+  const found = approximate.map((line) => JSON.parse(line) as Json).find((value) => value["id"] === parlor.id && value["address"] === `${String(parlor["prefecture"])}${String(parlor["address"])}`)
+  return found === undefined ? undefined : { place: { lat: Number(found["lat"]), lon: Number(found["lon"]) }, precision: found["precision"] === "block" ? "block" : "town" }
+}
+
+/** Why a plan that would place a parlor is left to a person, where its position is far from where the parlor's address is about. */
+const farReason = (plan: Plan, approximate: readonly string[]): string | undefined => {
+  if (plan.kind !== "place") return undefined
+  const about = aboutOf(plan.parlor, approximate)
+  if (about === undefined) return undefined
+  const distance = metres(plan.chosen, about.place)
+  return distance <= FAR[about.precision] ? undefined : `住所から割り出したおおよその位置（${about.precision === "block" ? "街区" : "町丁目"}の代表点）から ${(distance / 1000).toFixed(1)} km 離れている`
+}
+
 const messageOf = (plan: Exclude<Plan, { kind: "hold" }>): string => {
   const all = [...plan.kept, ...plan.superseded]
   if (plan.kind === "confirm") {
@@ -341,6 +351,11 @@ for (const group of Map.groupBy(fresh, (report) => report.subject).values()) {
   const plan = planFor(group, byId(unplacedLines), byId(parlorLines))
   if (plan.kind === "hold") {
     await hold(plan.reports.map((report) => report.issue), plan.reason)
+    continue
+  }
+  const far = farReason(plan, await readLines("approximate.jsonl"))
+  if (far !== undefined) {
+    await hold(group.map((report) => report.issue), far)
     continue
   }
   const line = (parlor: Parlor): string => JSON.stringify(parlor)
