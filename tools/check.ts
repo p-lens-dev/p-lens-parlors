@@ -267,7 +267,7 @@ const closedFindingsOf = async (file: string, listed: ReadonlyMap<string, string
   return { findings, ids: told }
 }
 
-/** The findings of the merged ids' file: an id listed or closed no longer, once, and the listed parlor it is now. */
+/** The findings of the merged ids' file: an id listed or closed no longer, once, and the parlor it is now — listed, or closed since: what was kept under the id is that parlor's all the same. */
 const mergedFindingsOf = async (file: string, listed: ReadonlyMap<string, string>, closedIds: ReadonlyMap<string, string>): Promise<readonly Finding[]> => {
   const lines = (await Bun.file(join(import.meta.dir, "..", "data", file)).text()).split("\n").filter((line) => line !== "")
   const told = new Set<string>()
@@ -278,7 +278,7 @@ const mergedFindingsOf = async (file: string, listed: ReadonlyMap<string, string
     const { id, into } = value as { readonly id: string; readonly into: string }
     const repeated = told.has(id)
     told.add(id)
-    return [...(repeated ? [at(`id ${id} merged twice`)] : []), ...(listed.has(id) || closedIds.has(id) ? [at(`id ${id} merged, and listed or closed`)] : []), ...(listed.has(into) ? [] : [at(`merged into no listed parlor: ${into}`)])]
+    return [...(repeated ? [at(`id ${id} merged twice`)] : []), ...(listed.has(id) || closedIds.has(id) ? [at(`id ${id} merged, and listed or closed`)] : []), ...(listed.has(into) || closedIds.has(into) ? [] : [at(`merged into no parlor listed or closed: ${into}`)])]
   })
 }
 

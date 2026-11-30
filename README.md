@@ -63,6 +63,7 @@ Its lines in `tiers.jsonl` stay, as what held on their days.
 of the other is here, with the `id` it is now listed under, so that what was
 kept under the one can be told to be the other's. Only where the two are the
 same parlor beyond doubt: a pair merged as likely the same is not here.
+The line stays where that parlor closes.
 Neither app.p-lens.jp nor survey.p-lens.jp reads it.
 
 ### Corners and their rates (`tiers.jsonl`)
