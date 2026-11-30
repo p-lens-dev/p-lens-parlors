@@ -14,7 +14,7 @@ data/closed.jsonl      閉店した店舗
 data/merged.jsonl      もう載せていない id と、いま載せている店舗の id
 ```
 
-parlors.p-lens.jp で静的ファイルとして公開します。app.p-lens.jp は `parlors.jsonl`・`unplaced.jsonl`・`rejections.jsonl`・`merged.jsonl` と `tiers.jsonl` を読み、survey.p-lens.jp は `parlors.jsonl` と `unplaced.jsonl` を読んで、ここに反映される報告を受け付けます。
+parlors.p-lens.jp で静的ファイルとして公開します。app.p-lens.jp は `parlors.jsonl`・`unplaced.jsonl`・`rejections.jsonl`・`merged.jsonl`・`tiers.jsonl` と `approximate.jsonl` を読み、survey.p-lens.jp は `parlors.jsonl`・`unplaced.jsonl` と `approximate.jsonl` を読んで、ここに反映される報告を受け付けます。
 
 ## 形式
 
@@ -103,7 +103,7 @@ app.p-lens.jp は、このファイルから 4円パチンコと 20円スロッ�
 
 割り出せなかった店舗の行はありません。一覧とは `id` だけでつながっていて、このファイルだけを消せます。
 
-報告された座標が住所からかけ離れていないかを確かめるのに使います（「報告を取り込む」）。`bun tools/approximate.ts` で作り直せます。
+報告された座標が住所からかけ離れていないかを確かめるのに使います（「報告を取り込む」）。座標のない店舗を、survey.p-lens.jp は地図に「？」で示し、app.p-lens.jp は近い順に並べるのに使います。どちらでも、座標の報告は求めたままです。`bun tools/approximate.ts` で作り直せます。
 
 ### 位置参照情報を使えると判断した根拠
 

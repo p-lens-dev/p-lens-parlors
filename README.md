@@ -17,8 +17,9 @@ data/merged.jsonl      ids no longer listed, and the parlor each is now listed a
 ```
 
 Published as static files at parlors.p-lens.jp. app.p-lens.jp reads
-`parlors.jsonl`, `unplaced.jsonl`, `rejections.jsonl` and `tiers.jsonl`; survey.p-lens.jp reads `parlors.jsonl`
-and `unplaced.jsonl` and takes reports that end up here.
+`parlors.jsonl`, `unplaced.jsonl`, `rejections.jsonl`, `merged.jsonl`,
+`tiers.jsonl` and `approximate.jsonl`; survey.p-lens.jp reads `parlors.jsonl`,
+`unplaced.jsonl` and `approximate.jsonl` and takes reports that end up here.
 
 ## Format
 
@@ -137,7 +138,10 @@ A parlor it could not be worked out for has no line. The file is tied to the
 list by `id` and nothing else, and can be removed alone.
 
 It is what a reported position is held against, so that one far from the
-address waits for a person ("Taking a report in"). `bun tools/approximate.ts`
+address waits for a person ("Taking a report in"). Of parlors with no
+position, survey.p-lens.jp shows it on the map as a question mark, and
+app.p-lens.jp puts them in order of nearness by it; both go on asking for the
+position. `bun tools/approximate.ts`
 makes it anew.
 
 ### Why 位置参照情報 may be used
