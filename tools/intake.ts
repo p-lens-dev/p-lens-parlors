@@ -18,7 +18,7 @@
  */
 import { join } from "node:path"
 
-import { featureOf, isJson, SOURCES, type Issue, type Json } from "./report"
+import { featureOf, isJson, isNickname, SOURCES, type Issue, type Json } from "./report"
 
 const REPOSITORY = process.env["GITHUB_REPOSITORY"] ?? "p-lens/p-lens-parlors"
 const TOKEN = process.env["GITHUB_TOKEN"]
@@ -47,6 +47,8 @@ type Report = {
   readonly observedOn: string
   readonly takenAt: string
   readonly contributor: string
+  /** The name the reporter wrote to be published under, where they wrote one. */
+  readonly nickname: string | undefined
 }
 
 type Parlor = Record<string, unknown> & { readonly id: string; readonly name: string }
@@ -102,6 +104,7 @@ const reportOf = (issue: Issue): Report | string => {
     observedOn: String(provenance["observedOn"]),
     takenAt: String(properties["takenAt"]),
     contributor: String(provenance["contributor"]),
+    nickname: isNickname(provenance["nickname"]) ? provenance["nickname"] : undefined,
   }
 }
 
@@ -224,10 +227,10 @@ const readLines = async (file: string): Promise<string[]> => (await Bun.file(joi
 
 const writeLines = (file: string, lines: readonly string[]): Promise<number> => Bun.write(join(DATA, file), lines.map((line) => `${line}\n`).join(""))
 
-/** The parlor with a position, its fields in the order the list writes them: `lat` and `lon` after the address, as placed parlors have them. */
-const placedAt = (parlor: Parlor, lat: number, lon: number): Parlor => {
+/** The parlor placed where a report has it, its fields in the order the list writes them: `lat` and `lon` after the address, as placed parlors have them, then whom its position is credited to, where the report names one. */
+const placedAt = (parlor: Parlor, { lat, lon, nickname }: Report): Parlor => {
   const after = ["addressPrecision", "addressSource", "address", "prefecture"].find((key) => key in parlor) ?? "name"
-  return Object.fromEntries(Object.entries(parlor).flatMap(([key, value]) => (key === after ? [[key, value], ["lat", lat], ["lon", lon]] : [[key, value]]))) as Parlor
+  return Object.fromEntries(Object.entries(parlor).flatMap(([key, value]) => (key === after ? [[key, value], ["lat", lat], ["lon", lon], ...(nickname === undefined ? [] : [["positionedBy", nickname]])] : [[key, value]]))) as Parlor
 }
 
 const latest = (...days: readonly unknown[]): string => days.filter((day): day is string => typeof day === "string").sort().at(-1) ?? ""
@@ -343,7 +346,7 @@ for (const group of Map.groupBy(fresh, (report) => report.subject).values()) {
   const line = (parlor: Parlor): string => JSON.stringify(parlor)
   if (plan.kind === "place") {
     await writeLines("unplaced.jsonl", unplacedLines.filter((each) => (JSON.parse(each) as Parlor).id !== plan.parlor.id))
-    await writeLines("parlors.jsonl", [...parlorLines, line(withSubmissions(placedAt(plan.parlor, plan.chosen.lat, plan.chosen.lon), plan.kept))])
+    await writeLines("parlors.jsonl", [...parlorLines, line(withSubmissions(placedAt(plan.parlor, plan.chosen), plan.kept))])
   } else {
     await writeLines("parlors.jsonl", parlorLines.map((each) => ((JSON.parse(each) as Parlor).id === plan.parlor.id ? line(withSubmissions(plan.parlor, plan.kept)) : each)))
   }

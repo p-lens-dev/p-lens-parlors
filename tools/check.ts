@@ -16,6 +16,8 @@
  */
 import { join } from "node:path"
 
+import { isNickname } from "./report"
+
 const PREFECTURES = new Set([
   "北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県", "茨城県", "栃木県", "群馬県", "埼玉県", "千葉県", "東京都", "神奈川県",
   "新潟県", "富山県", "石川県", "福井県", "山梨県", "長野県", "岐阜県", "静岡県", "愛知県", "三重県", "滋賀県", "京都府", "大阪府", "兵庫県",
@@ -45,7 +47,7 @@ const filled = (value: unknown): value is string => typeof value === "string" &&
 /** Every problem of one parlor line; a placed parlor needs a position, an unplaced one must not have one. */
 const parlorFindings = (value: unknown, placed: boolean): readonly { readonly level: Finding["level"]; readonly message: string }[] => {
   if (!isJson(value)) return [{ level: "error", message: "not a JSON object" }]
-  const { id, name, reading, keywords, fundName, prefecture, address, addressSource, addressPrecision, lat, lon, officialName, officialUrl } = value
+  const { id, name, reading, keywords, fundName, prefecture, address, addressSource, addressPrecision, lat, lon, positionedBy, officialName, officialUrl } = value
   const addressDescribed = address === undefined ? addressSource === undefined && addressPrecision === undefined : ADDRESS_SOURCES.has(String(addressSource)) && ADDRESS_PRECISIONS.has(String(addressPrecision))
   return [
     ...(filled(id) ? [] : [{ level: "error" as const, message: "id missing" }]),
@@ -62,6 +64,7 @@ const parlorFindings = (value: unknown, placed: boolean): readonly { readonly le
     ...(placed
       ? inJapan(lat, lon) ? [] : [{ level: "error" as const, message: "placed parlor without a position in Japan" }]
       : lat === undefined && lon === undefined ? [] : [{ level: "error" as const, message: "unplaced parlor with a position" }]),
+    ...(positionedBy === undefined || (placed && isNickname(positionedBy)) ? [] : [{ level: "error" as const, message: "positionedBy not a nickname, or of a parlor without a position" }]),
     ...(placed && address === undefined ? [{ level: "warning" as const, message: "no address" }] : []),
   ]
 }

@@ -10,6 +10,13 @@ const SURVEY_BOT = "p-lens-survey[bot]"
 
 export const SOURCES: Readonly<Record<string, string>> = { "on-site": "seen on site", publication: "read from the operator's own site" }
 
+/** The most characters of a nickname survey.p-lens.jp takes. */
+const LONGEST_NICKNAME = 12
+
+/** Whether a text is a nickname as survey.p-lens.jp takes one: on one line, with nothing unprintable in it, and no longer than it may be. */
+export const isNickname = (value: unknown): value is string =>
+  typeof value === "string" && value !== "" && value === value.trim() && [...value].length <= LONGEST_NICKNAME && !/[\p{Cc}\p{Zl}\p{Zp}]/u.test(value)
+
 /** What every survey report an issue holds is made of, read from its last JSON block, or why it cannot be read as one to take in. */
 export type Feature = { readonly properties: Json; readonly observation: Json; readonly subject: Json; readonly provenance: Json; readonly source: string }
 

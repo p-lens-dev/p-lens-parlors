@@ -36,6 +36,7 @@ One parlor a line:
 | `addressSource` | with `address` | `operator` (its own site), `chodama` (the 貯玉補償基金's member list), `osm-tags` (the element's `addr:*`), or `osm-areas` (the OpenStreetMap administrative areas its position falls in) |
 | `addressPrecision` | with `address` | `street` (down to the number), `town` (町丁目), or `municipality` (市区町村) |
 | `lat`, `lon` | placed only | WGS84 |
+| `positionedBy` | sometimes, placed only | the nickname the reporter of its position wrote to be published under, up to 12 characters; anyone may write any. Goes with the position: one placed elsewhere loses it, or has the new reporter's |
 | `osm` | when placed | the OpenStreetMap element |
 | `officialName`, `officialUrl` | when known | as the operator publishes them |
 | `readingSource` | always | `official-branch`, `reported` (as a first-hand report gave it) or `generated` |

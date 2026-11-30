@@ -32,6 +32,7 @@ parlors.p-lens.jp で静的ファイルとして公開します。app.p-lens.jp 
 | `addressSource` | `address` とともに | `operator`（運営会社のサイト）、`chodama`（貯玉補償基金の加盟店一覧）、`osm-tags`（要素の `addr:*`）、`osm-areas`（位置が含まれる OpenStreetMap の行政区域）のいずれか |
 | `addressPrecision` | `address` とともに | `street`（番地まで）、`town`（町丁目まで）、`municipality`（市区町村まで）のいずれか |
 | `lat`, `lon` | 位置のある店舗のみ | WGS84 |
+| `positionedBy` | 座標のある店舗で、ある場合 | 座標の報告者が、公開のために書いたハンドルネーム（12文字まで）。誰でも好きな名前を書けます。座標に付くもので、別の座標に直したら消すか、新しい報告者のものにします |
 | `osm` | 置かれている場合 | OpenStreetMap の要素 |
 | `officialName`, `officialUrl` | 分かる場合 | 運営会社が公表しているもの |
 | `readingSource` | 必ず | `official-branch` または `generated` |
