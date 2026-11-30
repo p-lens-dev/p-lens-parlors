@@ -2797,7 +2797,7 @@
 {"id":"cf:facd3b59cd","address":"埼玉県所沢市大字中富1625-1","lat":35.815502,"lon":139.482824,"precision":"block"}
 {"id":"cf:fad2045c3a","address":"大阪府高槻市辻子3-6-6","lat":34.832219,"lon":135.629141,"precision":"block"}
 {"id":"cf:fadddbed39","address":"熊本県熊本市北区弓削4-13-26","lat":32.856713,"lon":130.786061,"precision":"block"}
-{"id":"cf:faef40e087","address":"宮城県富谷市富谷町成田1-8-2","lat":38.393236,"lon":140.888399,"precision":"town"}
+{"id":"cf:faef40e087","address":"宮城県富谷市成田一丁目8番地2","lat":38.363106,"lon":140.890762,"precision":"block"}
 {"id":"cf:faf015061f","address":"栃木県栃木市城内町2-53-35","lat":36.36604,"lon":139.750406,"precision":"block"}
 {"id":"cf:fb01d17700","address":"岩手県滝沢市巣子992-14","lat":39.774961,"lon":141.126215,"precision":"town"}
 {"id":"cf:fb532f211c","address":"東京都大田区西蒲田7-46-7","lat":35.562866,"lon":139.714756,"precision":"block"}
