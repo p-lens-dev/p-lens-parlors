@@ -5,11 +5,14 @@
  *
  *   bun tools/check.ts
  *
- * A placed parlor whose written name differs from the one on main is an
- * error too, since app.p-lens.jp keeps its savings under that name. A rename
- * meant on purpose names the parlor's id in ALLOW_RENAME (comma-separated):
+ * What is listed is held against main, too. An app.p-lens.jp book knows a
+ * parlor by its id, so a parlor may be renamed: its old name is kept in
+ * `keywords`, to be found by. A parlor renamed and moved at once may be
+ * another given its id, and an id gone from every file leaves what books kept
+ * under it nowhere; each is an error unless its id is named:
  *
- *   ALLOW_RENAME=cf:0123456789 bun tools/check.ts
+ *   ALLOW_RENAME=cf:0123456789 bun tools/check.ts   (a name that was never its own, or a move that is one)
+ *   ALLOW_GONE=cf:0123456789 bun tools/check.ts     (a parlor that is to be listed no longer, neither closed nor merged)
  */
 import { join } from "node:path"
 
@@ -198,39 +201,50 @@ const tiersFindingsOf = async (file: string, parlors: ReadonlyMap<string, string
   })
 }
 
-/**
- * The names placed parlors are written under, by id, in a file's text.
- */
-const writtenNamesOf = (text: string): ReadonlyMap<string, { readonly name: string; readonly line: number }> =>
-  new Map(
-    text.split("\n").flatMap((line, index) => {
-      const value = jsonOf(line)
-      const name = isJson(value) ? writtenName(value) : undefined
-      return isJson(value) && typeof value["id"] === "string" && name !== undefined ? [[value["id"], { name, line: index + 1 }] as const] : []
-    }),
-  )
+const FILES = ["parlors.jsonl", "unplaced.jsonl", "closed.jsonl", "merged.jsonl"] as const
 
-/**
- * The placed parlors written under another name than on main, the last
- * published list (origin/main, else HEAD). A P-Lens book keeps a parlor's
- * savings under the name it writes, so renaming a placed parlor leaves the
- * savings already written under the old name behind. Only a rename named in
- * ALLOW_RENAME passes. Without git, or without a main to compare with, there
- * is nothing to hold the file against.
- */
-const renameFindingsOf = async (file: string): Promise<readonly Finding[]> => {
-  const shown = ["origin/main", "HEAD"]
+/** A line of one of the files, by the id it is of. */
+type Lined = { readonly file: string; readonly line: number; readonly value: Json }
+
+const linesById = (file: string, text: string): readonly (readonly [string, Lined])[] =>
+  text.split("\n").flatMap((written, index) => {
+    const value = jsonOf(written)
+    return isJson(value) && typeof value["id"] === "string" ? [[value["id"], { file, line: index + 1, value }] as const] : []
+  })
+
+/** A file as main has it, the last published list (origin/main, else HEAD); none without git, or without a main that has it. */
+const onMain = (file: string): string =>
+  ["origin/main", "HEAD"]
     .map((ref) => Bun.spawnSync(["git", "show", `${ref}:data/${file}`], { cwd: join(import.meta.dir, ".."), stderr: "ignore" }))
     .find((result) => result.exitCode === 0)
-  if (shown === undefined) return []
-  const allowed = new Set((process.env["ALLOW_RENAME"] ?? "").split(",").map((id) => id.trim()).filter((id) => id !== ""))
-  const before = writtenNamesOf(shown.stdout.toString())
-  const now = writtenNamesOf(await Bun.file(join(import.meta.dir, "..", "data", file)).text())
-  return [...now].flatMap(([id, { name, line }]) => {
-    const was = before.get(id)?.name
-    return was === undefined || was === name || allowed.has(id)
-      ? []
-      : [{ level: "error" as const, file, line, message: `${id} renamed from ${was} to ${name}: its savings are kept under the old name (ALLOW_RENAME=${id} if meant)` }]
+    ?.stdout.toString() ?? ""
+
+const allowedBy = (variable: string): ReadonlySet<string> => new Set((process.env[variable] ?? "").split(",").map((id) => id.trim()).filter((id) => id !== ""))
+
+/** Whether a parlor is found by a name, as app.p-lens.jp searches: by its names and its keywords. */
+const isFoundBy = ({ name, officialName, keywords }: Json, wanted: string): boolean =>
+  [name, officialName, ...(Array.isArray(keywords) ? keywords : [])].some((text) => typeof text === "string" && nameKey(text).includes(nameKey(wanted)))
+
+/** What is wrong with a parlor's line as it was changed from main's: an old name it is no longer found by, or a name and an address changed at once. */
+const changeFindings = (was: Json, now: Lined): readonly Finding[] => {
+  const [before, after] = [writtenName(was), writtenName(now.value)]
+  if (before === undefined || after === undefined || nameKey(before) === nameKey(after)) return []
+  const at = (message: string): Finding => ({ level: "error", file: now.file, line: now.line, message })
+  const id = String(now.value["id"])
+  return [
+    ...(isFoundBy(now.value, before) ? [] : [at(`${id} renamed from ${before} to ${after}, and no longer found by it: keep it in keywords (ALLOW_RENAME=${id} if it was never its name)`)]),
+    ...(was["address"] === now.value["address"] ? [] : [at(`${id} renamed from ${before} to ${after} and its address changed: another parlor has an id of its own (ALLOW_RENAME=${id} if it is the same one)`)]),
+  ]
+}
+
+/** The findings of what main had against what there is now: parlors renamed as they may not be, and ids gone from every file. */
+const changesFindingsOf = async (): Promise<readonly Finding[]> => {
+  const now = new Map((await Promise.all(FILES.map(async (file) => linesById(file, await Bun.file(join(import.meta.dir, "..", "data", file)).text())))).flat())
+  const [renamable, removable] = [allowedBy("ALLOW_RENAME"), allowedBy("ALLOW_GONE")]
+  return FILES.flatMap((file) => linesById(file, onMain(file))).flatMap(([id, was]): readonly Finding[] => {
+    const kept = now.get(id)
+    if (kept === undefined) return removable.has(id) ? [] : [{ level: "error", file: was.file, line: was.line, message: `${id} ${writtenName(was.value) ?? ""} gone: closed goes in closed.jsonl, listed twice in merged.jsonl (ALLOW_GONE=${id} if it is neither)` }]
+    return renamable.has(id) ? [] : changeFindings(was.value, kept)
   })
 }
 
@@ -241,10 +255,12 @@ const isDay = (value: unknown): value is string => typeof value === "string" && 
  * it, placed or not, with the day it closed where that is known — never
  * after the day it was checked — and in the list no longer.
  */
-const closedFindings = (value: unknown, listed: ReadonlyMap<string, string>, told: ReadonlyMap<string, string>): readonly { readonly level: Finding["level"]; readonly message: string }[] => {
+const closedFindings = (value: unknown, listed: ReadonlyMap<string, string>, named: ReadonlyMap<string, string>, told: ReadonlyMap<string, string>): readonly { readonly level: Finding["level"]; readonly message: string }[] => {
   if (!isJson(value)) return [{ level: "error", message: "not a JSON object" }]
   const { id, closed, checked, lat, lon, submissions } = value
+  const key = ((name) => (name === undefined ? undefined : nameKey(name)))(writtenName(value))
   return [
+    ...(key !== undefined && named.has(key) ? [{ level: "error" as const, message: `its name is also ${named.get(key) ?? ""}'s: a new parlor is written with its place after it` }] : []),
     ...parlorFindings(value, lat !== undefined || lon !== undefined).filter((finding) => finding.level === "error"),
     ...(filled(id) && listed.has(id) ? [{ level: "error" as const, message: `id ${id} closed, and listed in ${listed.get(id) ?? ""}` }] : []),
     ...(filled(id) && told.has(id) ? [{ level: "error" as const, message: `id ${id} also in ${told.get(id) ?? ""}` }] : []),
@@ -254,13 +270,13 @@ const closedFindings = (value: unknown, listed: ReadonlyMap<string, string>, tol
   ]
 }
 
-/** The findings of the closed parlors' file, held against the parlors listed, and every id it has. A name may come back, a new parlor opening under it, so names are not held against each other here. */
-const closedFindingsOf = async (file: string, listed: ReadonlyMap<string, string>): Promise<{ readonly findings: readonly Finding[]; readonly ids: ReadonlyMap<string, string> }> => {
+/** The findings of the closed parlors' file, held against the parlors listed, and every id it has. A name that comes back, a new parlor opening under it, is told apart by its place: a book may keep the closed one under that name. Closed ones are not held against each other. */
+const closedFindingsOf = async (file: string, listed: ReadonlyMap<string, string>, named: ReadonlyMap<string, string>): Promise<{ readonly findings: readonly Finding[]; readonly ids: ReadonlyMap<string, string> }> => {
   const lines = (await Bun.file(join(import.meta.dir, "..", "data", file)).text()).split("\n").filter((line) => line !== "")
   const told = new Map<string, string>()
   const findings = lines.flatMap((line, index) => {
     const value = jsonOf(line)
-    const found = closedFindings(value, listed, told).map((finding) => ({ ...finding, file, line: index + 1 }))
+    const found = closedFindings(value, listed, named, told).map((finding) => ({ ...finding, file, line: index + 1 }))
     if (isJson(value) && typeof value["id"] === "string" && !told.has(value["id"])) told.set(value["id"], `${file}:${index + 1}`)
     return found
   })
@@ -285,8 +301,8 @@ const mergedFindingsOf = async (file: string, listed: ReadonlyMap<string, string
 const seen = new Map<string, string>()
 const named = new Map<string, string>()
 const listed = [...(await findingsOf("parlors.jsonl", true, seen, named)), ...(await findingsOf("unplaced.jsonl", false, seen, named))]
-const closed = await closedFindingsOf("closed.jsonl", seen)
-const findings = [...listed, ...closed.findings, ...(await mergedFindingsOf("merged.jsonl", seen, closed.ids)), ...(await tiersFindingsOf("tiers.jsonl", new Map([...seen, ...closed.ids]))), ...(await renameFindingsOf("parlors.jsonl"))]
+const closed = await closedFindingsOf("closed.jsonl", seen, named)
+const findings = [...listed, ...closed.findings, ...(await mergedFindingsOf("merged.jsonl", seen, closed.ids)), ...(await tiersFindingsOf("tiers.jsonl", new Map([...seen, ...closed.ids]))), ...(await changesFindingsOf())]
 const errors = findings.filter((finding) => finding.level === "error")
 const warnings = findings.filter((finding) => finding.level === "warning")
 for (const finding of errors.slice(0, 50)) console.error(`${finding.file}:${finding.line} ${finding.message}`)

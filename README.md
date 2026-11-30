@@ -29,7 +29,7 @@ One parlor a line:
 | `name` | always | the operator's own name when known, else the name a first-hand report saw on site, else the name it is a member of the 貯玉補償基金 under, else OpenStreetMap's — but where the fund lists separate members at one address and their operator names them as one, each goes by the name it is a member under; no two parlors share one, widths, case, spaces and marks aside, so where two go by one name each is written with its place after it, as the fund writes some: `ネバーランド(八戸)` |
 | `reading` | always | hiragana |
 | `branchReading` | sometimes | the branch's reading as the operator writes it |
-| `keywords` | sometimes | other names it is found by: OpenStreetMap's, or the one it is a member of the 貯玉補償基金 under, where `name` is not it, or the one its operator gives several members together; for a parlor whose `readingSource` is `generated`, it may also hold a reading it had before, or how its Latin name is likely said (neither is a name of its own) |
+| `keywords` | sometimes | other names it is found by: those it had before, OpenStreetMap's, or the one it is a member of the 貯玉補償基金 under, where `name` is not it, or the one its operator gives several members together; for a parlor whose `readingSource` is `generated`, it may also hold a reading it had before, or how its Latin name is likely said (neither is a name of its own) |
 | `fundName` | when it differs | the name it is a member of the 貯玉補償基金 under, where that is not `name`, widths, case, spaces and marks aside; for holding the list against the fund's. Several parlors may have one. Left out where it could not be told which member a parlor is |
 | `prefecture` | always | one of the 47 |
 | `address` | when known | after the prefecture |
@@ -56,7 +56,7 @@ app.p-lens.jp nor survey.p-lens.jp reads it.
 
 A parlor listed twice, or a map's old element, is no closing: its line is
 removed and does not go here. A closed parlor's `id` is never given to another.
-A new parlor may open under its name, so names are not held against each other.
+A new parlor that opens under its name is written with its place after it: a P-Lens book may keep the closed one under that name.
 Its lines in `tiers.jsonl` stay, as what held on their days.
 
 `merged.jsonl`: `{"id", "into"}`. A parlor listed twice keeps one row; the `id`
@@ -64,7 +64,7 @@ of the other is here, with the `id` it is now listed under, so that what was
 kept under the one can be told to be the other's. Only where the two are the
 same parlor beyond doubt: a pair merged as likely the same is not here.
 The line stays where that parlor closes.
-Neither app.p-lens.jp nor survey.p-lens.jp reads it.
+app.p-lens.jp reads it; survey.p-lens.jp does not.
 
 ### Corners and their rates (`tiers.jsonl`)
 
