@@ -26,7 +26,7 @@ One parlor a line:
 | field | | |
 |---|---|---|
 | `id` | always | given when a parlor is first listed and never changed: `osm:<type>/<id>` for one listed placed on an OpenStreetMap element, `cf:<hash>` for a member of the 貯玉補償基金 listed unplaced, `op:<chain>:<hash>` for one listed from its operator alone. A parlor placed later keeps its `cf:` or `op:` id |
-| `name` | always | the operator's own name when known, else the name a first-hand report saw on site, else the name it is a member of the 貯玉補償基金 under, else OpenStreetMap's — but where the fund lists separate members at one address and their operator names them as one, each goes by the name it is a member under; no two parlors share one, widths, case, spaces and marks aside, so where two go by one name each is written with its place after it, as the fund writes some: `ネバーランド(八戸)` |
+| `name` | always | the operator's own name when known, else the name a first-hand report saw on site, else the name it is a member of the 貯玉補償基金 under, else OpenStreetMap's — but where the fund lists separate members at one address, or in halls beside each other, and their operator names them as one, each goes by the name it is a member under; no two parlors share one, widths, case, spaces and marks aside, so where two go by one name each is written with its place after it, as the fund writes some: `ネバーランド(八戸)` |
 | `reading` | always | hiragana |
 | `branchReading` | sometimes | the branch's reading as the operator writes it |
 | `keywords` | sometimes | other names it is found by: those it had before, OpenStreetMap's, or the one it is a member of the 貯玉補償基金 under, where `name` is not it, or the one its operator gives several members together; for a parlor whose `readingSource` is `generated`, it may also hold a reading it had before, or how its Latin name is likely said (neither is a name of its own) |
@@ -138,7 +138,7 @@ chosen. Removing the file only stops the app filling them in.
 - **Official names, pages and addresses** come from the store lists operators
   publish on their own websites, each linked in `officialUrl`. Where an
   operator names a parlor, that name is the parlor's `name`. But members the
-  fund lists separately at one address each keep their own savings, so each
+  fund lists separately at one address, or in halls beside each other, each keep their own savings, so each
   is a parlor under the fund's name and address even where the operator
   names them as one, and the operator's name is kept in `keywords`; where
   the operator's parlor was placed on an OpenStreetMap element, each member
