@@ -13,7 +13,7 @@
  *   bun tools/intake.ts --dry-run --issue 26 --issue 27
  *                                            the issues named, open or closed, instead of the open ones
  *
- * Reads GITHUB_REPOSITORY (default p-lens/p-lens-parlors) and GITHUB_TOKEN,
+ * Reads GITHUB_REPOSITORY (default p-lens-dev/p-lens-parlors) and GITHUB_TOKEN,
  * which writing to GitHub needs.
  */
 import { join } from "node:path"
@@ -21,7 +21,7 @@ import { join } from "node:path"
 import { metres, type Place } from "./place"
 import { featureOf, isJson, isNickname, SOURCES, type Issue, type Json } from "./report"
 
-const REPOSITORY = process.env["GITHUB_REPOSITORY"] ?? "p-lens/p-lens-parlors"
+const REPOSITORY = process.env["GITHUB_REPOSITORY"] ?? "p-lens-dev/p-lens-parlors"
 const TOKEN = process.env["GITHUB_TOKEN"]
 const DATA = join(import.meta.dir, "..", "data")
 const ROOT = join(import.meta.dir, "..")
