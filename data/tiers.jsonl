@@ -6,3 +6,4 @@
 {"id":"op:kicona:8e447601cf","tiers":{"pachislot":{"20円":{"rental":46,"prizes":{"中":52}},"2円":{"rental":446,"prizes":{"小":500}}},"pachinko":{"4円":{"rental":250,"prizes":{"中":280}},"1円":{"rental":1000,"prizes":{"中":1120}}}},"checked":"2026-10-21","submissions":["01a15d0b-29c4-72e5-a634-89db65286919"]}
 {"id":"cf:4001facbcc","tiers":{"pachinko":{"4円":{"rental":250,"prizes":{"小":280}}}},"checked":"2026-10-22","submissions":["01a16417-0294-7e36-915a-8c9efb1897b9"]}
 {"id":"cf:35a0fd9a45","tiers":{"pachinko":{"4円":{"rental":250}}},"checked":"2026-11-28","submissions":["01a2224d-c21e-76c4-b31f-4310804f55d1"]}
+{"id":"op:happy:4234d194ef","tiers":{"pachinko":{"1円":{"rental":1000,"prizes":{"大":5200}}}},"checked":"2026-12-01","submissions":["01a22f4e-13d7-7604-a653-e6cb1ce764f1"]}
