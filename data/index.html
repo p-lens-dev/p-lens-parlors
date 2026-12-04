@@ -72,6 +72,19 @@
 
     <p>項目の意味、データの出どころ、編集の方針は <a href="https://github.com/p-lens-dev/p-lens-parlors">リポジトリ</a> に書いてあります。</p>
 
+    <h2>おおよその位置（approximate.jsonl）の使い方</h2>
+    <p><code>approximate.jsonl</code> は、店舗の住所に当たる街区または町丁目の代表点を、国土交通省の位置参照情報から機械で割り出したものです。<strong>誰かが確かめた位置ではなく、店舗の位置として使うものではありません。</strong></p>
+    <pre>{"id":"cf:…","address":"大阪府大阪市中央区南船場3-6-18","lat":34.676351,"lon":135.501904,"precision":"block"}</pre>
+    <ul>
+      <li><code>id</code>：店舗の <code>id</code>。一覧（<code>parlors.jsonl</code>・<code>unplaced.jsonl</code>）とは <code>id</code> だけでつながります。</li>
+      <li><code>address</code>：割り出した元の住所（都道府県から）。一覧にある店舗の住所がこれと違えば、その行は古くなっているので使わないでください。</li>
+      <li><code>lat</code>・<code>lon</code>：代表点（WGS84）。</li>
+      <li><code>precision</code>：<code>block</code>（街区の代表点）か <code>town</code>（町丁目の代表点。より粗い）。</li>
+    </ul>
+    <p>座標のある店舗にも行があります。距離を測ったり近い順に並べたりするときは、一覧の <code>lat</code>・<code>lon</code> を先に使い、それがない店舗に限ってこのファイルの位置を使ってください。そのときも、おおよその位置であることを示し、店舗の座標として保存したり表示したりしないでください。割り出せなかった店舗には行がありません。OpenStreetMap には決して入れないでください。</p>
+    <pre>位置 = 一覧の lat・lon ?? （住所が一覧と同じなら）approximate.jsonl の lat・lon</pre>
+    <p>P-Lens では、座標のない店舗を app.p-lens.jp が近い順に並べるのに、survey.p-lens.jp が地図に「？」で示すのに使っています。どちらも、確かめた座標の報告を求めたままです。</p>
+
     <h2>使うとき</h2>
     <p><a href="https://opendatacommons.org/licenses/odbl/">Open Database License（ODbL）</a> のもとで公開しています。使うときは次のように表示し、このデータベースから派生したデータベースは ODbL のもとに置いてください。</p>
     <pre>© P-Lens contributors, © OpenStreetMap contributors</pre>

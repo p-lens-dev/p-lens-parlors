@@ -137,6 +137,12 @@ OpenStreetMap.
 A parlor it could not be worked out for has no line. The file is tied to the
 list by `id` and nothing else, and can be removed alone.
 
+Placed parlors have a line too. To measure distance or put parlors in order
+of nearness, use the list's `lat` and `lon` first and this file's only for a
+parlor without them, and only where its `address` is still the parlor's.
+Say that such a position is approximate, and never keep or show it as the
+parlor's position.
+
 It is what a reported position is held against, so that one far from the
 address waits for a person ("Taking a report in"). Of parlors with no
 position, survey.p-lens.jp shows it on the map as a question mark, and
