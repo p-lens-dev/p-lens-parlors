@@ -252,8 +252,9 @@ file is not to go into OpenStreetMap.
   operator's own site), given under CC0 by their contributors, and reviewed
   before they are merged.
 
-Nothing here is taken from parlor portals, map services such as Google Maps,
-or any other database whose terms forbid it.
+**Nothing here is taken from parlor portals or any other pachinko site.**
+**Nothing is taken from Google Maps, positions included.** Nor is anything
+taken from other map services or any other database whose terms forbid it.
 
 ## Using it
 
