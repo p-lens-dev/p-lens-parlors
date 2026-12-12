@@ -132,7 +132,7 @@ OpenStreetMap.
 | `id` | always | the parlor's `id` |
 | `address` | always | the address it was worked out from, prefecture and all; where the parlor's is another now, the line is out of date |
 | `lat`, `lon` | always | the point given for the block or the town (WGS84) |
-| `precision` | always | `block` (街区) or `town` (町丁目) |
+| `precision` | always | `block` (街区), `town` (町丁目), or `municipality` (the middle of the towns of its municipality, for an address whose town could not be told) |
 
 A parlor it could not be worked out for has no line. The file is tied to the
 list by `id` and nothing else, and can be removed alone.
@@ -339,7 +339,7 @@ corner by corner and field by field, the report added to its `submissions`
 is, and the next right one puts it right.
 
 A report further from where its parlor's address is about
-(`approximate.jsonl`) than 1 km for a block or 3 km for a town, one that would move a placed parlor, reports more than 30 m apart, a
+(`approximate.jsonl`) than 1 km for a block, 3 km for a town or 10 km for a municipality, one that would move a placed parlor, reports more than 30 m apart, a
 correction of anything besides the corners, and every other report are
 labelled `needs-review` with the reason in a comment, and taken in by hand as
 above. Taking the label off and running the workflow by hand

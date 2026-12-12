@@ -50,6 +50,7 @@
 {"id":"cf:05ca214f9b","address":"埼玉県新座市あたご2-4-20","lat":35.79016,"lon":139.543825,"precision":"block"}
 {"id":"cf:05e2181a7e","address":"埼玉県越谷市平方1636-13","lat":35.943244,"lon":139.78311,"precision":"block"}
 {"id":"cf:05fc06831c","address":"福島県西白河郡西郷村小田倉字井戸尻26-1","lat":37.137526,"lon":140.076227,"precision":"town"}
+{"id":"cf:0623b7bdb3","address":"山梨県甲府市宮原226-2","lat":35.62014,"lon":138.556339,"precision":"block"}
 {"id":"cf:064f1dff3c","address":"兵庫県姫路市町田169-1","lat":34.863573,"lon":134.644705,"precision":"block"}
 {"id":"cf:0657d55840","address":"北海道瀬棚郡今金町字田代62-17","lat":42.406141,"lon":140.03032,"precision":"town"}
 {"id":"cf:065f33ee6b","address":"山梨県甲斐市大下条631","lat":35.671851,"lon":138.523007,"precision":"block"}
@@ -77,6 +78,7 @@
 {"id":"cf:083cba7f7b","address":"埼玉県越谷市川柳町5-189-1","lat":35.866602,"lon":139.815933,"precision":"block"}
 {"id":"cf:08418f72ec","address":"宮城県名取市杜せきのした5-1-1","lat":38.163157,"lon":140.891983,"precision":"block"}
 {"id":"cf:084402107f","address":"島根県浜田市黒川町129-2","lat":34.898475,"lon":132.101105,"precision":"town"}
+{"id":"cf:084aeff7aa","address":"京都府宇治市六地蔵奈良町28-1","lat":34.888127,"lon":135.799029,"precision":"municipality"}
 {"id":"cf:0864bf8afb","address":"青森県上北郡野辺地町字上前田3-1","lat":40.85535,"lon":141.130835,"precision":"town"}
 {"id":"cf:0876846fa7","address":"熊本県熊本市中央区神水2-10-3","lat":32.788551,"lon":130.746474,"precision":"block"}
 {"id":"cf:087cd9d6d5","address":"富山県射水市三ケ2602","lat":36.719965,"lon":137.092595,"precision":"block"}
@@ -113,6 +115,7 @@
 {"id":"cf:0a74dccb9c","address":"千葉県千葉市中央区今井2-10-10","lat":35.58075,"lon":140.130024,"precision":"block"}
 {"id":"cf:0a887a9fee","address":"広島県広島市安佐北区三入4-1-5","lat":34.545664,"lon":132.537038,"precision":"block"}
 {"id":"cf:0a8ceb92c6","address":"鹿児島県鹿児島市宇宿2-25-37","lat":31.539486,"lon":130.537552,"precision":"block"}
+{"id":"cf:0acd9d815a","address":"大阪府堺市南区茶山台1-2-3","lat":34.496689,"lon":135.513082,"precision":"block"}
 {"id":"cf:0b147e3ff7","address":"静岡県浜松市浜名区於呂1015","lat":34.830043,"lon":137.793289,"precision":"block"}
 {"id":"cf:0b156b1fa0","address":"大分県宇佐市四日市100-1","lat":33.527448,"lon":131.323372,"precision":"town"}
 {"id":"cf:0b2b8aaec7","address":"愛知県一宮市大和町宮地花池高見19","lat":35.288984,"lon":136.805975,"precision":"block"}
@@ -131,6 +134,7 @@
 {"id":"cf:0c359ad880","address":"静岡県三島市梅名308-6","lat":35.090553,"lon":138.928089,"precision":"block"}
 {"id":"cf:0c594a2ceb","address":"福島県南会津郡南会津町田島字東荒井51","lat":37.204029,"lon":139.781509,"precision":"block"}
 {"id":"cf:0c81f7e324","address":"新潟県新潟市江南区東早通4-1-32","lat":37.868196,"lon":139.082057,"precision":"block"}
+{"id":"cf:0c9aa8f728","address":"長野県上伊那郡南箕輪村中の原9615-1","lat":35.877445,"lon":137.971972,"precision":"municipality"}
 {"id":"cf:0ca73f121b","address":"岐阜県可児郡御嵩町上恵土405-1","lat":35.442547,"lon":137.083285,"precision":"block"}
 {"id":"cf:0cc6c0f192","address":"愛媛県八幡浜市保内町喜木1番耕地70-1","lat":33.48263,"lon":132.407975,"precision":"town"}
 {"id":"cf:0cd97ca230","address":"東京都北区田端6-2-33","lat":35.738908,"lon":139.759372,"precision":"block"}
@@ -193,6 +197,7 @@
 {"id":"cf:123b0e13a4","address":"福島県郡山市安積町荒井字大池3","lat":37.371385,"lon":140.349376,"precision":"block"}
 {"id":"cf:123f4d8b31","address":"千葉県香取市阿玉川208","lat":35.84892,"lon":140.618844,"precision":"block"}
 {"id":"cf:126ab8abf6","address":"千葉県八千代市勝田台1-7-2勝田台プライム","lat":35.714942,"lon":140.125837,"precision":"block"}
+{"id":"cf:127364bcd2","address":"愛知県江南市上奈良町102","lat":35.341437,"lon":136.870644,"precision":"municipality"}
 {"id":"cf:1288586365","address":"愛知県名古屋市天白区焼山2-2007","lat":35.140684,"lon":136.991909,"precision":"block"}
 {"id":"cf:1297bc22bb","address":"兵庫県赤穂市中広字島田149-1","lat":34.74278,"lon":134.390083,"precision":"town"}
 {"id":"cf:129915b93b","address":"大阪府泉大津市穴田57-2","lat":34.489477,"lon":135.420632,"precision":"block"}
@@ -252,6 +257,7 @@
 {"id":"cf:16967a9cc4","address":"山形県寒河江市大字寒河江93","lat":38.36237,"lon":140.273966,"precision":"town"}
 {"id":"cf:16acb17195","address":"大阪府大阪市北区天神橋4-11-2地下1階・1階・2階","lat":34.705986,"lon":135.511555,"precision":"block"}
 {"id":"cf:16b5e286ad","address":"富山県富山市婦中町萩島313","lat":36.633218,"lon":137.176759,"precision":"town"}
+{"id":"cf:16bab8c06a","address":"大阪府大阪市中央区千日前千日前2-10-1エスカールなんば地下2階","lat":34.681897,"lon":135.510098,"precision":"municipality"}
 {"id":"cf:16d223cac7","address":"福井県鯖江市東鯖江2-3-6","lat":35.949005,"lon":136.194377,"precision":"block"}
 {"id":"cf:17461d027a","address":"長崎県島原市北門町1281-1","lat":32.800105,"lon":130.362985,"precision":"block"}
 {"id":"cf:1757a1051d","address":"大分県大分市小池原934-1","lat":33.239181,"lon":131.661374,"precision":"block"}
@@ -261,6 +267,7 @@
 {"id":"cf:17d3bd3e92","address":"山口県長門市仙崎412-2","lat":34.378165,"lon":131.200518,"precision":"block"}
 {"id":"cf:17fd1e897f","address":"北海道札幌市東区北十七条東16-1-1","lat":43.084771,"lon":141.374285,"precision":"block"}
 {"id":"cf:18028c267f","address":"宮崎県児湯郡高鍋町大字北高鍋5150","lat":32.129496,"lon":131.506134,"precision":"block"}
+{"id":"cf:182b83ef93","address":"栃木県鹿沼市上殿市349-1","lat":36.547629,"lon":139.755986,"precision":"town"}
 {"id":"cf:1839158b67","address":"兵庫県神戸市長田区若松町6-1","lat":34.655386,"lon":135.144732,"precision":"block"}
 {"id":"cf:1847d31b5e","address":"愛知県豊田市山之手5-78","lat":35.056486,"lon":137.145394,"precision":"block"}
 {"id":"cf:1868097e3f","address":"北海道札幌市東区北四十二条東7-1-1","lat":43.111917,"lon":141.355159,"precision":"block"}
@@ -357,6 +364,7 @@
 {"id":"cf:1efee8da60","address":"宮城県仙台市宮城野区福室字県道前11-1","lat":38.274786,"lon":140.974482,"precision":"block"}
 {"id":"cf:1f1313520a","address":"静岡県浜松市中央区三幸町22","lat":34.794926,"lon":137.718959,"precision":"block"}
 {"id":"cf:1f29cf9515","address":"静岡県沼津市松長567","lat":35.118652,"lon":138.820348,"precision":"block"}
+{"id":"cf:1f2e2554ad","address":"高知県安芸郡田野町1701-1","lat":33.43334,"lon":134.009997,"precision":"municipality"}
 {"id":"cf:1f7452cb95","address":"愛媛県松山市竹原4-1-8","lat":33.829421,"lon":132.747329,"precision":"block"}
 {"id":"cf:1facdfbb9e","address":"福井県鯖江市下河端町2203","lat":35.967658,"lon":136.197246,"precision":"town"}
 {"id":"cf:1fb7471001","address":"高知県高知市桟橋通1-1-30","lat":33.552373,"lon":133.545214,"precision":"block"}
@@ -445,6 +453,7 @@
 {"id":"cf:260375fea5","address":"埼玉県川口市芝下1-10-5","lat":35.837997,"lon":139.699471,"precision":"block"}
 {"id":"cf:261686ec11","address":"愛知県名古屋市中村区名駅4-4-31","lat":35.170341,"lon":136.886248,"precision":"block"}
 {"id":"cf:263b45ed97","address":"静岡県藤枝市立花2-1-17","lat":34.872863,"lon":138.268362,"precision":"block"}
+{"id":"cf:266007dc33","address":"東京都杉並区阿佐ヶ谷南2-18-8","lat":35.699724,"lon":139.622105,"precision":"municipality"}
 {"id":"cf:2681ff2650","address":"東京都渋谷区笹塚1-58-13笹塚中村ビル","lat":35.673565,"lon":139.66618,"precision":"block"}
 {"id":"cf:268a5168f0","address":"岩手県花巻市下小舟渡1","lat":39.393825,"lon":141.124581,"precision":"block"}
 {"id":"cf:269a88cdf5","address":"福島県郡山市横塚2-286-3","lat":37.398873,"lon":140.402118,"precision":"town"}
@@ -457,6 +466,7 @@
 {"id":"cf:273c1fec8a","address":"大阪府堺市西区上野芝町3-4-6","lat":34.524151,"lon":135.464232,"precision":"town"}
 {"id":"cf:27408a5dac","address":"茨城県日立市幸町1-9-1","lat":36.592398,"lon":140.656873,"precision":"block"}
 {"id":"cf:274a040f7b","address":"大阪府大阪市西淀川区佃7-4-3","lat":34.709879,"lon":135.430441,"precision":"block"}
+{"id":"cf:2750d15f60","address":"埼玉県越谷市千間台東町1-10-1","lat":35.89024,"lon":139.792189,"precision":"municipality"}
 {"id":"cf:2779fa4268","address":"愛知県豊田市東山町1-7-1","lat":35.086779,"lon":137.183019,"precision":"block"}
 {"id":"cf:27a29ecca3","address":"長崎県対馬市厳原町田渕786","lat":34.205147,"lon":129.291118,"precision":"block"}
 {"id":"cf:27a485ac77","address":"福岡県遠賀郡遠賀町大字尾崎1716-1","lat":33.850986,"lon":130.640769,"precision":"block"}
@@ -558,6 +568,7 @@
 {"id":"cf:2f0be20329","address":"三重県津市芸濃町椋本3029-9","lat":34.806501,"lon":136.444463,"precision":"block"}
 {"id":"cf:2f5dcba931","address":"熊本県人吉市東間上町字前田2871","lat":32.196207,"lon":130.770421,"precision":"town"}
 {"id":"cf:2f6fed456e","address":"兵庫県明石市東仲ノ町6-1","lat":34.648089,"lon":134.995066,"precision":"block"}
+{"id":"cf:2f7313467a","address":"大阪府堺市西区浜寺石津町東2-1-5","lat":34.559309,"lon":135.459094,"precision":"block"}
 {"id":"cf:2f996e6ddc","address":"滋賀県東近江市東沖野3-8-27","lat":35.10001,"lon":136.212404,"precision":"block"}
 {"id":"cf:2fa14b9e50","address":"福島県福島市飯野町大久保字北町23","lat":37.66307,"lon":140.548668,"precision":"town"}
 {"id":"cf:2fa94fb668","address":"福岡県糟屋郡粕屋町仲原2580-2","lat":33.60942,"lon":130.452439,"precision":"block"}
@@ -607,6 +618,7 @@
 {"id":"cf:3306a6b66d","address":"東京都多摩市永山1-3-2永山センター2号館","lat":35.631169,"lon":139.447862,"precision":"block"}
 {"id":"cf:331a80d209","address":"岩手県盛岡市上堂1-2-38","lat":39.72386,"lon":141.12735,"precision":"block"}
 {"id":"cf:332c129d26","address":"長野県諏訪市高島3-1425-2","lat":36.038648,"lon":138.104959,"precision":"block"}
+{"id":"cf:33848ddd2c","address":"大阪府堺市北区百舌鳥陵南町3丁492他3筆","lat":34.542945,"lon":135.490088,"precision":"block"}
 {"id":"cf:339cdca703","address":"東京都品川区戸越6-6-6三栄ビル","lat":35.608335,"lon":139.717285,"precision":"block"}
 {"id":"cf:33a318e1d7","address":"広島県福山市春日町2-1-48","lat":34.507878,"lon":133.409332,"precision":"block"}
 {"id":"cf:33d8432b4b","address":"東京都北区王子1-9-5","lat":35.753969,"lon":139.737939,"precision":"block"}
@@ -639,12 +651,14 @@
 {"id":"cf:363a8f79c1","address":"岡山県倉敷市広江2-15-47","lat":34.523701,"lon":133.770024,"precision":"block"}
 {"id":"cf:36455c4b0b","address":"茨城県神栖市知手3420-19","lat":35.872711,"lon":140.685072,"precision":"town"}
 {"id":"cf:365375bc97","address":"神奈川県川崎市高津区溝口1-7-1","lat":35.599307,"lon":139.614111,"precision":"block"}
+{"id":"cf:3675244d85","address":"千葉県船橋市古和釜846-1","lat":35.739553,"lon":140.051965,"precision":"block"}
 {"id":"cf:368911fecd","address":"埼玉県富士見市鶴馬2618-2","lat":35.844137,"lon":139.539007,"precision":"block"}
 {"id":"cf:3698853679","address":"愛知県高浜市湯山町1-10-1","lat":34.936031,"lon":136.992637,"precision":"block"}
 {"id":"cf:369dc4858c","address":"宮城県塩竈市新浜町1-28-1","lat":38.328349,"lon":141.03766,"precision":"block"}
 {"id":"cf:36a9e3a771","address":"兵庫県加古川市尾上町長田字高田11-1","lat":34.745035,"lon":134.826547,"precision":"town"}
 {"id":"cf:36c76caeb5","address":"鳥取県東伯郡琴浦町大字逢束775-1","lat":35.502951,"lon":133.703025,"precision":"block"}
 {"id":"cf:36f5661121","address":"神奈川県相模原市南区相模大野3-9-1相模大野駅前92ビル2F","lat":35.532531,"lon":139.437338,"precision":"block"}
+{"id":"cf:3722178cd6","address":"大阪府堺市北区蔵前町2-17-33","lat":34.576461,"lon":135.515634,"precision":"block"}
 {"id":"cf:373a462e6f","address":"愛知県豊橋市仲ノ町128","lat":34.758785,"lon":137.41249,"precision":"block"}
 {"id":"cf:3773d24411","address":"高知県高知市桟橋通4-16-6","lat":33.544735,"lon":133.548945,"precision":"block"}
 {"id":"cf:3774182485","address":"東京都練馬区東大泉1-30-5","lat":35.750035,"lon":139.58646,"precision":"block"}
@@ -659,6 +673,7 @@
 {"id":"cf:37fe979a10","address":"新潟県南魚沼市塩沢字風呂ノ下10-1","lat":37.044683,"lon":138.809517,"precision":"town"}
 {"id":"cf:3804c6d4a6","address":"茨城県日立市川尻町3-25-2","lat":36.659975,"lon":140.707426,"precision":"block"}
 {"id":"cf:381768ce16","address":"北海道札幌市中央区南六条西9-1018-1","lat":43.052335,"lon":141.344974,"precision":"block"}
+{"id":"cf:3818f6398c","address":"長野県諏訪市大字中州字砂田2914-1","lat":36.038972,"lon":138.117175,"precision":"municipality"}
 {"id":"cf:382eff675d","address":"愛知県あま市甚目寺茶之木田36-2","lat":35.193556,"lon":136.818915,"precision":"block"}
 {"id":"cf:3856c7eb15","address":"神奈川県横須賀市舟倉1-1-23","lat":35.240077,"lon":139.696408,"precision":"block"}
 {"id":"cf:385fc7a766","address":"埼玉県入間郡三芳町藤久保580-1","lat":35.828947,"lon":139.534688,"precision":"block"}
@@ -702,6 +717,8 @@
 {"id":"cf:3be63fc722","address":"埼玉県越谷市大里624-1","lat":35.923251,"lon":139.780858,"precision":"block"}
 {"id":"cf:3bedf90bb6","address":"千葉県柏市豊四季341-8","lat":35.855831,"lon":139.944614,"precision":"block"}
 {"id":"cf:3c0f56bf4e","address":"東京都葛飾区西新小岩1-10-1","lat":35.717679,"lon":139.858033,"precision":"block"}
+{"id":"cf:3c2771a058","address":"福岡県糟屋郡須惠町須惠1051-1","lat":33.585229,"lon":130.5064,"precision":"block"}
+{"id":"cf:3c3df364dd","address":"高知県南国市大そね字八反田甲2146","lat":33.581121,"lon":133.64352,"precision":"municipality"}
 {"id":"cf:3c4ad440b4","address":"神奈川県平塚市新町1-15","lat":35.346515,"lon":139.34276,"precision":"block"}
 {"id":"cf:3c625caff7","address":"長野県茅野市本町東5225-2","lat":35.999861,"lon":138.168906,"precision":"town"}
 {"id":"cf:3cb74d54c6","address":"北海道岩見沢市三条東11-8","lat":43.209784,"lon":141.776353,"precision":"town"}
@@ -727,6 +744,7 @@
 {"id":"cf:3ec1f70b1f","address":"愛知県一宮市篭屋3-3-3","lat":35.310892,"lon":136.773019,"precision":"block"}
 {"id":"cf:3edddceec3","address":"東京都大田区西蒲田7-4-12","lat":35.563854,"lon":139.715728,"precision":"block"}
 {"id":"cf:3f09760d63","address":"長野県長野市東和田857-1信州名鉄長野ビル1階","lat":36.652824,"lon":138.224326,"precision":"block"}
+{"id":"cf:3f0a7cc54e","address":"大阪府堺市堺区出島海岸通1-10-6","lat":34.571269,"lon":135.459874,"precision":"block"}
 {"id":"cf:3f14678e32","address":"山梨県中央市西花輪3054-1","lat":35.593797,"lon":138.51691,"precision":"block"}
 {"id":"cf:3f15707e5c","address":"東京都北区赤羽南1-7-2","lat":35.777668,"lon":139.721751,"precision":"block"}
 {"id":"cf:3f46934c7d","address":"新潟県新潟市江南区下早通柳田2-1-1","lat":37.874347,"lon":139.078572,"precision":"block"}
@@ -764,6 +782,7 @@
 {"id":"cf:41c4ebc355","address":"奈良県奈良市東九条町1556-6","lat":34.666345,"lon":135.818285,"precision":"block"}
 {"id":"cf:41efa5ab63","address":"京都府京都市中京区壬生御所ノ内町33-3","lat":35.003981,"lon":135.742855,"precision":"block"}
 {"id":"cf:41f06dd749","address":"山口県防府市開出西町24-8","lat":34.051849,"lon":131.545584,"precision":"block"}
+{"id":"cf:41f36459a0","address":"岩手県一関市花泉町浦津字下原24-1","lat":38.929216,"lon":141.141451,"precision":"municipality"}
 {"id":"cf:41fca233fa","address":"福岡県大牟田市八江町48","lat":33.015053,"lon":130.439432,"precision":"block"}
 {"id":"cf:42400e5262","address":"佐賀県佐賀市高木瀬町大字長瀬字一本杉1162-1外43筆","lat":33.294063,"lon":130.287909,"precision":"town"}
 {"id":"cf:424b39785c","address":"千葉県袖ヶ浦市横田460","lat":35.38539,"lon":140.032478,"precision":"block"}
@@ -812,6 +831,7 @@
 {"id":"cf:4629940e0f","address":"青森県弘前市俵元1-7-1","lat":40.606181,"lon":140.485081,"precision":"block"}
 {"id":"cf:462fc663d8","address":"大阪府堺市中区陶器北1686-1","lat":34.526491,"lon":135.525041,"precision":"block"}
 {"id":"cf:466ade05c6","address":"青森県八戸市沼館1-6-5","lat":40.52502,"lon":141.492262,"precision":"block"}
+{"id":"cf:4672de322c","address":"新潟県十日町市字島丑626","lat":37.128966,"lon":138.749646,"precision":"municipality"}
 {"id":"cf:4673cbfc3c","address":"宮城県遠田郡涌谷町涌谷字千間江56","lat":38.535142,"lon":141.144451,"precision":"block"}
 {"id":"cf:46a6471fc5","address":"大阪府枚方市岡東町12-3ひらかたサンプラザ3号館205","lat":34.815697,"lon":135.649707,"precision":"block"}
 {"id":"cf:46ae4977f6","address":"神奈川県横浜市鶴見区生麦3-7-26","lat":35.494517,"lon":139.667493,"precision":"block"}
@@ -900,6 +920,7 @@
 {"id":"cf:4caa4b3194","address":"埼玉県深谷市荒川原宿768-1","lat":36.129251,"lon":139.240169,"precision":"town"}
 {"id":"cf:4cb09d3086","address":"愛知県名古屋市瑞穂区彌富通4-53","lat":35.119148,"lon":136.955333,"precision":"block"}
 {"id":"cf:4ccacc08ac","address":"東京都中野区中野5-60-7高木ビル1F","lat":35.707288,"lon":139.666178,"precision":"block"}
+{"id":"cf:4d1b1940df","address":"東京都千代田区三崎町3-7-7","lat":35.693613,"lon":139.762406,"precision":"municipality"}
 {"id":"cf:4d2bd400c8","address":"広島県広島市安佐南区長束2-19-5","lat":34.427116,"lon":132.459229,"precision":"block"}
 {"id":"cf:4d2e703cc9","address":"宮城県角田市角田字中島下493-1","lat":37.97713,"lon":140.790272,"precision":"block"}
 {"id":"cf:4d3e494efc","address":"京都府亀岡市大井町土田2-29-4","lat":35.033073,"lon":135.553113,"precision":"town"}
@@ -978,6 +999,7 @@
 {"id":"cf:52b1476ccc","address":"東京都葛飾区青戸3-31-8","lat":35.745884,"lon":139.854457,"precision":"block"}
 {"id":"cf:52b4097086","address":"石川県小松市光町55","lat":36.403517,"lon":136.458344,"precision":"block"}
 {"id":"cf:52d0c16338","address":"佐賀県唐津市長谷18-1","lat":33.435932,"lon":129.975796,"precision":"block"}
+{"id":"cf:52d635c24c","address":"京都府京都市中京区河原町通蛸薬師下る塩屋町334","lat":35.005307,"lon":135.769019,"precision":"block"}
 {"id":"cf:52f4d4eef1","address":"岩手県遠野市青笹町糠前9地割1-2","lat":39.32893,"lon":141.608854,"precision":"town"}
 {"id":"cf:530ac2d44e","address":"佐賀県唐津市和多田大土井4731他6筆","lat":33.429202,"lon":129.989088,"precision":"town"}
 {"id":"cf:53185dd1ac","address":"大分県別府市南立石字下板地1966ー57","lat":33.282738,"lon":131.450898,"precision":"town"}
@@ -989,6 +1011,7 @@
 {"id":"cf:53a85ac496","address":"茨城県那珂市後台2120-7","lat":36.444127,"lon":140.474779,"precision":"block"}
 {"id":"cf:53b5315361","address":"福岡県福岡市西区橋本2-14-14","lat":33.55734,"lon":130.320481,"precision":"block"}
 {"id":"cf:53e0d47aee","address":"富山県砺波市太郎丸2-122","lat":36.628536,"lon":136.961231,"precision":"block"}
+{"id":"cf:53e274b85d","address":"京都府京都市上京区中立売千本東入丹波屋町360","lat":35.02523,"lon":135.743218,"precision":"block"}
 {"id":"cf:540f4c797c","address":"熊本県熊本市中央区黒髪7-29","lat":32.819433,"lon":130.745732,"precision":"block"}
 {"id":"cf:541a9197a6","address":"愛知県江南市江森町西109","lat":35.344509,"lon":136.886602,"precision":"block"}
 {"id":"cf:54247a40f2","address":"東京都北区王子1-18-11","lat":35.755378,"lon":139.738246,"precision":"block"}
@@ -1009,6 +1032,7 @@
 {"id":"cf:5609b6a77e","address":"鹿児島県出水市中央町170","lat":32.083547,"lon":130.346746,"precision":"block"}
 {"id":"cf:566f92b72e","address":"広島県広島市中区胡町6-9","lat":34.393502,"lon":132.462829,"precision":"block"}
 {"id":"cf:5685b2dfd8","address":"京都府京都市右京区梅津南広町1-1","lat":35.002626,"lon":135.712099,"precision":"block"}
+{"id":"cf:569444dee5","address":"熊本県天草市亀場町937-1","lat":32.450686,"lon":130.184684,"precision":"municipality"}
 {"id":"cf:56a53326d2","address":"宮崎県延岡市別府町3798-1","lat":32.567898,"lon":131.682963,"precision":"block"}
 {"id":"cf:56ccdfaaa5","address":"山梨県甲府市上今井町1112-1","lat":35.619935,"lon":138.573648,"precision":"block"}
 {"id":"cf:56ce9b8ae6","address":"東京都国分寺市東元町4-1-36","lat":35.690938,"lon":139.479665,"precision":"block"}
@@ -1027,6 +1051,7 @@
 {"id":"cf:57f4ac51eb","address":"千葉県千葉市緑区おゆみ野5-48","lat":35.553151,"lon":140.186014,"precision":"block"}
 {"id":"cf:57f84aac92","address":"広島県広島市南区段原3-9-9","lat":34.387862,"lon":132.477511,"precision":"block"}
 {"id":"cf:57f8784967","address":"神奈川県大和市大和南1-2-10","lat":35.469679,"lon":139.463083,"precision":"block"}
+{"id":"cf:57f9c826a5","address":"大阪府大阪市北区曽根崎2-14-17","lat":34.701005,"lon":135.500895,"precision":"block"}
 {"id":"cf:5806117c9a","address":"愛知県犬山市大字上野字前川田1300-1","lat":35.370836,"lon":136.928729,"precision":"town"}
 {"id":"cf:58179ac3a0","address":"長野県長野市稲葉上千田沖180","lat":36.633193,"lon":138.207952,"precision":"town"}
 {"id":"cf:582caf4208","address":"北海道札幌市白石区東札幌4条6丁目","lat":43.047281,"lon":141.396429,"precision":"town"}
@@ -1112,6 +1137,7 @@
 {"id":"cf:5ffe6f90a9","address":"愛知県知多郡武豊町ヒジリ田127","lat":34.859484,"lon":136.923745,"precision":"block"}
 {"id":"cf:601c2a8f79","address":"広島県広島市安佐南区大町西3-1-8","lat":34.468337,"lon":132.458902,"precision":"block"}
 {"id":"cf:6023ce1553","address":"愛知県日進市竹の山1-1605","lat":35.159284,"lon":137.038736,"precision":"block"}
+{"id":"cf:6055b9adac","address":"大阪府大阪市北区曽根崎2-16-25ZETTA清蓮ビル","lat":34.701722,"lon":135.50003,"precision":"block"}
 {"id":"cf:6074fcaace","address":"東京都江東区門前仲町2-3-4B1・1F・2F","lat":35.671957,"lon":139.795267,"precision":"block"}
 {"id":"cf:608dbd2304","address":"北海道標津郡中標津町南町3-10","lat":43.535473,"lon":144.977342,"precision":"block"}
 {"id":"cf:60b9def806","address":"福島県福島市鳥谷野字南光原11番地","lat":37.728873,"lon":140.467297,"precision":"block"}
@@ -1252,6 +1278,7 @@
 {"id":"cf:6e1f910c0c","address":"東京都新宿区舟町1-9","lat":35.688918,"lon":139.720852,"precision":"block"}
 {"id":"cf:6e3395acbd","address":"千葉県野田市中里621-1","lat":35.997261,"lon":139.839677,"precision":"block"}
 {"id":"cf:6e50568cd2","address":"埼玉県富士見市東みずほ台2-1-10","lat":35.838946,"lon":139.551091,"precision":"block"}
+{"id":"cf:6e72eb3aa1","address":"栃木県さくら市桜野字八幡383","lat":36.699235,"lon":139.983311,"precision":"municipality"}
 {"id":"cf:6e82ae26a3","address":"愛知県知立市宝町塩掻23-1","lat":35.008898,"lon":137.035988,"precision":"block"}
 {"id":"cf:6e8b7bdd67","address":"福島県須賀川市山寺町1","lat":37.302815,"lon":140.366679,"precision":"block"}
 {"id":"cf:6e993670c6","address":"愛知県岡崎市戸崎町池下16-1","lat":34.931826,"lon":137.16745,"precision":"block"}
@@ -1282,6 +1309,7 @@
 {"id":"cf:722d1f7c4f","address":"埼玉県秩父市大野原280-1","lat":36.01867,"lon":139.096316,"precision":"block"}
 {"id":"cf:723edfe3ca","address":"千葉県船橋市本町1-3-1","lat":35.700727,"lon":139.985508,"precision":"block"}
 {"id":"cf:7244d476f1","address":"埼玉県所沢市日吉町11-17","lat":35.78708,"lon":139.472136,"precision":"block"}
+{"id":"cf:727744cc81","address":"大阪府大阪市大正区平島3-5-22","lat":34.647662,"lon":135.470891,"precision":"municipality"}
 {"id":"cf:728d169148","address":"福岡県福岡市博多区吉塚2-1-2","lat":33.604094,"lon":130.424557,"precision":"block"}
 {"id":"cf:728e05d189","address":"埼玉県熊谷市肥塚1200-4","lat":36.164366,"lon":139.391436,"precision":"town"}
 {"id":"cf:72995a3f39","address":"神奈川県横浜市泉区弥生台13-1","lat":35.428289,"lon":139.506559,"precision":"block"}
@@ -1326,6 +1354,7 @@
 {"id":"cf:77103730ea","address":"兵庫県姫路市飾磨区今在家1107-5","lat":34.7977,"lon":134.654831,"precision":"block"}
 {"id":"cf:7713584e05","address":"宮城県仙台市青葉区中央2-2-27","lat":38.260949,"lon":140.877016,"precision":"block"}
 {"id":"cf:771c565c3a","address":"宮崎県都城市郡元町4577-3","lat":31.7386,"lon":131.089513,"precision":"block"}
+{"id":"cf:7723931764","address":"東京都板橋区大山32-3","lat":35.749191,"lon":139.701615,"precision":"block"}
 {"id":"cf:773845fb9f","address":"埼玉県八潮市大字浮塚460-1","lat":35.797356,"lon":139.82587,"precision":"block"}
 {"id":"cf:774c293e6e","address":"大阪府大阪市中央区難波1-8-16nanBa HIPS","lat":34.667637,"lon":135.500821,"precision":"block"}
 {"id":"cf:775a0800ac","address":"広島県廿日市市宮内1-4-6","lat":34.35046,"lon":132.319102,"precision":"block"}
@@ -1418,6 +1447,7 @@
 {"id":"cf:7fbd45cb5d","address":"静岡県焼津市惣右衛門352-1","lat":34.819029,"lon":138.305406,"precision":"block"}
 {"id":"cf:7fbdf3f7f2","address":"岡山県倉敷市連島3-1-18","lat":34.550666,"lon":133.74392,"precision":"block"}
 {"id":"cf:7fc2d93ad1","address":"神奈川県横浜市旭区二俣川1-43-28","lat":35.464688,"lon":139.531836,"precision":"block"}
+{"id":"cf:7fc95251a4","address":"神奈川県川崎市高津区野川1194-1","lat":35.577606,"lon":139.619792,"precision":"town"}
 {"id":"cf:801008278b","address":"滋賀県草津市追分1-1-15","lat":35.010135,"lon":135.966641,"precision":"block"}
 {"id":"cf:8011a98982","address":"北海道札幌市北区北二十三条西4-2-8","lat":43.089814,"lon":141.343896,"precision":"block"}
 {"id":"cf:801d5d0550","address":"東京都三鷹市下連雀3-45-1","lat":35.702382,"lon":139.559729,"precision":"block"}
@@ -1562,6 +1592,7 @@
 {"id":"cf:8bb72ffcb1","address":"大分県大分市生石3-3","lat":33.244639,"lon":131.587344,"precision":"town"}
 {"id":"cf:8bcce7b3c4","address":"静岡県賀茂郡松崎町江奈611-1","lat":34.758763,"lon":138.781451,"precision":"town"}
 {"id":"cf:8bd7ed3f36","address":"神奈川県川崎市川崎区南町19-7 2F","lat":35.5258,"lon":139.700032,"precision":"block"}
+{"id":"cf:8be65dded4","address":"大阪府堺市堺区神南辺町2-94-1","lat":34.586446,"lon":135.471916,"precision":"block"}
 {"id":"cf:8beebe89f8","address":"福岡県福岡市東区多の津3-4-26","lat":33.628569,"lon":130.444867,"precision":"block"}
 {"id":"cf:8c126c8c2a","address":"愛知県豊橋市牛川薬師町82-1","lat":34.772686,"lon":137.412602,"precision":"block"}
 {"id":"cf:8c326c5e4d","address":"長野県中野市吉田217","lat":36.748863,"lon":138.35175,"precision":"block"}
@@ -1594,6 +1625,7 @@
 {"id":"cf:8e6c1a31eb","address":"大分県大分市田中町3-1-18","lat":33.21158,"lon":131.593959,"precision":"block"}
 {"id":"cf:8e914d0e25","address":"東京都荒川区南千住7-2-8","lat":35.733561,"lon":139.798218,"precision":"block"}
 {"id":"cf:8ea365f9b5","address":"愛知県岡崎市本宿町字平田2-2","lat":34.893861,"lon":137.254475,"precision":"block"}
+{"id":"cf:8ec35282ab","address":"鹿児島県姶良市東餠田926","lat":31.73377,"lon":130.637646,"precision":"block"}
 {"id":"cf:8ed129f90f","address":"茨城県稲敷市佐倉3230-7","lat":35.976275,"lon":140.322766,"precision":"block"}
 {"id":"cf:8ed495ca13","address":"愛媛県松山市宮田町4","lat":33.841302,"lon":132.752918,"precision":"block"}
 {"id":"cf:8edc2f8a93","address":"東京都板橋区成増2-19-4","lat":35.778137,"lon":139.631689,"precision":"block"}
@@ -1610,6 +1642,7 @@
 {"id":"cf:8fbbde038f","address":"鹿児島県西之表市鴨女町1","lat":30.725259,"lon":130.996242,"precision":"block"}
 {"id":"cf:8fcdd62d9a","address":"長野県松本市大字新村2910","lat":36.226031,"lon":137.919357,"precision":"block"}
 {"id":"cf:8ff34e0095","address":"愛知県名古屋市北区大野町2-1-1","lat":35.204338,"lon":136.915886,"precision":"block"}
+{"id":"cf:8ff7243f1d","address":"群馬県前橋市上泉685-4","lat":36.399489,"lon":139.102325,"precision":"block"}
 {"id":"cf:9012e6d61f","address":"大阪府大阪市平野区平野北1-4-13","lat":34.631713,"lon":135.550421,"precision":"block"}
 {"id":"cf:9047d488c4","address":"兵庫県明石市松の内2-5-3","lat":34.66685,"lon":134.962707,"precision":"block"}
 {"id":"cf:904ca14827","address":"広島県広島市安芸区中野東1-22-33","lat":34.384298,"lon":132.560668,"precision":"block"}
@@ -1622,6 +1655,7 @@
 {"id":"cf:90fc1f40a9","address":"愛知県一宮市西島町2-11-1","lat":35.320388,"lon":136.806218,"precision":"block"}
 {"id":"cf:910013a666","address":"富山県魚津市住吉600","lat":36.806725,"lon":137.40626,"precision":"block"}
 {"id":"cf:9101419c2e","address":"香川県さぬき市志度1883-5","lat":34.321557,"lon":134.184556,"precision":"block"}
+{"id":"cf:9110b398f6","address":"静岡県下田市1-3-8","lat":34.685186,"lon":138.939406,"precision":"municipality"}
 {"id":"cf:9111110223","address":"愛知県名古屋市守山区森宮町36","lat":35.209336,"lon":136.962583,"precision":"block"}
 {"id":"cf:911ebdbc86","address":"岐阜県大垣市浅草4-76","lat":35.307789,"lon":136.617036,"precision":"block"}
 {"id":"cf:913255225a","address":"新潟県新潟市西蒲区巻甲4785-1","lat":37.761337,"lon":138.896103,"precision":"town"}
@@ -1634,9 +1668,11 @@
 {"id":"cf:91895fe040","address":"滋賀県甲賀市甲南町野尻800-1","lat":34.914781,"lon":136.178189,"precision":"town"}
 {"id":"cf:919d1b8b1c","address":"佐賀県西松浦郡有田町南原甲911-3","lat":33.18828,"lon":129.864756,"precision":"town"}
 {"id":"cf:91a91ad689","address":"埼玉県羽生市東6-16-10","lat":36.171878,"lon":139.548833,"precision":"block"}
+{"id":"cf:91ab799ead","address":"神奈川県横浜市緑区十日市場883-7","lat":35.526007,"lon":139.517805,"precision":"block"}
 {"id":"cf:91af05914a","address":"栃木県宇都宮市大和2-12-56","lat":36.531216,"lon":139.861047,"precision":"block"}
 {"id":"cf:91de423edd","address":"埼玉県富士見市ふじみ野西1-22-6","lat":35.859689,"lon":139.519655,"precision":"block"}
 {"id":"cf:91ea02cbae","address":"愛知県瀬戸市西追分町118","lat":35.225076,"lon":137.080619,"precision":"block"}
+{"id":"cf:91ef37227f","address":"滋賀県草津市追分町1-1-15","lat":35.006647,"lon":135.955376,"precision":"municipality"}
 {"id":"cf:91fa9a37a4","address":"東京都北区赤羽1-8-3","lat":35.778687,"lon":139.721711,"precision":"block"}
 {"id":"cf:920ad298aa","address":"沖縄県沖縄市高原4-17-6","lat":26.320565,"lon":127.820695,"precision":"block"}
 {"id":"cf:9245ebffbc","address":"新潟県新潟市東区下木戸1-3-17","lat":37.924692,"lon":139.093317,"precision":"block"}
@@ -1672,6 +1708,7 @@
 {"id":"cf:94f2cb42d8","address":"東京都台東区上野4-7-5","lat":35.709408,"lon":139.774496,"precision":"block"}
 {"id":"cf:95039db7cc","address":"富山県高岡市吉久2-2486-1","lat":36.777621,"lon":137.05636,"precision":"town"}
 {"id":"cf:951b53d1b3","address":"茨城県取手市谷中8","lat":35.91988,"lon":140.102805,"precision":"block"}
+{"id":"cf:951bda99ee","address":"大阪府堺市東区日置荘西町2-7-35","lat":34.542995,"lon":135.527286,"precision":"block"}
 {"id":"cf:953f752684","address":"長野県下伊那郡高森町下市田1462-1","lat":35.544606,"lon":137.874948,"precision":"town"}
 {"id":"cf:956da9afdb","address":"埼玉県北葛飾郡杉戸町杉戸2404-1","lat":36.039278,"lon":139.722148,"precision":"block"}
 {"id":"cf:95702e8975","address":"福岡県福岡市南区大橋1-7-15大橋ビル1階および地下","lat":33.558996,"lon":130.426018,"precision":"block"}
@@ -1699,6 +1736,7 @@
 {"id":"cf:973ad85f82","address":"東京都羽村市五ノ神4-14-6","lat":35.759475,"lon":139.316198,"precision":"block"}
 {"id":"cf:97922a9011","address":"茨城県潮来市潮来前6103-1","lat":35.924649,"lon":140.580692,"precision":"town"}
 {"id":"cf:97a656a580","address":"福島県いわき市植田町中央1-5-4","lat":36.918623,"lon":140.798543,"precision":"block"}
+{"id":"cf:97ab4c94cc","address":"東京都八王子市東浅川505","lat":35.646644,"lon":139.298925,"precision":"block"}
 {"id":"cf:97b1df9ca5","address":"千葉県船橋市二和西6-26-27","lat":35.754643,"lon":140.018554,"precision":"block"}
 {"id":"cf:97b7837a58","address":"北海道石狩市花川北三条1-6","lat":43.165725,"lon":141.307962,"precision":"block"}
 {"id":"cf:97c0ea9fff","address":"愛知県春日井市御幸町2-9","lat":35.220725,"lon":136.944584,"precision":"block"}
@@ -1783,6 +1821,7 @@
 {"id":"cf:9ea9023181","address":"青森県黒石市大字浅瀬石字稲田12-1","lat":40.61492,"lon":140.624009,"precision":"town"}
 {"id":"cf:9eaa144440","address":"愛知県知多市八幡字筒岡18-1","lat":34.996833,"lon":136.881836,"precision":"block"}
 {"id":"cf:9ec0f9604a","address":"高知県高岡郡越知町越知字大西ヤシキ甲2152-1","lat":33.531046,"lon":133.249807,"precision":"town"}
+{"id":"cf:9ed73aa523","address":"大阪府堺市西区浜寺船尾町東2-180","lat":34.548978,"lon":135.46234,"precision":"block"}
 {"id":"cf:9ef4e5b974","address":"静岡県沼津市東椎路字川向10-7","lat":35.128607,"lon":138.837145,"precision":"town"}
 {"id":"cf:9efc69c79e","address":"新潟県燕市井土巻1793-1","lat":37.658777,"lon":138.939616,"precision":"town"}
 {"id":"cf:9efc75c3ed","address":"岩手県奥州市水沢区佐倉河字吹張4-1","lat":39.139091,"lon":141.123617,"precision":"town"}
@@ -1800,6 +1839,7 @@
 {"id":"cf:9fe3734802","address":"愛知県豊川市本野ヶ原5-26","lat":34.839554,"lon":137.401591,"precision":"block"}
 {"id":"cf:9fe7a8c1a5","address":"愛知県岡崎市井ノ口新町3-4","lat":34.991539,"lon":137.16564,"precision":"block"}
 {"id":"cf:a01a144176","address":"栃木県宇都宮市海道町95","lat":36.602662,"lon":139.923926,"precision":"block"}
+{"id":"cf:a01a85c049","address":"京都府京都市上京区千本通一条下ル北伊勢殿構町688","lat":35.026423,"lon":135.742306,"precision":"block"}
 {"id":"cf:a02acba252","address":"千葉県千葉市若葉区若松町432-84","lat":35.645102,"lon":140.163612,"precision":"block"}
 {"id":"cf:a02d1639a9","address":"宮崎県都城市早鈴町1946-1","lat":31.717487,"lon":131.07607,"precision":"block"}
 {"id":"cf:a031f5e390","address":"福岡県福岡市早良区原3-17-21","lat":33.567746,"lon":130.344547,"precision":"block"}
@@ -1810,6 +1850,7 @@
 {"id":"cf:a09e678e14","address":"秋田県秋田市中通7-3-5","lat":39.716787,"lon":140.129255,"precision":"town"}
 {"id":"cf:a0a2f496bd","address":"埼玉県狭山市上広瀬1220-1","lat":35.862809,"lon":139.383709,"precision":"town"}
 {"id":"cf:a0f118ee68","address":"埼玉県羽生市下羽生388-1","lat":36.165697,"lon":139.552339,"precision":"town"}
+{"id":"cf:a0faf2ecfc","address":"高知県高岡郡佐川町丸野3757-1","lat":33.503994,"lon":133.280416,"precision":"municipality"}
 {"id":"cf:a102488f57","address":"新潟県新潟市東区竹尾626-1","lat":37.909598,"lon":139.098835,"precision":"block"}
 {"id":"cf:a126a36db3","address":"北海道苫小牧市しらかば町1-6-8","lat":42.62311,"lon":141.546468,"precision":"block"}
 {"id":"cf:a12a2403af","address":"富山県氷見市上泉73","lat":36.822751,"lon":136.994231,"precision":"block"}
@@ -1865,6 +1906,7 @@
 {"id":"cf:a58ef0ea89","address":"熊本県八代市郡築一番町51","lat":32.516672,"lon":130.565638,"precision":"town"}
 {"id":"cf:a59e529242","address":"滋賀県近江八幡市出町736","lat":35.132076,"lon":136.102373,"precision":"block"}
 {"id":"cf:a5b985a649","address":"広島県福山市神辺町大字川南字六ノ丁835","lat":34.531943,"lon":133.381121,"precision":"town"}
+{"id":"cf:a5f3887563","address":"神奈川県川崎市高津区溝ノ口2-9-19日拓ビル1F","lat":35.597157,"lon":139.615537,"precision":"municipality"}
 {"id":"cf:a5fd95e376","address":"大分県豊後大野市三重町秋葉1717","lat":32.967476,"lon":131.581134,"precision":"block"}
 {"id":"cf:a60d83191b","address":"東京都府中市住吉町2-2-6","lat":35.659245,"lon":139.457834,"precision":"block"}
 {"id":"cf:a6485b7275","address":"宮崎県東臼杵郡門川町中須3-5-2","lat":32.468463,"lon":131.649248,"precision":"block"}
@@ -1903,9 +1945,12 @@
 {"id":"cf:aa25cad947","address":"愛媛県東温市樋口1267-4","lat":33.822826,"lon":132.886589,"precision":"town"}
 {"id":"cf:aa49cca7d9","address":"神奈川県藤沢市南藤沢19-15","lat":35.337187,"lon":139.489663,"precision":"block"}
 {"id":"cf:aa532ce9d1","address":"福岡県北九州市小倉北区下到津4-32-36","lat":33.877837,"lon":130.856954,"precision":"town"}
+{"id":"cf:aa5c2044f6","address":"香川県小豆郡土庄町甲267-52","lat":34.483509,"lon":134.189614,"precision":"block"}
 {"id":"cf:aa7c7aff20","address":"群馬県前橋市日吉町4-19-7","lat":36.403591,"lon":139.078359,"precision":"block"}
+{"id":"cf:aa87a60866","address":"栃木県足利市花園40-1","lat":36.334286,"lon":139.473065,"precision":"block"}
 {"id":"cf:aa98d1c643","address":"茨城県筑西市門井1472-1","lat":36.332484,"lon":140.024164,"precision":"block"}
 {"id":"cf:aae3aae3a7","address":"茨城県筑西市乙1011","lat":36.302686,"lon":139.978702,"precision":"block"}
+{"id":"cf:ab01297a8c","address":"愛媛県四国中央市中曾根町415","lat":33.978877,"lon":133.552858,"precision":"block"}
 {"id":"cf:ab13804b17","address":"熊本県八代市東片町421-1","lat":32.512674,"lon":130.644745,"precision":"town"}
 {"id":"cf:ab1f4952fb","address":"滋賀県湖南市吉永字中川原344","lat":34.984936,"lon":136.101888,"precision":"town"}
 {"id":"cf:ab2778a349","address":"東京都多摩市永山1-3-4ヒューマックスパピリオン永山","lat":35.631169,"lon":139.447862,"precision":"block"}
@@ -1918,6 +1963,7 @@
 {"id":"cf:ab9e7c0e9b","address":"兵庫県加東市上中3-130","lat":34.929565,"lon":134.961921,"precision":"block"}
 {"id":"cf:abb386525b","address":"新潟県新発田市島潟280-1","lat":37.958643,"lon":139.349731,"precision":"town"}
 {"id":"cf:abb4af4215","address":"千葉県習志野市大久保1-27-5","lat":35.688012,"lon":140.049667,"precision":"block"}
+{"id":"cf:abdc45872b","address":"大阪府豊中市蛍池中町2-4-15","lat":34.777099,"lon":135.470295,"precision":"municipality"}
 {"id":"cf:abe7d26393","address":"千葉県千葉市緑区大高町41-31","lat":35.53839,"lon":140.248154,"precision":"town"}
 {"id":"cf:abe86bfdfc","address":"大阪府門真市上島町44-14","lat":34.746535,"lon":135.609808,"precision":"block"}
 {"id":"cf:abf89e014a","address":"福島県喜多方市松山町村松字寺分907-43","lat":37.666385,"lon":139.866302,"precision":"block"}
@@ -1969,6 +2015,7 @@
 {"id":"cf:b013cd9df2","address":"大阪府大阪市住之江区西住之江1-1-51","lat":34.605812,"lon":135.487204,"precision":"block"}
 {"id":"cf:b05f8bf460","address":"新潟県燕市吉田大保町20-4","lat":37.68905,"lon":138.884629,"precision":"block"}
 {"id":"cf:b07ceaca51","address":"栃木県宇都宮市砥上町マナ板倉1377","lat":36.551772,"lon":139.838954,"precision":"town"}
+{"id":"cf:b081d45098","address":"大阪府堺市西区鳳北町9-47","lat":34.541595,"lon":135.461757,"precision":"block"}
 {"id":"cf:b08dbcf2b2","address":"熊本県熊本市南区近見8-4-11","lat":32.761097,"lon":130.696599,"precision":"block"}
 {"id":"cf:b0a97addde","address":"福岡県三井郡大刀洗町高樋2450-3","lat":33.404724,"lon":130.599674,"precision":"block"}
 {"id":"cf:b0b3692ff6","address":"東京都八王子市東町12-13","lat":35.658051,"lon":139.338046,"precision":"block"}
@@ -1997,6 +2044,7 @@
 {"id":"cf:b2a634055a","address":"大阪府寝屋川市打上中町14-17","lat":34.757669,"lon":135.654375,"precision":"block"}
 {"id":"cf:b2a73f6bbe","address":"福井県大野市春日167字9-1他13筆","lat":35.971633,"lon":136.505696,"precision":"block"}
 {"id":"cf:b2c2ff483a","address":"埼玉県久喜市八甫1493-1","lat":36.104577,"lon":139.672212,"precision":"block"}
+{"id":"cf:b2c3e9023b","address":"高知県南国市大そね字山ノ下甲1873-2","lat":33.581121,"lon":133.64352,"precision":"municipality"}
 {"id":"cf:b2db37054b","address":"富山県砺波市中村273-1","lat":36.649269,"lon":136.964136,"precision":"block"}
 {"id":"cf:b3418ffce2","address":"神奈川県大和市深見西2-5-1","lat":35.477496,"lon":139.462597,"precision":"block"}
 {"id":"cf:b346fb1a6c","address":"東京都世田谷区若林4-25-14","lat":35.644598,"lon":139.655263,"precision":"block"}
@@ -2065,12 +2113,14 @@
 {"id":"cf:b9580418b1","address":"愛知県知多市新舞子南西田11-1","lat":34.953057,"lon":136.831648,"precision":"block"}
 {"id":"cf:b95c934cfc","address":"鹿児島県鹿児島市川上町2056-1","lat":31.659065,"lon":130.562447,"precision":"town"}
 {"id":"cf:b98daf97c0","address":"福岡県北九州市八幡東区枝光2-6-27","lat":33.880427,"lon":130.813092,"precision":"block"}
+{"id":"cf:b999d05789","address":"北海道旭川市大町一条7","lat":43.771107,"lon":142.377393,"precision":"municipality"}
 {"id":"cf:b9ac295797","address":"山形県米沢市春日4-1-140","lat":37.932162,"lon":140.119685,"precision":"block"}
 {"id":"cf:b9b39fe884","address":"東京都江戸川区篠崎町7-27-20","lat":35.705801,"lon":139.903902,"precision":"block"}
 {"id":"cf:b9cda859d7","address":"和歌山県和歌山市鳴神742-1","lat":34.237225,"lon":135.210719,"precision":"block"}
 {"id":"cf:ba2f9d2e5c","address":"石川県七尾市藤橋町亥21","lat":37.041154,"lon":136.941183,"precision":"town"}
 {"id":"cf:ba3065a663","address":"新潟県新潟市東区竹尾710-1","lat":37.909117,"lon":139.097677,"precision":"block"}
 {"id":"cf:ba4d8b688e","address":"兵庫県尼崎市武庫川町4-5","lat":34.717811,"lon":135.384353,"precision":"block"}
+{"id":"cf:ba4e5b8f12","address":"大分県佐伯市字八町田8900-6","lat":32.956722,"lon":131.896885,"precision":"municipality"}
 {"id":"cf:ba51c75cfd","address":"宮崎県日南市大字平野601","lat":31.597665,"lon":131.386474,"precision":"block"}
 {"id":"cf:ba542bebbb","address":"鳥取県境港市外江町2300","lat":35.527174,"lon":133.211132,"precision":"block"}
 {"id":"cf:ba6d50da01","address":"福岡県福岡市西区北原1-13-20","lat":33.580395,"lon":130.257724,"precision":"block"}
@@ -2105,6 +2155,7 @@
 {"id":"cf:bd94f494ca","address":"山口県山口市惣太夫町2-10","lat":34.172949,"lon":131.480927,"precision":"block"}
 {"id":"cf:bda867662e","address":"富山県南砺市田中695","lat":36.563118,"lon":136.883639,"precision":"block"}
 {"id":"cf:bdb0d9c014","address":"埼玉県ふじみ野市上福岡1-7-3","lat":35.874321,"lon":139.512238,"precision":"block"}
+{"id":"cf:bdcb8edb2d","address":"長野県北安曇郡松川村東川原5723-22","lat":36.414605,"lon":137.85828,"precision":"municipality"}
 {"id":"cf:bdd5eeddad","address":"茨城県神栖市神栖2-4998-11","lat":35.901063,"lon":140.649316,"precision":"town"}
 {"id":"cf:bddf3fe9e6","address":"静岡県浜松市中央区雄踏1-2-1","lat":34.69462,"lon":137.648637,"precision":"block"}
 {"id":"cf:be09155b18","address":"鹿児島県鹿児島市山田町729-4","lat":31.558001,"lon":130.503185,"precision":"block"}
@@ -2179,10 +2230,13 @@
 {"id":"cf:c4053916c8","address":"大分県大分市皆春609-1","lat":33.233212,"lon":131.68051,"precision":"block"}
 {"id":"cf:c42daf9d58","address":"千葉県市原市中164","lat":35.393476,"lon":140.147168,"precision":"block"}
 {"id":"cf:c43a8d7b20","address":"長野県飯田市北方1029-5","lat":35.501382,"lon":137.794232,"precision":"block"}
+{"id":"cf:c44bbce0ed","address":"京都府京都市下京区七条通烏丸東入真苧屋町203","lat":34.989065,"lon":135.76007,"precision":"block"}
+{"id":"cf:c44c847499","address":"和歌山県有田郡有田川町177-7","lat":34.077033,"lon":135.286389,"precision":"municipality"}
 {"id":"cf:c45ceec0dd","address":"大阪府枚方市中宮大池2-32-1","lat":34.813678,"lon":135.680799,"precision":"block"}
 {"id":"cf:c46283b429","address":"埼玉県川越市大字吉田82-1","lat":35.930064,"lon":139.431626,"precision":"block"}
 {"id":"cf:c465435194","address":"佐賀県伊万里市二里町八谷搦1298","lat":33.275867,"lon":129.868228,"precision":"block"}
 {"id":"cf:c483cf29e3","address":"埼玉県越谷市蒲生茜町16-23","lat":35.866326,"lon":139.789982,"precision":"block"}
+{"id":"cf:c4a4eba88b","address":"東京都青梅市千ケ瀬3-407-1","lat":35.784979,"lon":139.270261,"precision":"block"}
 {"id":"cf:c4c06271f4","address":"大阪府大阪市東住吉区中野4-9-23","lat":34.61829,"lon":135.538828,"precision":"block"}
 {"id":"cf:c4c9bb7662","address":"福島県いわき市好間町中好間字中川原39-3","lat":37.063048,"lon":140.856521,"precision":"block"}
 {"id":"cf:c4cdcffc58","address":"北海道上川郡美瑛町北町3-373","lat":43.596145,"lon":142.460294,"precision":"town"}
@@ -2216,6 +2270,7 @@
 {"id":"cf:c889305a6e","address":"山形県天童市東久野本3-7-33","lat":38.372901,"lon":140.382656,"precision":"block"}
 {"id":"cf:c892df762a","address":"京都府京都市伏見区淀生津町535-1","lat":34.88407,"lon":135.727067,"precision":"block"}
 {"id":"cf:c8933d2f40","address":"千葉県印西市大森字曽谷窪2435-5","lat":35.827121,"lon":140.142079,"precision":"town"}
+{"id":"cf:c8fe9816fd","address":"大阪府大阪市都島区東野田3-3-36","lat":34.697695,"lon":135.5351,"precision":"block"}
 {"id":"cf:c901a92b1f","address":"神奈川県秦野市平沢470-1","lat":35.371518,"lon":139.20343,"precision":"block"}
 {"id":"cf:c9197951aa","address":"長野県塩尻市広丘高出西村1832-8","lat":36.129523,"lon":137.959554,"precision":"town"}
 {"id":"cf:c928d4021e","address":"岩手県盛岡市盛岡駅前通15-5","lat":39.703298,"lon":141.136362,"precision":"block"}
@@ -2320,6 +2375,7 @@
 {"id":"cf:d2160ac4df","address":"北海道北見市栄町4-11-1","lat":43.80192,"lon":143.876587,"precision":"block"}
 {"id":"cf:d220d0fa75","address":"岡山県笠岡市笠岡101-16","lat":34.499342,"lon":133.519914,"precision":"block"}
 {"id":"cf:d240fa5c6f","address":"福岡県糸島市潤3-32-1","lat":33.563386,"lon":130.215073,"precision":"block"}
+{"id":"cf:d25e75cc37","address":"石川県金沢市副都心北部大河端土地区画整備事業地内1街区1番","lat":36.564118,"lon":136.650846,"precision":"municipality"}
 {"id":"cf:d28866a6d5","address":"大阪府大阪市淀川区東三国1-32-9","lat":34.741176,"lon":135.499222,"precision":"block"}
 {"id":"cf:d2a6d4d531","address":"千葉県富津市青木1-3-2","lat":35.331564,"lon":139.846166,"precision":"block"}
 {"id":"cf:d2b4796daa","address":"福井県敦賀市木崎21-10","lat":35.644781,"lon":136.048512,"precision":"block"}
@@ -2344,6 +2400,7 @@
 {"id":"cf:d452dee495","address":"兵庫県姫路市増位新町1-6","lat":34.855985,"lon":134.709461,"precision":"block"}
 {"id":"cf:d46680b303","address":"福岡県北九州市小倉北区京町2-1-19","lat":33.885918,"lon":130.88007,"precision":"block"}
 {"id":"cf:d4686171f7","address":"北海道釧路市入江町1-1","lat":42.997551,"lon":144.399417,"precision":"block"}
+{"id":"cf:d481bf97a7","address":"京都府京都市下京区烏丸通七条下ル東塩小路町718鳥居ビル地下1階","lat":34.987527,"lon":135.760112,"precision":"block"}
 {"id":"cf:d4912f9d8e","address":"神奈川県横浜市磯子区中原1-3-40","lat":35.390197,"lon":139.615982,"precision":"block"}
 {"id":"cf:d4942bbb17","address":"東京都稲城市矢野口313-7","lat":35.641448,"lon":139.520072,"precision":"block"}
 {"id":"cf:d49ad065cb","address":"東京都板橋区三園2-5-24","lat":35.792551,"lon":139.642165,"precision":"block"}
@@ -2353,6 +2410,7 @@
 {"id":"cf:d4c3cfd969","address":"宮崎県都城市今町9071―2","lat":31.700693,"lon":131.041583,"precision":"block"}
 {"id":"cf:d4d3ed7142","address":"京都府舞鶴市字上福井71-1","lat":35.444023,"lon":135.296932,"precision":"block"}
 {"id":"cf:d4d7f5dcf1","address":"神奈川県川崎市川崎区南町19-7 1F","lat":35.5258,"lon":139.700032,"precision":"block"}
+{"id":"cf:d4da6fcdb1","address":"静岡県浜松市中央区大蒲123-3","lat":34.715253,"lon":137.770204,"precision":"block"}
 {"id":"cf:d4e5ba887d","address":"長崎県北松浦郡佐々町市場免字馬場添73-4","lat":33.233646,"lon":129.645871,"precision":"town"}
 {"id":"cf:d4e949ac8c","address":"埼玉県越谷市千間台西1-10-7","lat":35.935699,"lon":139.772143,"precision":"block"}
 {"id":"cf:d5364d12d0","address":"富山県高岡市四屋622-1","lat":36.763431,"lon":137.004811,"precision":"town"}
@@ -2437,6 +2495,7 @@
 {"id":"cf:dbccc30eee","address":"静岡県掛川市大坂615-1","lat":34.671002,"lon":138.04475,"precision":"block"}
 {"id":"cf:dbe793ed53","address":"沖縄県那覇市おもろまち4-3-28","lat":26.224595,"lon":127.696647,"precision":"block"}
 {"id":"cf:dbea59a0f7","address":"広島県福山市南本庄4-1-3","lat":34.485204,"lon":133.349725,"precision":"block"}
+{"id":"cf:dc12270bd7","address":"鹿児島県姶良市西餠田157","lat":31.73435,"lon":130.627236,"precision":"block"}
 {"id":"cf:dc1896f20f","address":"広島県尾道市新浜1-2-21","lat":34.402706,"lon":133.185687,"precision":"block"}
 {"id":"cf:dc2ec2ddd3","address":"千葉県千葉市中央区新千葉1-4-1","lat":35.612934,"lon":140.112845,"precision":"block"}
 {"id":"cf:dc58ac90df","address":"群馬県邑楽郡邑楽町篠塚2588-2","lat":36.247641,"lon":139.442378,"precision":"block"}
@@ -2478,6 +2537,7 @@
 {"id":"cf:deffe9ba5f","address":"長野県長野市篠ノ井御幣川字南松島714-1","lat":36.570389,"lon":138.142035,"precision":"town"}
 {"id":"cf:df0167adfd","address":"滋賀県甲賀市水口町北脇1441","lat":34.97883,"lon":136.151427,"precision":"town"}
 {"id":"cf:df1af7ee53","address":"新潟県新発田市新富町3-9-11","lat":37.956364,"lon":139.34303,"precision":"block"}
+{"id":"cf:df3e853f3f","address":"大阪府堺市南区高尾3-241-1","lat":34.495937,"lon":135.466736,"precision":"town"}
 {"id":"cf:df3efe1bee","address":"岐阜県中津川市茄子川1642-173","lat":35.465563,"lon":137.464169,"precision":"block"}
 {"id":"cf:df44dafe95","address":"滋賀県草津市木川町306-1","lat":35.021301,"lon":135.941471,"precision":"block"}
 {"id":"cf:df46f38f9d","address":"千葉県千葉市稲毛区小仲台2-4-2","lat":35.6379,"lon":140.092599,"precision":"block"}
@@ -2489,6 +2549,7 @@
 {"id":"cf:df7cbcfdf2","address":"福島県福島市佐倉下字上谷地2-1","lat":37.739142,"lon":140.404097,"precision":"block"}
 {"id":"cf:df934b3ea7","address":"神奈川県川崎市多摩区登戸3414ヨシザワセントラルビル1F","lat":35.620472,"lon":139.568243,"precision":"block"}
 {"id":"cf:dfb842b235","address":"岐阜県本巣市小柿774","lat":35.424619,"lon":136.677226,"precision":"town"}
+{"id":"cf:dfba2964be","address":"神奈川県横浜市緑区中山町326-1","lat":35.511583,"lon":139.541054,"precision":"municipality"}
 {"id":"cf:e0193250be","address":"三重県四日市市生桑町桑花120-1","lat":34.983888,"lon":136.600019,"precision":"town"}
 {"id":"cf:e02da1bfc3","address":"兵庫県豊岡市梶原字竹が淵355-1","lat":35.545826,"lon":134.834624,"precision":"town"}
 {"id":"cf:e04ba2a5dc","address":"沖縄県那覇市首里末吉町4-1-12","lat":26.230153,"lon":127.70705,"precision":"block"}
@@ -2542,6 +2603,7 @@
 {"id":"cf:e5240b826a","address":"静岡県浜松市中央区志都呂2-2-10","lat":34.698133,"lon":137.65397,"precision":"block"}
 {"id":"cf:e5563051a1","address":"愛知県岡崎市明大寺町大圦61","lat":34.933227,"lon":137.172941,"precision":"block"}
 {"id":"cf:e5623d6d54","address":"千葉県市原市八幡海岸通1932-21","lat":35.531066,"lon":140.103687,"precision":"block"}
+{"id":"cf:e57935a85c","address":"愛知県豊田市清水町25-1","lat":35.084385,"lon":137.163358,"precision":"municipality"}
 {"id":"cf:e57f5f7c58","address":"岡山県倉敷市新倉敷駅前4-77","lat":34.559949,"lon":133.679937,"precision":"block"}
 {"id":"cf:e5ae5a2577","address":"岡山県岡山市南区浜野2-10-48","lat":34.627986,"lon":133.937953,"precision":"block"}
 {"id":"cf:e5c51f6a48","address":"高知県高知市南御座2","lat":33.56519,"lon":133.561655,"precision":"block"}
@@ -2642,6 +2704,7 @@
 {"id":"cf:ed344672b5","address":"茨城県ひたちなか市田彦416-1","lat":36.421816,"lon":140.512957,"precision":"block"}
 {"id":"cf:ed3d174f2c","address":"神奈川県川崎市多摩区登戸3414","lat":35.620472,"lon":139.568243,"precision":"block"}
 {"id":"cf:ed3ed32ddf","address":"長野県長野市若穂綿内347-1","lat":36.633937,"lon":138.270959,"precision":"block"}
+{"id":"cf:ed5906b9b7","address":"大阪府堺市北区百舌鳥梅北町5-472","lat":34.55511,"lon":135.497313,"precision":"block"}
 {"id":"cf:edad7bcda4","address":"栃木県宇都宮市今泉町3-61","lat":36.573012,"lon":139.898043,"precision":"block"}
 {"id":"cf:edbcf1b987","address":"兵庫県神戸市垂水区平磯4-5-5","lat":34.628651,"lon":135.054926,"precision":"block"}
 {"id":"cf:ee0605e107","address":"広島県福山市神辺町大字十九軒屋266-1","lat":34.547161,"lon":133.359911,"precision":"block"}
@@ -2658,6 +2721,7 @@
 {"id":"cf:ef475a2ff4","address":"佐賀県鹿島市大字中村1625-2","lat":33.121585,"lon":130.089387,"precision":"block"}
 {"id":"cf:ef55c565d3","address":"滋賀県甲賀市水口町北脇1772-1","lat":34.983119,"lon":136.14797,"precision":"block"}
 {"id":"cf:ef5ac5628e","address":"石川県小松市今江町9-330","lat":36.371762,"lon":136.433422,"precision":"town"}
+{"id":"cf:ef5ffedcb2","address":"大阪府堺市堺区向陵中町2-5-12","lat":34.56532,"lon":135.493505,"precision":"block"}
 {"id":"cf:ef73834707","address":"熊本県熊本市東区御領2-26-20","lat":32.825659,"lon":130.76581,"precision":"block"}
 {"id":"cf:ef93f63cbe","address":"広島県安芸郡海田町窪町10-4","lat":34.370222,"lon":132.529239,"precision":"block"}
 {"id":"cf:efa8c8a731","address":"宮城県仙台市宮城野区新田東4-3-1","lat":38.283675,"lon":140.937391,"precision":"block"}
@@ -2676,6 +2740,8 @@
 {"id":"cf:f1410a7f7a","address":"山口県岩国市立石町1-7-28","lat":34.180205,"lon":132.229873,"precision":"block"}
 {"id":"cf:f14e0c3a74","address":"埼玉県秩父市東町5-2","lat":35.993445,"lon":139.083866,"precision":"block"}
 {"id":"cf:f17bd7d836","address":"千葉県船橋市習志野台8-59-1","lat":35.718654,"lon":140.066375,"precision":"block"}
+{"id":"cf:f17eb74fe2","address":"長野県長野市北石堂町1375","lat":36.634991,"lon":138.187568,"precision":"municipality"}
+{"id":"cf:f19bd61e3a","address":"大阪府堺市北区北長尾町1-7-1","lat":34.576734,"lon":135.498844,"precision":"block"}
 {"id":"cf:f1a582042d","address":"鹿児島県薩摩郡さつま町船木744-1","lat":31.884203,"lon":130.454852,"precision":"town"}
 {"id":"cf:f1af9a0ce4","address":"兵庫県神戸市灘区深田町4-1-39","lat":34.714332,"lon":135.239069,"precision":"block"}
 {"id":"cf:f1b050dd70","address":"長野県上伊那郡箕輪町中箕輪北島7936-1","lat":35.924353,"lon":137.938672,"precision":"town"}
@@ -2767,6 +2833,7 @@
 {"id":"cf:f86efa5f3d","address":"和歌山県紀の川市貴志川町神戸8-1","lat":34.212941,"lon":135.314775,"precision":"town"}
 {"id":"cf:f880354b4c","address":"埼玉県さいたま市見沼区丸ケ崎2925-1","lat":35.957294,"lon":139.65552,"precision":"town"}
 {"id":"cf:f894ebef2f","address":"広島県江田島市大柿町飛渡瀬4249-21","lat":34.208104,"lon":132.463295,"precision":"town"}
+{"id":"cf:f899e5566c","address":"静岡県浜松市中央区永島800","lat":34.716868,"lon":137.730321,"precision":"municipality"}
 {"id":"cf:f8bb545919","address":"愛知県豊田市上野町5-1-13","lat":35.089092,"lon":137.183154,"precision":"block"}
 {"id":"cf:f8c0a8df15","address":"滋賀県守山市吉身4-5-51","lat":35.059574,"lon":136.001879,"precision":"block"}
 {"id":"cf:f8eafa85e6","address":"熊本県熊本市南区南高江5-1-37","lat":32.75204,"lon":130.688061,"precision":"block"}
@@ -2806,6 +2873,7 @@
 {"id":"cf:fb779dc250","address":"大阪府枚方市中宮大池2-32-1","lat":34.813678,"lon":135.680799,"precision":"block"}
 {"id":"cf:fb99e0bc44","address":"岩手県久慈市長内町第31地割19-2","lat":40.172622,"lon":141.802689,"precision":"town"}
 {"id":"cf:fba4a0082e","address":"青森県八戸市湊高台1-1-3","lat":40.506371,"lon":141.531581,"precision":"block"}
+{"id":"cf:fbbf91661b","address":"新潟県十日町市字下川原寅乙188","lat":37.142117,"lon":138.760221,"precision":"town"}
 {"id":"cf:fbeeb13dc2","address":"栃木県那須烏山市城東191","lat":36.661853,"lon":140.15855,"precision":"town"}
 {"id":"cf:fbf29790f3","address":"大阪府大阪市北区小松原町4-7","lat":34.702814,"lon":135.50104,"precision":"block"}
 {"id":"cf:fc163cb11a","address":"東京都板橋区大山東町60-10","lat":35.749357,"lon":139.702016,"precision":"block"}
@@ -2851,6 +2919,7 @@
 {"id":"cf:ffe13e0a97","address":"三重県員弁郡東員町山田2911-1","lat":35.087417,"lon":136.595847,"precision":"block"}
 {"id":"cf:ffe4606311","address":"北海道旭川市春光1条7-2-25","lat":43.797586,"lon":142.374356,"precision":"block"}
 {"id":"cf:fff0cb1e5c","address":"千葉県鎌ケ谷市新鎌ケ谷1-11-1","lat":35.778396,"lon":139.998709,"precision":"block"}
+{"id":"op:amsgarden:45b50cc842","address":"宮城県石巻市湊根上り松1-1","lat":38.421846,"lon":141.329624,"precision":"block"}
 {"id":"op:amsgarden:501f88a988","address":"福島県郡山市日和田町不動坦3-3","lat":37.440705,"lon":140.373973,"precision":"block"}
 {"id":"op:amsgarden:7868ccd42f","address":"沖縄県那覇市国場1061-3","lat":26.196663,"lon":127.693881,"precision":"block"}
 {"id":"op:amsgarden:869fce0d83","address":"沖縄県名護市宮里６丁目５−５","lat":26.602612,"lon":127.973334,"precision":"block"}
@@ -2859,6 +2928,7 @@
 {"id":"op:amsgarden:d9dbf1bfb9","address":"沖縄県うるま市みどり町１丁目２−２","lat":26.380635,"lon":127.857495,"precision":"block"}
 {"id":"op:amsgarden:e8b066af0b","address":"沖縄県糸満市字兼城453-1","lat":26.138495,"lon":127.671925,"precision":"block"}
 {"id":"op:amuse:24249a09b1","address":"東京都台東区浅草1-43-1","lat":35.71346,"lon":139.792801,"precision":"block"}
+{"id":"op:amuse:2f74931d37","address":"京都府京都市中京区中筋通竹屋町上ル末丸町246","lat":35.016037,"lon":135.769373,"precision":"block"}
 {"id":"op:amuse:443a3eb205","address":"大阪府大阪市城東区関目3-16-6","lat":34.711778,"lon":135.549366,"precision":"block"}
 {"id":"op:amuse:552071dc82","address":"大阪府大阪市旭区高殿4-3-32","lat":34.713619,"lon":135.541527,"precision":"block"}
 {"id":"op:amuse:a345318dde","address":"大阪府大阪市城東区中央1-9-23","lat":34.700565,"lon":135.544711,"precision":"block"}
@@ -2866,6 +2936,7 @@
 {"id":"op:amuse:cd5773ba94","address":"大阪府豊中市穂積2丁目4番1号","lat":34.757278,"lon":135.4673,"precision":"block"}
 {"id":"op:amuse:d254dc6e46","address":"千葉県千葉市中央区祐光2丁目4-1","lat":35.618032,"lon":140.125799,"precision":"block"}
 {"id":"op:arrow:097068eadb","address":"大阪府八尾市天王寺屋7-33","lat":34.601641,"lon":135.615389,"precision":"block"}
+{"id":"op:arrow:17fbf2d76a","address":"大阪府堺市南区原山台2-4-2","lat":34.482467,"lon":135.491214,"precision":"block"}
 {"id":"op:arrow:2c0004691d","address":"大阪府堺市美原区黒山1000","lat":34.54202,"lon":135.55838,"precision":"town"}
 {"id":"op:arrow:3208e66d80","address":"奈良県大和郡山市小泉町1239-4","lat":34.618942,"lon":135.754319,"precision":"block"}
 {"id":"op:arrow:4a0d658b39","address":"東京都大田区池上3-3-1","lat":35.577158,"lon":139.700042,"precision":"block"}
@@ -2964,6 +3035,7 @@
 {"id":"op:dstation:e0947b0347","address":"福岡県糟屋郡粕屋町仲原2573-1","lat":33.608796,"lon":130.450746,"precision":"block"}
 {"id":"op:dstation:e639c4469b","address":"熊本県宇城市松橋町久具1423","lat":32.645997,"lon":130.692723,"precision":"town"}
 {"id":"op:dstation:e700e2d44f","address":"福岡県北九州市門司区大里原町1番30号","lat":33.900991,"lon":130.93145,"precision":"block"}
+{"id":"op:dstation:e7983309c8","address":"長崎県諌早市長野町1690番地1","lat":32.831294,"lon":130.081086,"precision":"block"}
 {"id":"op:dstation:ef04917969","address":"長野県上田市秋和1005番地1","lat":36.419796,"lon":138.229906,"precision":"town"}
 {"id":"op:dstation:f7ba9f02a2","address":"千葉県旭市イ4212番地20","lat":35.721031,"lon":140.679545,"precision":"block"}
 {"id":"op:dstation:f9a2dc97f6","address":"宮崎県延岡市別府町4303","lat":32.564359,"lon":131.678952,"precision":"block"}
@@ -2974,6 +3046,7 @@
 {"id":"op:dynam:0303263d7e","address":"岩手県奥州市水沢佐倉河字寺西26番","lat":39.162848,"lon":141.129565,"precision":"town"}
 {"id":"op:dynam:0335a5ef0a","address":"岡山県津山市神戸518番地","lat":35.068285,"lon":133.941273,"precision":"block"}
 {"id":"op:dynam:039c8786c8","address":"富山県高岡市吉久1丁目2334番1","lat":36.78159,"lon":137.053704,"precision":"town"}
+{"id":"op:dynam:03e89b9e29","address":"岐阜県高山市西之一色町２丁目９８","lat":36.136501,"lon":137.2511,"precision":"block"}
 {"id":"op:dynam:052ddd027a","address":"滋賀県米原市顔戸字大綛653番地1","lat":35.343034,"lon":136.305804,"precision":"town"}
 {"id":"op:dynam:054c912fc3","address":"岐阜県岐阜市日野南九丁目５番１号","lat":35.428832,"lon":136.805851,"precision":"block"}
 {"id":"op:dynam:05cd73519f","address":"千葉県茂原市小林字野中 1627番地2","lat":35.446499,"lon":140.289378,"precision":"town"}
@@ -3046,6 +3119,7 @@
 {"id":"op:dynam:4c951ffc9a","address":"愛媛県西条市北条1173番地1","lat":33.936797,"lon":133.103469,"precision":"block"}
 {"id":"op:dynam:4cb4d95c40","address":"福井県越前市畑町五字狐塚6番地","lat":35.879578,"lon":136.178263,"precision":"town"}
 {"id":"op:dynam:4e3f40f1bf","address":"熊本県菊池郡大津町大字室字西迫尻789番地","lat":32.882718,"lon":130.860276,"precision":"town"}
+{"id":"op:dynam:4ed83fb7c1","address":"高知県土佐市高岡町字光永北ノ丁乙3343番地1","lat":33.474742,"lon":133.38954,"precision":"municipality"}
 {"id":"op:dynam:4f86286cf0","address":"石川県金沢市南森本町ホ121番地3","lat":36.619625,"lon":136.68974,"precision":"block"}
 {"id":"op:dynam:506b59d755","address":"新潟県十日町市下島928番","lat":37.141348,"lon":138.752018,"precision":"block"}
 {"id":"op:dynam:513a4d35c1","address":"徳島県小松島市中郷町字露ケ本21番地1","lat":34.010104,"lon":134.569344,"precision":"town"}
@@ -3223,6 +3297,7 @@
 {"id":"op:dynam:ecd8cf12cd","address":"滋賀県長浜市湖北町八日市字亀ヶ渕1118番地","lat":35.456208,"lon":136.240754,"precision":"town"}
 {"id":"op:dynam:ecf1c7b32d","address":"茨城県鹿嶋市宮下四丁目6番地5","lat":35.972141,"lon":140.626643,"precision":"block"}
 {"id":"op:dynam:ed8ec0df63","address":"埼玉県三郷市上彦名540番地1","lat":35.849774,"lon":139.857396,"precision":"block"}
+{"id":"op:dynam:ef0c57fed0","address":"岐阜県高山市上岡本町７丁目２０","lat":36.143094,"lon":137.243429,"precision":"block"}
 {"id":"op:dynam:ef69e67c7a","address":"石川県白山市平松町255番地4","lat":36.504976,"lon":136.568649,"precision":"town"}
 {"id":"op:dynam:f05c184157","address":"山口県山陽小野田市大字西高泊字烏帽子岩前808番地1","lat":34.009682,"lon":131.163051,"precision":"town"}
 {"id":"op:dynam:f1a06a9d3a","address":"宮城県登米市中田町石森字野元99番地1","lat":38.722937,"lon":141.214705,"precision":"town"}
@@ -3232,6 +3307,7 @@
 {"id":"op:dynam:f6ffac6543","address":"長崎県島原市新馬場町170番地","lat":32.798622,"lon":130.367307,"precision":"block"}
 {"id":"op:dynam:f73d08ba36","address":"三重県伊賀市服部町字夏ハゼ601番地2","lat":34.781188,"lon":136.138056,"precision":"town"}
 {"id":"op:dynam:f78ad0cf6b","address":"三重県松阪市上川町1737番地","lat":34.551133,"lon":136.560648,"precision":"town"}
+{"id":"op:dynam:f82aa96e88","address":"秋田県大仙市下鶯野字上中嶋51番地","lat":39.472604,"lon":140.478429,"precision":"municipality"}
 {"id":"op:dynam:f9ad53edde","address":"茨城県筑西市茂田字新山1722番地11","lat":36.303859,"lon":140.008925,"precision":"town"}
 {"id":"op:dynam:fa41240559","address":"栃木県大田原市中田原字明ノ前737番地","lat":36.872354,"lon":140.038874,"precision":"town"}
 {"id":"op:dynam:fb01f4bca7","address":"北海道苫小牧市新開町3丁目1番地","lat":42.661536,"lon":141.651054,"precision":"block"}
@@ -3337,16 +3413,27 @@
 {"id":"op:hinomaru:e57165c9b6","address":"神奈川県川崎市多摩区登戸2755","lat":35.616531,"lon":139.562569,"precision":"block"}
 {"id":"op:hinomaru:e89b93f3d4","address":"千葉県市原市市原500-1","lat":35.524928,"lon":140.122986,"precision":"block"}
 {"id":"op:hollywood:00dc5182ee","address":"山口県山口市小郡上郷1760番地1","lat":34.128242,"lon":131.414981,"precision":"block"}
+{"id":"op:hollywood:170df6f7bd","address":"広島県広島市西区観音新町２丁目７−１","lat":34.379073,"lon":132.423777,"precision":"block"}
 {"id":"op:hollywood:26fc8c3ed8","address":"千葉県野田市蕃昌３５９−３","lat":35.981884,"lon":139.854758,"precision":"block"}
 {"id":"op:hollywood:3098a12d49","address":"広島県広島市東区矢賀新町３丁目３−１０","lat":34.392909,"lon":132.497431,"precision":"block"}
+{"id":"op:hollywood:3174022d0a","address":"広島県広島市南区出島１丁目１−１４","lat":34.363124,"lon":132.456948,"precision":"block"}
 {"id":"op:hollywood:35d43cedfb","address":"山口県山口市深溝１８５−１","lat":34.046693,"lon":131.37302,"precision":"town"}
 {"id":"op:hollywood:49aea19ab8","address":"東京都港区高輪４丁目１０−２０","lat":35.628148,"lon":139.736187,"precision":"block"}
 {"id":"op:hollywood:5c948b6eea","address":"山口県周南市栗屋開作南７６９−１","lat":34.013334,"lon":131.813358,"precision":"town"}
+{"id":"op:hollywood:623e2b0b02","address":"福岡県春日市星見ヶ丘６丁目32番地","lat":33.507705,"lon":130.451046,"precision":"block"}
+{"id":"op:hollywood:661b3f5557","address":"広島県広島市南区東雲本町２丁目１９−１１","lat":34.379865,"lon":132.486988,"precision":"block"}
+{"id":"op:hollywood:6681766358","address":"山口県美祢市大嶺町東分３４３６−１","lat":34.166159,"lon":131.203865,"precision":"block"}
+{"id":"op:hollywood:689bfdf97e","address":"岡山県岡山市北区下中野３９６−４","lat":34.638386,"lon":133.903836,"precision":"block"}
 {"id":"op:hollywood:7475b77a86","address":"広島県広島市安佐北区亀山２丁目１０−２２","lat":34.520566,"lon":132.499875,"precision":"block"}
+{"id":"op:hollywood:80360ff258","address":"岡山県倉敷市生坂７６３−１","lat":34.632299,"lon":133.785178,"precision":"town"}
 {"id":"op:hollywood:82bae0d2ff","address":"山口県柳井市柳井４８３３−１","lat":33.974087,"lon":132.097845,"precision":"block"}
 {"id":"op:hollywood:9f36c5bad6","address":"広島県福山市東深津町３丁目１４−１","lat":34.494381,"lon":133.394619,"precision":"block"}
 {"id":"op:hollywood:a0a214e4c7","address":"岡山県岡山市北区青江２丁目７−４７","lat":34.633147,"lon":133.920256,"precision":"block"}
+{"id":"op:hollywood:d34392d467","address":"岡山県津山市河辺９５２−１","lat":35.063313,"lon":134.047804,"precision":"block"}
+{"id":"op:hollywood:e3a2f20870","address":"岡山県岡山市北区駅前町一丁目４番１号","lat":34.6667,"lon":133.920472,"precision":"block"}
 {"id":"op:hollywood:e54d8d4281","address":"広島県広島市中区舟入本町９−３０","lat":34.38595,"lon":132.441057,"precision":"block"}
+{"id":"op:hollywood:e695b777e0","address":"岡山県津山市野介代50番地1","lat":35.079543,"lon":134.030773,"precision":"block"}
+{"id":"op:hollywood:ef16e41b56","address":"神奈川県横浜市中区伊勢佐木町３丁目１０７−２","lat":35.441865,"lon":139.629614,"precision":"block"}
 {"id":"op:keiz:001111e41c","address":"愛知県名古屋市緑区大高町字西正地45","lat":35.066249,"lon":136.925454,"precision":"block"}
 {"id":"op:keiz:21c4f3104f","address":"滋賀県甲賀市水口町北泉2-17","lat":34.984515,"lon":136.140312,"precision":"block"}
 {"id":"op:keiz:66e741ed24","address":"愛知県名古屋市守山区東禅寺1401","lat":35.242176,"lon":137.015725,"precision":"block"}
@@ -3465,10 +3552,12 @@
 {"id":"op:livegarden:41d19d44ea","address":"埼玉県川越市天沼新田315-2","lat":35.937978,"lon":139.433846,"precision":"block"}
 {"id":"op:livegarden:45cabf109c","address":"栃木県宇都宮市野沢町601番地5","lat":36.617053,"lon":139.854563,"precision":"block"}
 {"id":"op:livegarden:4ea8cb4731","address":"栃木県鹿沼市茂呂字東久保1051-5","lat":36.543233,"lon":139.783759,"precision":"town"}
+{"id":"op:livegarden:4f00aa912a","address":"栃木県鹿沼市250-7","lat":36.560546,"lon":139.748344,"precision":"municipality"}
 {"id":"op:livegarden:8467bb3444","address":"埼玉県上尾市中妻3-11-2 1F","lat":35.984237,"lon":139.57055,"precision":"block"}
 {"id":"op:livegarden:a27b908d5f","address":"栃木県佐野市免鳥町130番地1","lat":36.313991,"lon":139.55354,"precision":"block"}
 {"id":"op:livegarden:c13861f053","address":"栃木県下都賀郡野木町大字野木122番地6","lat":36.21028,"lon":139.721406,"precision":"block"}
 {"id":"op:livegarden:c6375869fc","address":"栃木県小山市稲葉郷1341番地4","lat":36.330307,"lon":139.810136,"precision":"block"}
+{"id":"op:livegarden:cc3bfbae9d","address":"茨城県日立市滑川町1-12-15","lat":36.610695,"lon":140.668415,"precision":"block"}
 {"id":"op:livegarden:d22bb141ca","address":"栃木県佐野市大橋町字大木下1398-1","lat":36.312831,"lon":139.561919,"precision":"town"}
 {"id":"op:livegarden:e77b751171","address":"栃木県小山市粟宮915-1","lat":36.290534,"lon":139.7877,"precision":"block"}
 {"id":"op:maruhan:026f28a37f","address":"長野県松本市市場１番６９号","lat":36.200933,"lon":137.964437,"precision":"block"}
@@ -3663,6 +3752,7 @@
 {"id":"op:maruhan:f97cd39737","address":"神奈川県茅ヶ崎市中島1337番地1","lat":35.331535,"lon":139.381982,"precision":"block"}
 {"id":"op:maruhan:fa22e06645","address":"静岡県裾野市平松６４４番地の１","lat":35.164321,"lon":138.906813,"precision":"block"}
 {"id":"op:maruhan:fa9f0dacd9","address":"千葉県松戸市松飛台２６１番地２","lat":35.784314,"lon":139.967207,"precision":"block"}
+{"id":"op:maruhan:fafc9495c7","address":"大阪府堺市南区新檜尾台2丁4番3","lat":34.475579,"lon":135.473075,"precision":"block"}
 {"id":"op:maruhan:fb5bb45064","address":"神奈川県川崎市川崎区桜本１丁目１４番６号","lat":35.51829,"lon":139.723471,"precision":"block"}
 {"id":"op:maruhan:fcdb9f2eee","address":"福島県会津若松市一箕町大字亀賀字郷之原２５３番地","lat":37.517298,"lon":139.943124,"precision":"town"}
 {"id":"op:maruhan:fd4159d282","address":"福島県伊達市姥ヶ懐５番地１","lat":37.814714,"lon":140.501573,"precision":"block"}
@@ -3674,6 +3764,7 @@
 {"id":"op:marusan:50dbf766f2","address":"島根県雲南市三刀屋町下熊谷1276-1","lat":35.303206,"lon":132.896145,"precision":"block"}
 {"id":"op:marusan:5311de49ee","address":"大阪府大阪市東住吉区照ヶ丘矢田3-1-8","lat":34.605404,"lon":135.533164,"precision":"block"}
 {"id":"op:marusan:560e133713","address":"山口県萩市大字椿東字善田2857-1","lat":34.421609,"lon":131.426658,"precision":"town"}
+{"id":"op:marusan:5b34c464c3","address":"兵庫県加古川市平岡町新在家2-279-4、279-5","lat":34.745941,"lon":134.867784,"precision":"block"}
 {"id":"op:marusan:5bbb3d5aca","address":"山口県柳井市駅南1-19","lat":33.966626,"lon":132.103151,"precision":"block"}
 {"id":"op:marusan:5bcc01513e","address":"山口県萩市土原472-1","lat":34.40814,"lon":131.40444,"precision":"block"}
 {"id":"op:marusan:7a674c898f","address":"大阪府大阪市住吉区我孫子3-13-16","lat":34.60191,"lon":135.50722,"precision":"block"}
@@ -3693,20 +3784,44 @@
 {"id":"op:marusan:fa1a1de476","address":"大阪府堺市東区北野田44-13","lat":34.523852,"lon":135.543853,"precision":"block"}
 {"id":"op:metro:081fa84f17","address":"岡山県岡山市南区藤田653-7","lat":34.610497,"lon":133.90397,"precision":"block"}
 {"id":"op:metro:2d4a047ada","address":"岡山県岡山市南区福島3丁目15-25","lat":34.612002,"lon":133.953328,"precision":"block"}
+{"id":"op:metro:524e452eda","address":"岡山県岡山市北区表町3丁目6-28","lat":34.658635,"lon":133.929436,"precision":"block"}
+{"id":"op:metro:687e3c9ba7","address":"岡山県岡山市南区新保790","lat":34.630924,"lon":133.906792,"precision":"block"}
 {"id":"op:metro:7f1c0d0995","address":"兵庫県尼崎市潮江1丁目22-1","lat":34.735213,"lon":135.432844,"precision":"block"}
 {"id":"op:metro:8b410339ee","address":"大阪府大阪市浪速区大国3丁目1-26（JR今宮駅構内）","lat":34.656713,"lon":135.493971,"precision":"block"}
 {"id":"op:metro:944d4950cc","address":"岡山県岡山市中区藤崎610-3","lat":34.608751,"lon":133.976873,"precision":"block"}
+{"id":"op:metro:de06f8b1c1","address":"兵庫県尼崎市潮江1丁目21-1","lat":34.735118,"lon":135.433857,"precision":"block"}
 {"id":"op:metro:df35442d3d","address":"大阪府大阪市浪速区大国3丁目13-20","lat":34.654074,"lon":135.492955,"precision":"block"}
 {"id":"op:metro:df3a56cf1f","address":"兵庫県明石市本町1-2-32","lat":34.647383,"lon":134.991522,"precision":"block"}
 {"id":"op:metro:f20713a470","address":"兵庫県神戸市須磨区飛松町3丁目6-12","lat":34.660789,"lon":135.133096,"precision":"block"}
 {"id":"op:mgm:1181d04b77","address":"北海道虻田郡倶知安町字高砂5番地2","lat":42.880423,"lon":140.752568,"precision":"town"}
+{"id":"op:mgm:19b8ebc0f3","address":"茨城県那珂郡東海村大字舟石川字往還西868番地2","lat":36.470456,"lon":140.554002,"precision":"town"}
 {"id":"op:mgm:2a755972b4","address":"茨城県行方市玉造甲1035番地","lat":36.107804,"lon":140.433231,"precision":"town"}
+{"id":"op:mgm:2d93f43f31","address":"北海道日高郡新ひだか町静内木場町2-3-1","lat":42.3402,"lon":142.355244,"precision":"block"}
+{"id":"op:mgm:3450acbfbd","address":"埼玉県さいたま市南区白幡5-10-10","lat":35.83926,"lon":139.65035,"precision":"block"}
 {"id":"op:mgm:3afce08df2","address":"北海道釧路市貝塚3丁目4番9号","lat":42.997034,"lon":144.412547,"precision":"block"}
+{"id":"op:mgm:3d6133e7de","address":"千葉県市川市行徳駅前2-3 B1","lat":35.68285,"lon":139.913867,"precision":"block"}
+{"id":"op:mgm:3f80b891d2","address":"茨城県水戸市中河内町前田924番地","lat":36.401543,"lon":140.45875,"precision":"town"}
+{"id":"op:mgm:53a06c8e94","address":"千葉県山武郡芝山町岩山2299-3","lat":35.732297,"lon":140.369429,"precision":"block"}
 {"id":"op:mgm:540feb5244","address":"北海道帯広市西24条南1丁目1番15","lat":42.92456,"lon":143.118706,"precision":"block"}
+{"id":"op:mgm:58111a9ff5","address":"山形県米沢市窪田町窪田字中沖1158番1","lat":37.962729,"lon":140.128824,"precision":"town"}
+{"id":"op:mgm:6a6d59a872","address":"北海道登別市栄町1丁目15-1","lat":42.369488,"lon":141.061359,"precision":"block"}
+{"id":"op:mgm:6fab2668ac","address":"茨城県鉾田市鉾田字荒神下371","lat":36.154247,"lon":140.510684,"precision":"town"}
+{"id":"op:mgm:72eecbfc17","address":"北海道苫小牧市字糸井100番地4","lat":42.615801,"lon":141.535822,"precision":"block"}
+{"id":"op:mgm:733b5ffa67","address":"茨城県日立市東滑川町4-1938","lat":36.61859,"lon":140.674551,"precision":"town"}
 {"id":"op:mgm:7a7cf506d5","address":"北海道網走市南一条西一丁目1-1","lat":44.02257,"lon":144.266692,"precision":"block"}
 {"id":"op:mgm:86eaa483d5","address":"東京都調布市国領町3-1-38ココスクエアビル","lat":35.649867,"lon":139.558921,"precision":"block"}
 {"id":"op:mgm:957e3691e6","address":"北海道函館市昭和4丁目24番7号","lat":41.815155,"lon":140.734046,"precision":"block"}
+{"id":"op:mgm:b390401929","address":"栃木県小山市本郷町3-2590-17","lat":36.319106,"lon":139.807392,"precision":"town"}
+{"id":"op:mgm:b558f7c8a8","address":"東京都足立区綾瀬4-6-30","lat":35.761851,"lon":139.822359,"precision":"block"}
 {"id":"op:mgm:b624076679","address":"千葉県成田市ウイング土屋196","lat":35.795168,"lon":140.319229,"precision":"town"}
+{"id":"op:mgm:c2af69cf6d","address":"茨城県守谷市鈴塚84番地1","lat":35.937874,"lon":139.983632,"precision":"block"}
+{"id":"op:mgm:c2dea78bf0","address":"福島県いわき市錦町徳力19","lat":36.904556,"lon":140.782837,"precision":"town"}
+{"id":"op:mgm:c64af0d845","address":"北海道夕張郡栗山町朝日4丁目43番地","lat":43.0547,"lon":141.793736,"precision":"town"}
+{"id":"op:mgm:cd244c55d3","address":"茨城県土浦市神立中央5-17-30","lat":36.120654,"lon":140.227856,"precision":"block"}
+{"id":"op:mgm:d1609d38a0","address":"茨城県守谷市鈴塚280番地3","lat":35.938122,"lon":139.985763,"precision":"block"}
+{"id":"op:mgm:d59e6a8649","address":"茨城県神栖市知手2927-28","lat":35.87621,"lon":140.686723,"precision":"block"}
+{"id":"op:mgm:e8510ed5f4","address":"茨城県神栖市波崎6496","lat":35.767438,"lon":140.79848,"precision":"town"}
+{"id":"op:mgm:facaf034b7","address":"茨城県水戸市小吹町字新山2590-2","lat":36.341,"lon":140.436746,"precision":"block"}
 {"id":"op:million:0b32c1c52c","address":"徳島県三好郡東みよし町中庄994番地","lat":33.988013,"lon":133.972373,"precision":"town"}
 {"id":"op:million:0d844f4c0d","address":"徳島県板野郡北島町鯛浜字中須50番地1","lat":34.118529,"lon":134.554195,"precision":"block"}
 {"id":"op:million:2a7086d974","address":"香川県観音寺市吉岡町949-9","lat":34.130727,"lon":133.688901,"precision":"town"}
@@ -3722,6 +3837,7 @@
 {"id":"op:million:81dd767c50","address":"徳島県徳島市寺島本町西一丁目5番地1の33","lat":34.073791,"lon":134.548919,"precision":"block"}
 {"id":"op:million:828e68d4aa","address":"高知県南国市明見字諏訪ノ本940番3","lat":33.569799,"lon":133.624762,"precision":"town"}
 {"id":"op:million:8ebfd48de5","address":"徳島県徳島市末広一丁目309番地1","lat":34.064176,"lon":134.569115,"precision":"town"}
+{"id":"op:million:90cfafd29f","address":"高知県南国市大そね甲1883－1","lat":33.581121,"lon":133.64352,"precision":"municipality"}
 {"id":"op:million:a0c76c2ce2","address":"徳島県徳島市沖浜東三丁目4番地","lat":34.051078,"lon":134.552756,"precision":"block"}
 {"id":"op:million:aa1d3f46b2","address":"徳島県美馬市美馬町字願勝寺60番地1","lat":34.077939,"lon":134.039108,"precision":"town"}
 {"id":"op:million:aab6c3056c","address":"徳島県徳島市昭和町八丁目78番地23","lat":34.055075,"lon":134.571711,"precision":"block"}
@@ -3815,6 +3931,7 @@
 {"id":"op:pia:71c6e9ee0c","address":"神奈川県横浜市港北区綱島西2丁目2-22","lat":35.53611,"lon":139.633302,"precision":"block"}
 {"id":"op:pia:7321e7c6ee","address":"千葉県柏市柏1丁目2-7","lat":35.860962,"lon":139.971072,"precision":"block"}
 {"id":"op:pia:88e44e62a1","address":"神奈川県鎌倉市大船1-23-1","lat":35.352801,"lon":139.533087,"precision":"block"}
+{"id":"op:pia:8d5b01883b","address":"千葉県柏市柏1丁目2-8","lat":35.860962,"lon":139.971072,"precision":"block"}
 {"id":"op:pia:96c2899661","address":"埼玉県川口市栄町3丁目1-16","lat":35.802435,"lon":139.71705,"precision":"block"}
 {"id":"op:pia:9ae15b4ade","address":"神奈川県川崎市川崎区小川町2-3","lat":35.528473,"lon":139.698905,"precision":"block"}
 {"id":"op:pia:9e7c6a2d70","address":"神奈川県川崎市川崎区駅前本町8","lat":35.531353,"lon":139.700151,"precision":"block"}
@@ -3837,9 +3954,11 @@
 {"id":"op:rakuen:ed543fbdd7","address":"静岡県浜松市中央区上新屋町1-5","lat":34.732188,"lon":137.758901,"precision":"block"}
 {"id":"op:rakuen:fd24b5524e","address":"神奈川県横浜市港南区丸山台1-13-7","lat":35.401222,"lon":139.572243,"precision":"block"}
 {"id":"op:reito:907e5c4292","address":"東京都大田区平和島1-1-1ビックファン平和島2Ｆ","lat":35.585257,"lon":139.740395,"precision":"block"}
+{"id":"op:saneijumbo:1a9ddafb9d","address":"島根県松江市寺町200番地3","lat":35.463683,"lon":133.057794,"precision":"block"}
 {"id":"op:saneijumbo:571566ac17","address":"広島県広島市南区大州1-1-16","lat":34.387562,"lon":132.491773,"precision":"block"}
 {"id":"op:saneijumbo:afc7925be4","address":"島根県出雲市高岡町418番地1","lat":35.382575,"lon":132.75869,"precision":"block"}
 {"id":"op:saneijumbo:b4d6d9ca2a","address":"島根県松江市東出雲町出雲郷808-1","lat":35.42862,"lon":133.137038,"precision":"block"}
+{"id":"op:tiger:81c6fe5a8d","address":"兵庫県神戸市長田区若松町5丁目2-1-110","lat":34.655792,"lon":135.145253,"precision":"block"}
 {"id":"op:vegasvegas:013b96268a","address":"山形県寒河江市大字寒河江字赤田135番地1号","lat":38.373787,"lon":140.291661,"precision":"block"}
 {"id":"op:vegasvegas:04654e4946","address":"大阪府箕面市船場西2丁目2番18号","lat":34.820218,"lon":135.490126,"precision":"block"}
 {"id":"op:vegasvegas:0a1b068903","address":"奈良県北葛城郡王寺町畠田1丁目207番地","lat":34.581913,"lon":135.709533,"precision":"town"}
@@ -3860,11 +3979,28 @@
 {"id":"op:vegasvegas:f7a06ee7b5","address":"大阪府泉大津市春日町4番28号","lat":34.506942,"lon":135.411095,"precision":"block"}
 {"id":"op:vegasvegas:fa74588a1e","address":"北海道函館市港町1丁目13-12","lat":41.802154,"lon":140.72997,"precision":"block"}
 {"id":"op:vegasvegas:fe41daf667","address":"東京都新宿区新宿3丁目36番16号","lat":35.690308,"lon":139.701923,"precision":"block"}
+{"id":"op:victory:06b4e8fa90","address":"広島県東広島市八本松東3-3-25","lat":34.446634,"lon":132.711478,"precision":"block"}
 {"id":"op:victory:2243e29f11","address":"広島県東広島市西条町寺家4740","lat":34.436166,"lon":132.722038,"precision":"block"}
 {"id":"op:victory:2b037c6708","address":"鳥取県米子市米原9-2-50","lat":35.447309,"lon":133.328503,"precision":"block"}
+{"id":"op:victory:3100de27fb","address":"広島県東広島市西条土与丸4-3-42","lat":34.431925,"lon":132.755462,"precision":"block"}
+{"id":"op:victory:3aa395b984","address":"広島県東広島市三永2-2-1","lat":34.387238,"lon":132.759078,"precision":"block"}
+{"id":"op:victory:48ace22d6c","address":"広島県三原市皆実1-15-21","lat":34.395542,"lon":133.069666,"precision":"block"}
+{"id":"op:victory:4af81029c2","address":"広島県安芸郡熊野町初神1-11-28","lat":34.356082,"lon":132.596516,"precision":"block"}
+{"id":"op:victory:55b54324eb","address":"島根県益田市あけぼの東町3-1","lat":34.676896,"lon":131.84396,"precision":"block"}
+{"id":"op:victory:76f6dc86d6","address":"広島県庄原市板橋町180","lat":34.841773,"lon":133.020578,"precision":"block"}
+{"id":"op:victory:7f474eb9d9","address":"広島県東広島市西条下見5丁目1-47","lat":34.409724,"lon":132.714879,"precision":"block"}
+{"id":"op:victory:80f870dc06","address":"広島県庄原市新庄町2539","lat":34.845581,"lon":133.03405,"precision":"town"}
+{"id":"op:victory:8511b0f9ef","address":"島根県益田市乙吉町936-8","lat":34.685084,"lon":131.847676,"precision":"town"}
 {"id":"op:victory:8609a59862","address":"広島県広島市中区大手町2-2-1","lat":34.393093,"lon":132.455869,"precision":"block"}
+{"id":"op:victory:8c28f1fc27","address":"広島県東広島市西条昭和町1-32","lat":34.425754,"lon":132.740909,"precision":"block"}
 {"id":"op:victory:91dcaf1a4c","address":"広島県三次市南畑敷町613-1","lat":34.802836,"lon":132.88149,"precision":"block"}
+{"id":"op:victory:a9ff041715","address":"広島県広島市中区流川町1-25ジャンボプラザビル1F","lat":34.391469,"lon":132.464416,"precision":"block"}
+{"id":"op:victory:aa29d75dc5","address":"広島県三次市十日市南1-10-18","lat":34.803743,"lon":132.862495,"precision":"block"}
+{"id":"op:victory:bca147768f","address":"広島県呉市広白石1-2-37","lat":34.228183,"lon":132.634072,"precision":"block"}
 {"id":"op:victory:be083f1e46","address":"広島県東広島市西条御条町3-2","lat":34.42385,"lon":132.745957,"precision":"block"}
+{"id":"op:victory:e9a4c71044","address":"広島県東広島市八本松西1丁目3-3","lat":34.446112,"lon":132.67806,"precision":"block"}
+{"id":"op:victory:ec167673ee","address":"広島県呉市広白石2丁目9-41","lat":34.227239,"lon":132.637107,"precision":"block"}
+{"id":"op:victory:ec53a98883","address":"広島県安芸郡熊野町城之堀10-14-4","lat":34.352857,"lon":132.592542,"precision":"block"}
 {"id":"op:wing:1f17f5ab40","address":"三重県四日市市伊倉3丁目45-1","lat":34.974094,"lon":136.597368,"precision":"town"}
 {"id":"op:wing:41395f3a27","address":"三重県津市栗真小川町字中沢771-1","lat":34.76916,"lon":136.524317,"precision":"town"}
 {"id":"op:wing:541e032c7d","address":"岐阜県揖斐郡池田町八幡2504番地","lat":35.426258,"lon":136.577926,"precision":"town"}
@@ -3885,6 +4021,7 @@
 {"id":"op:yumeya:2e358ab0d4","address":"千葉県浦安市北栄4丁目29-2","lat":35.664876,"lon":139.903323,"precision":"block"}
 {"id":"op:yumeya:3860610c8f","address":"高知県土佐市蓮池字池ノフチ1068番","lat":33.491281,"lon":133.407678,"precision":"town"}
 {"id":"op:yumeya:45103698b8","address":"岩手県盛岡市津志田西二丁目1番1号","lat":39.666623,"lon":141.150643,"precision":"block"}
+{"id":"op:yumeya:5bc6425fe5","address":"静岡県浜松市中央区大柳672番地の1","lat":34.675106,"lon":137.757555,"precision":"block"}
 {"id":"op:yumeya:677b3a3c72","address":"愛知県豊橋市佐藤一丁目3番地の18","lat":34.748868,"lon":137.400623,"precision":"block"}
 {"id":"op:yumeya:6a808438d2","address":"岐阜県土岐市肥田町肥田字弥助平2863番地の5","lat":35.345927,"lon":137.21853,"precision":"town"}
 {"id":"op:yumeya:6fd85530e7","address":"静岡県浜松市中央区上島7丁目6-38","lat":34.746302,"lon":137.741122,"precision":"block"}
@@ -3905,6 +4042,7 @@
 {"id":"op:yuraku:41f767a37a","address":"愛知県大府市一屋町3-27","lat":35.020896,"lon":136.955728,"precision":"block"}
 {"id":"op:yuraku:60e6ae906a","address":"愛知県大府市森岡町4-62","lat":35.004487,"lon":136.952079,"precision":"block"}
 {"id":"op:yuraku:897c185879","address":"愛知県常滑市虹の丘6-112","lat":34.89719,"lon":136.836353,"precision":"block"}
+{"id":"op:yuraku:8e5c3a8b01","address":"愛知県半田市住吉町1-52-1","lat":34.908141,"lon":136.932006,"precision":"block"}
 {"id":"op:yuraku:8fae2c6caa","address":"愛知県半田市東浜町2-1","lat":34.887442,"lon":136.936998,"precision":"block"}
 {"id":"op:yuraku:9cf7c00bdd","address":"愛知県半田市州の崎町2-9","lat":34.926228,"lon":136.970343,"precision":"town"}
 {"id":"op:yuraku:b3f92debe1","address":"愛知県大府市大東町1-182","lat":35.006543,"lon":136.971163,"precision":"block"}
@@ -4202,6 +4340,7 @@
 {"id":"osm:node/4581721326","address":"鹿児島県奄美市名瀬大字浦上字緑1151","lat":28.386849,"lon":129.543969,"precision":"town"}
 {"id":"osm:node/4636532894","address":"奈良県北葛城郡広陵町南郷408番1","lat":34.543207,"lon":135.754269,"precision":"block"}
 {"id":"osm:node/4677509269","address":"東京都中野区中央5-1-1オスロー新中野ビル","lat":35.697671,"lon":139.667107,"precision":"block"}
+{"id":"osm:node/4704755812","address":"茨城県猿島郡境町1327番地1","lat":36.117163,"lon":139.810398,"precision":"municipality"}
 {"id":"osm:node/4748806772","address":"神奈川県横浜市港南区上大岡西1-13-9","lat":35.409911,"lon":139.595295,"precision":"block"}
 {"id":"osm:node/4765373703","address":"神奈川県相模原市中央区中央1丁目3番1号","lat":35.574348,"lon":139.367043,"precision":"block"}
 {"id":"osm:node/4839869878","address":"神奈川県川崎市川崎区小川町2-4","lat":35.528473,"lon":139.698905,"precision":"block"}
@@ -4378,6 +4517,7 @@
 {"id":"osm:node/7474981391","address":"神奈川県大和市代官3-10-3","lat":35.439619,"lon":139.455766,"precision":"block"}
 {"id":"osm:node/7559921936","address":"神奈川県川崎市高津区溝口1-13-5 ドンキホーテB1F","lat":35.599901,"lon":139.613908,"precision":"block"}
 {"id":"osm:node/7562277099","address":"青森県青森市三好２丁目２番地４、他２筆","lat":40.831305,"lon":140.70456,"precision":"block"}
+{"id":"osm:node/7602221588","address":"大阪府堺市南区原山台5-16-2","lat":34.480415,"lon":135.502175,"precision":"block"}
 {"id":"osm:node/7638579849","address":"埼玉県さいたま市見沼区蓮沼500-1","lat":35.92716,"lon":139.662567,"precision":"block"}
 {"id":"osm:node/7689951521","address":"山梨県韮崎市若宮2丁目13番5号","lat":35.712514,"lon":138.454193,"precision":"block"}
 {"id":"osm:node/7693724550","address":"大阪府大阪市阿倍野区阿倍野筋3-10-1-101","lat":34.642261,"lon":135.511386,"precision":"block"}
@@ -4521,6 +4661,7 @@
 {"id":"osm:way/1063439545","address":"和歌山県御坊市湯川町財部649-2","lat":33.900035,"lon":135.156676,"precision":"town"}
 {"id":"osm:way/1064085290","address":"沖縄県うるま市前原157-2","lat":26.341061,"lon":127.849133,"precision":"town"}
 {"id":"osm:way/1064855154","address":"大阪府交野市星田北5-31-1","lat":34.775152,"lon":135.668503,"precision":"block"}
+{"id":"osm:way/1067175452","address":"大阪府堺市西区浜寺石津町東１丁６番３６号","lat":34.558995,"lon":135.462042,"precision":"block"}
 {"id":"osm:way/1073232981","address":"秋田県横手市婦気大堤字堤下224-4","lat":39.293376,"lon":140.553972,"precision":"block"}
 {"id":"osm:way/1075248625","address":"秋田県横手市安田向田170-1","lat":39.297939,"lon":140.555914,"precision":"block"}
 {"id":"osm:way/1075532785","address":"島根県松江市菅田町19-1","lat":35.482899,"lon":133.063078,"precision":"block"}
@@ -4578,6 +4719,7 @@
 {"id":"osm:way/1183471342","address":"埼玉県上尾市中妻3-7-4","lat":35.985596,"lon":139.568665,"precision":"block"}
 {"id":"osm:way/1184733328","address":"埼玉県上尾市大字平塚2518-2","lat":35.992863,"lon":139.599286,"precision":"block"}
 {"id":"osm:way/1184733329","address":"埼玉県上尾市平塚2540","lat":35.991961,"lon":139.598187,"precision":"block"}
+{"id":"osm:way/1189168500","address":"愛知県名古屋市瑞穂区弥富通1丁目48番地","lat":35.128737,"lon":136.933427,"precision":"municipality"}
 {"id":"osm:way/1191971512","address":"大阪府大阪市淀川区西中島5-10-1","lat":34.728328,"lon":135.499386,"precision":"block"}
 {"id":"osm:way/1193288398","address":"高知県香南市野市町西野字カノ丸2159番地","lat":33.568431,"lon":133.692797,"precision":"town"}
 {"id":"osm:way/1196023386","address":"神奈川県横浜市西区南幸1-14-10","lat":35.465533,"lon":139.619113,"precision":"block"}
@@ -4714,6 +4856,7 @@
 {"id":"osm:way/229980918","address":"大阪府吹田市豊津町14-26","lat":34.758192,"lon":135.495612,"precision":"block"}
 {"id":"osm:way/229980920","address":"大阪府吹田市豊津町14-1","lat":34.758192,"lon":135.495612,"precision":"block"}
 {"id":"osm:way/230849691","address":"京都府京都市伏見区下鳥羽浄春ケ前町134","lat":34.933999,"lon":135.750264,"precision":"block"}
+{"id":"osm:way/233061655","address":"大阪府堺市堺区翁橋町1-7-1","lat":34.572701,"lon":135.477811,"precision":"block"}
 {"id":"osm:way/233076075","address":"三重県桑名市寿町2-16-2","lat":35.065544,"lon":136.685509,"precision":"block"}
 {"id":"osm:way/238812209","address":"神奈川県川崎市川崎区駅前本町2-14","lat":35.529381,"lon":139.698771,"precision":"block"}
 {"id":"osm:way/238812279","address":"神奈川県川崎市川崎区駅前本町16-1","lat":35.532289,"lon":139.699831,"precision":"block"}
@@ -4765,6 +4908,7 @@
 {"id":"osm:way/312058727","address":"東京都江東区東雲1-10-22","lat":35.650712,"lon":139.803524,"precision":"block"}
 {"id":"osm:way/313208346","address":"石川県野々市市横宮町8-8","lat":36.53522,"lon":136.618272,"precision":"block"}
 {"id":"osm:way/313503055","address":"徳島県吉野川市鴨島町上下島7番地1","lat":34.068443,"lon":134.3623,"precision":"block"}
+{"id":"osm:way/314807430","address":"徳島県徳島市国府町早渕字北カシヤ71-3","lat":34.070339,"lon":134.549561,"precision":"municipality"}
 {"id":"osm:way/315737329","address":"徳島県阿波市市場町香美字秋葉本146番地7","lat":34.081394,"lon":134.290223,"precision":"town"}
 {"id":"osm:way/318210321","address":"徳島県板野郡松茂町中喜来字宮前五番越3-1","lat":34.14667,"lon":134.580544,"precision":"town"}
 {"id":"osm:way/319089493","address":"福井県鯖江市宮前1-618","lat":35.93745,"lon":136.189457,"precision":"town"}
@@ -4873,6 +5017,7 @@
 {"id":"osm:way/460482137","address":"三重県鈴鹿市庄野羽山4-1-10","lat":34.871692,"lon":136.530935,"precision":"block"}
 {"id":"osm:way/460698689","address":"和歌山県和歌山市三葛137-1","lat":34.189303,"lon":135.187184,"precision":"block"}
 {"id":"osm:way/461839134","address":"岡山県倉敷市児島駅前3丁目16番地1","lat":34.463038,"lon":133.808783,"precision":"block"}
+{"id":"osm:way/462900515","address":"大阪府堺市西区鳳東町1丁67-51","lat":34.53145,"lon":135.458866,"precision":"block"}
 {"id":"osm:way/463202651","address":"秋田県大館市下綱350","lat":40.288508,"lon":140.586572,"precision":"town"}
 {"id":"osm:way/463800951","address":"大阪府貝塚市半田4-12-1","lat":34.441834,"lon":135.37968,"precision":"block"}
 {"id":"osm:way/463861450","address":"長崎県対馬市厳原町小浦本作210","lat":34.233338,"lon":129.298417,"precision":"town"}
@@ -4941,6 +5086,7 @@
 {"id":"osm:way/545868294","address":"三重県津市本町34-15","lat":34.713145,"lon":136.51198,"precision":"block"}
 {"id":"osm:way/548045757","address":"鹿児島県奄美市名瀬幸町1-1","lat":28.380441,"lon":129.493808,"precision":"block"}
 {"id":"osm:way/548490694","address":"大阪府大阪市住吉区南住吉1-22-14","lat":34.609587,"lon":135.501829,"precision":"block"}
+{"id":"osm:way/549416999","address":"北海道帯広市稲田町南8線西12-13","lat":42.91234,"lon":143.192659,"precision":"municipality"}
 {"id":"osm:way/549422135","address":"北海道北見市南仲町3丁目7番30号","lat":43.798277,"lon":143.898381,"precision":"block"}
 {"id":"osm:way/549937730","address":"大阪府茨木市南耳原2-1-8","lat":34.836736,"lon":135.568906,"precision":"block"}
 {"id":"osm:way/550305853","address":"沖縄県浦添市牧港1-62-19","lat":26.26611,"lon":127.717513,"precision":"block"}
@@ -5201,6 +5347,7 @@
 {"id":"osm:way/903850213","address":"沖縄県うるま市石川2280-6","lat":26.432952,"lon":127.82476,"precision":"block"}
 {"id":"osm:way/905251468","address":"埼玉県さいたま市南区内谷2-17-1","lat":35.832057,"lon":139.634144,"precision":"block"}
 {"id":"osm:way/905251477","address":"埼玉県戸田市美女木8-1-1","lat":35.830185,"lon":139.634728,"precision":"block"}
+{"id":"osm:way/912374956","address":"宮崎県都城市下長飯193番地","lat":31.703911,"lon":131.061094,"precision":"town"}
 {"id":"osm:way/912374957","address":"宮崎県都城市吉尾町150","lat":31.757356,"lon":131.074581,"precision":"town"}
 {"id":"osm:way/912589283","address":"福岡県京都郡苅田町幸町５番地１１","lat":33.789773,"lon":130.982997,"precision":"block"}
 {"id":"osm:way/913004900","address":"山形県山形市鉄砲町2丁目17番48号","lat":38.235423,"lon":140.331357,"precision":"block"}
@@ -5218,6 +5365,7 @@
 {"id":"osm:way/949108639","address":"京都府向日市上植野町尻引1-1","lat":34.937113,"lon":135.714893,"precision":"block"}
 {"id":"osm:way/954225850","address":"佐賀県三養基郡上峰町大字坊所1539番地9","lat":33.332681,"lon":130.417892,"precision":"block"}
 {"id":"osm:way/960597029","address":"神奈川県秦野市本町1-11-5","lat":35.373803,"lon":139.227543,"precision":"block"}
+{"id":"osm:way/961107506","address":"大阪府堺市堺区遠里小野町１丁３番８９号","lat":34.592221,"lon":135.487127,"precision":"block"}
 {"id":"osm:way/963668194","address":"兵庫県神戸市北区有野町有野455-4","lat":34.806696,"lon":135.212451,"precision":"block"}
 {"id":"osm:way/963826213","address":"大阪府東大阪市御厨東二丁目１４番６号","lat":34.670282,"lon":135.594712,"precision":"block"}
 {"id":"osm:way/964502394","address":"福岡県福岡市中央区笹丘1-12-26","lat":33.565936,"lon":130.378149,"precision":"block"}

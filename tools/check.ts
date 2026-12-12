@@ -214,7 +214,7 @@ const approximateFindings = (value: unknown, parlors: ReadonlyMap<string, string
     ...(filled(id) && told.has(id) ? [`id ${id} twice`] : []),
     ...(filled(address) ? [] : ["address missing"]),
     ...(inJapan(lat, lon) ? [] : ["not a position in Japan"]),
-    ...(precision === "block" || precision === "town" ? [] : ["precision neither block nor town"]),
+    ...(precision === "block" || precision === "town" || precision === "municipality" ? [] : ["precision neither block, town nor municipality"]),
   ]
 }
 

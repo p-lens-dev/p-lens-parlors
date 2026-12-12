@@ -32,8 +32,10 @@ const HOLD = "needs-review"
 /** How far apart, in metres, two pins of one parlor may lie and still be taken as agreeing. */
 const NEAR = 30
 
-/** How far, in metres, a position may lie from where its parlor is about, as its address was worked out to (`approximate.jsonl`): a town's point stands for far more ground than a block's. */
-const FAR = { block: 1_000, town: 3_000 } as const
+/** How far, in metres, a position may lie from where its parlor is about, as its address was worked out to (`approximate.jsonl`): a town's point stands for far more ground than a block's, and a municipality's middle for more again. */
+const FAR = { block: 1_000, town: 3_000, municipality: 10_000 } as const
+
+const PRECISION_WORDS: Readonly<Record<keyof typeof FAR, string>> = { block: "街区の代表点", town: "町丁目の代表点", municipality: "市区町村の町丁目の中ほど" }
 
 const AUTHOR = { name: "P-Lens contributors", email: "338057823+p-lens@users.noreply.github.com" }
 
@@ -296,7 +298,7 @@ const planFor = (reports: readonly Report[], unplaced: ReadonlyMap<string, Parlo
 /** Where a parlor is about, worked out from the address it has now; none where it could not be, or was from another address. */
 const aboutOf = (parlor: Parlor, approximate: readonly string[]): { readonly place: Place; readonly precision: keyof typeof FAR } | undefined => {
   const found = approximate.map((line) => JSON.parse(line) as Json).find((value) => value["id"] === parlor.id && value["address"] === `${String(parlor["prefecture"])}${String(parlor["address"])}`)
-  return found === undefined ? undefined : { place: { lat: Number(found["lat"]), lon: Number(found["lon"]) }, precision: found["precision"] === "block" ? "block" : "town" }
+  return found === undefined ? undefined : { place: { lat: Number(found["lat"]), lon: Number(found["lon"]) }, precision: found["precision"] === "block" ? "block" : found["precision"] === "municipality" ? "municipality" : "town" }
 }
 
 /** Why a plan that would place a parlor is left to a person, where its position is far from where the parlor's address is about. */
@@ -305,7 +307,7 @@ const farReason = (plan: Plan, approximate: readonly string[]): string | undefin
   const about = aboutOf(plan.parlor, approximate)
   if (about === undefined) return undefined
   const distance = metres(plan.chosen, about.place)
-  return distance <= FAR[about.precision] ? undefined : `住所から割り出したおおよその位置（${about.precision === "block" ? "街区" : "町丁目"}の代表点）から ${(distance / 1000).toFixed(1)} km 離れている`
+  return distance <= FAR[about.precision] ? undefined : `住所から割り出したおおよその位置（${PRECISION_WORDS[about.precision]}）から ${(distance / 1000).toFixed(1)} km 離れている`
 }
 
 const messageOf = (plan: Exclude<Plan, { kind: "hold" }>): string => {
