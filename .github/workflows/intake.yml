@@ -29,6 +29,9 @@ jobs:
         with:
           ref: main
       - uses: oven-sh/setup-bun@v2
+        with:
+          # Pinned so that setup-bun caches it: unpinned, every run downloads Bun again.
+          bun-version: "1.5.0"
       - run: bun install --frozen-lockfile
       - run: bun tools/intake.ts
         env:
